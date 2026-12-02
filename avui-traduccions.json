@@ -1,72 +1,60 @@
 {
  "textos": {
-  "Llenguado": {
-   "es": "Lenguado",
-   "en": "Sole"
+  "Salmó": {
+   "es": "Salmón",
+   "en": "Salmon"
   },
-  "Llobarro": {
-   "es": "Lubina",
-   "en": "Sea bass"
+  "Cua de rap": {
+   "es": "Cola de rape",
+   "en": "Monkfish tail"
+  },
+  "Orada": {
+   "es": "Dorada",
+   "en": "Sea bream"
+  },
+  "Llobarro gran": {
+   "es": "Lubina grande",
+   "en": "Large sea bass"
   },
   "Llobarro real": {
    "es": "Lubina real",
    "en": "Sea bass (real)"
   },
-  "Turbot": {
-   "es": "Rodaballo",
-   "en": "Turbot"
+  "Gallo": {
+   "es": "Gallo",
+   "en": "Megrim"
   },
-  "Cueta de rap (1)": {
-   "es": "Colita de rape (1)",
-   "en": "Monkfish tail (1)"
+  "Palangre gran": {
+   "es": "Palangre grande",
+   "en": "Large palangre"
   },
-  "Tonyina gran": {
-   "es": "Atún grande",
-   "en": "Large tuna"
-  },
-  "Cua de rap (1)": {
-   "es": "Cola de rape (1)",
-   "en": "Monkfish tail (1)"
-  },
-  "Cua de rap (2)": {
-   "es": "Cola de rape (2)",
-   "en": "Monkfish tail (2)"
-  },
-  "Calamars grans (1)": {
-   "es": "Calamares grandes (1)",
-   "en": "Large squids (1)"
-  },
-  "Escamarlans grans": {
-   "es": "Cigalas grandes",
-   "en": "Large langoustines"
+  "Lluç (1)": {
+   "es": "Merluza (1)",
+   "en": "Hake (1)"
   },
   "Gamba petita": {
    "es": "Gamba pequeña",
    "en": "Small prawn"
   },
+  "Lluç (2)": {
+   "es": "Merluza (2)",
+   "en": "Hake (2)"
+  },
+  "Escamarlans grans": {
+   "es": "Cigalas grandes",
+   "en": "Large langoustines"
+  },
   "Gamba gran": {
    "es": "Gamba grande",
    "en": "Large prawn"
   },
-  "Sípia petita (1)": {
-   "es": "Sepia pequeña (1)",
-   "en": "Small cuttlefish (1)"
+  "Calamars grans": {
+   "es": "Calamares grandes",
+   "en": "Large squid"
   },
   "Seitons": {
    "es": "Boquerones",
    "en": "Anchovies"
-  },
-  "Cueta de rap (2)": {
-   "es": "Colita de rape (2)",
-   "en": "Monkfish tail (2)"
-  },
-  "Calamars grans (2)": {
-   "es": "Calamares grandes (2)",
-   "en": "Large squids (2)"
-  },
-  "Sípia petita (2)": {
-   "es": "Sepia pequeña (2)",
-   "en": "Small cuttlefish (2)"
   }
  }
 }
