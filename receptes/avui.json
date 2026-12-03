@@ -1,197 +1,197 @@
 {
- "data": "2026-12-02",
- "font": "ia",
+ "data": "2026-12-03",
+ "font": "receptari",
  "receptes": [
   {
-   "prep": "rodanxes",
+   "prep": "forn",
    "ca": {
-    "tag": "Guisat · 25 min",
-    "title": "Salmó amb salsa d'all i vi blanc",
-    "body": "Enrosseix les rodanxes de salmó a la paella i reserva-les. A la mateixa paella, cou l'all picat, afegeix-hi vi blanc, deixa-ho reduir i torna-hi a posar el peix dos minuts.",
-    "btn": "Encarregar salmó →",
-    "prod": "Salmó"
+    "tag": "Forn · 45 min",
+    "title": "Llobarro al forn amb patates",
+    "body": "Enforna patata i ceba a làmines 25 minuts. Posa-hi el llobarro amb all, julivert i un raig de vi blanc, i 15 minuts més a 190 °C.",
+    "btn": "Encarregar llobarro →",
+    "prod": "Llobarro per al forn"
    },
    "es": {
-    "tag": "Guiso · 25 min",
-    "title": "Salmón con salsa de ajo y vino blanco",
-    "body": "Dora las rodajas de salmón en la sartén y resérvalas. En la misma sartén, cocina el ajo picado, añade vino blanco, deja reducir y vuelve a poner el pescado dos minutos.",
-    "btn": "Encargar salmón →",
-    "prod": "Salmón"
+    "tag": "Horno · 45 min",
+    "title": "Lubina al horno con patatas",
+    "body": "Hornea patata y cebolla en láminas 25 minutos. Pon encima la lubina con ajo, perejil y un chorrito de vino blanco, y 15 minutos más a 190 °C.",
+    "btn": "Encargar lubina →",
+    "prod": "Lubina para horno"
    },
    "en": {
-    "tag": "Stew · 25 min",
-    "title": "Salmon with garlic and white wine sauce",
-    "body": "Sear the salmon slices in a pan and set aside. In the same pan, cook the minced garlic, add white wine, reduce, and return the fish for two minutes.",
-    "btn": "Order salmon →",
-    "prod": "Salmon"
+    "tag": "Oven · 45 min",
+    "title": "Baked sea bass with potatoes",
+    "body": "Bake sliced potato and onion for 25 minutes. Lay the sea bass on top with garlic, parsley and white wine, and 15 more minutes at 190 °C.",
+    "btn": "Order sea bass →",
+    "prod": "Sea bass for the oven"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Sopa · 40 min",
-    "title": "Gazpachuelo de cua de rap",
-    "body": "Bull la cua de rap amb aigua i sal per fer un brou lleuger. Barreja la maionesa amb una mica de brou calent i junta-ho tot a foc molt suau sense que bulli.",
-    "btn": "Encarregar rap →",
-    "prod": "Cua de rap"
+    "tag": "Paella · 15 min",
+    "title": "Llenguado a la mantega",
+    "body": "Enfarina'l lleugerament i daura'l en mantega 3 minuts per costat. Afegeix suc de llimona i julivert a la mantega i rega-hi el peix.",
+    "btn": "Encarregar llenguado →",
+    "prod": "Llenguado net"
    },
    "es": {
-    "tag": "Sopa · 40 min",
-    "title": "Gazpachuelo de cola de rape",
-    "body": "Hierve la cola de rape con agua y sal para hacer un caldo ligero. Mezcla la mayonesa con un poco de caldo caliente y júntalo todo a fuego suave sin que hierva.",
-    "btn": "Encargar rape →",
-    "prod": "Cola de rape"
+    "tag": "Sartén · 15 min",
+    "title": "Lenguado a la mantequilla",
+    "body": "Enharínalo ligeramente y dóralo en mantequilla 3 minutos por lado. Añade zumo de limón y perejil a la mantequilla y riega el pescado.",
+    "btn": "Encargar lenguado →",
+    "prod": "Lenguado limpio"
    },
    "en": {
-    "tag": "Soup · 40 min",
-    "title": "Monkfish tail gazpachuelo",
-    "body": "Boil the monkfish tail in salted water to make a light broth. Emulsify mayonnaise with warm broth and combine over low heat without boiling.",
-    "btn": "Order monkfish →",
-    "prod": "Monkfish tail"
-   }
-  },
-  {
-   "prep": "sal",
-   "ca": {
-    "tag": "Forn · 35 min",
-    "title": "Orada a la sal",
-    "body": "Cobreix l'orada sencera amb una capa gruixuda de sal grossa humida. Enforna el peix a 200 °C durant 35 minuts i trenca la crosta de sal abans de servir.",
-    "btn": "Encarregar orada →",
-    "prod": "Orada"
-   },
-   "es": {
-    "tag": "Horno · 35 min",
-    "title": "Dorada a la sal",
-    "body": "Cubre la dorada entera con una capa gruesa de sal gorda húmeda. Hornea el pescado a 200 °C durante 35 minutos y rompe la costra de sal antes de servir.",
-    "btn": "Encargar dorada →",
-    "prod": "Dorada"
-   },
-   "en": {
-    "tag": "Oven · 35 min",
-    "title": "Salt-crusted sea bream",
-    "body": "Cover the whole sea bream with a thick layer of damp coarse salt. Bake at 200°C for 35 minutes and break the salt crust before serving.",
-    "btn": "Order sea bream →",
-    "prod": "Sea bream"
-   }
-  },
-  {
-   "prep": "filets",
-   "ca": {
-    "tag": "Planxa · 10 min",
-    "title": "Filets de llobarro amb ginebró i llimona",
-    "body": "Marca els filets de llobarro per la part de la pell a foc fort fins que quedi cruixent. Afegeix un rajolí de suc de llimona i gira el peix només un minut.",
-    "btn": "Encarregar llobarro →",
-    "prod": "Llobarro"
-   },
-   "es": {
-    "tag": "Plancha · 10 min",
-    "title": "Filetes de lubina con limón",
-    "body": "Marca los filetes de lubina por la parte de la piel a fuego fuerte hasta que quede crujiente. Añade un chorro de zumo de limón y gira el pescado solo un minuto.",
-    "btn": "Encargar lubina →",
-    "prod": "Lubina"
-   },
-   "en": {
-    "tag": "Grill · 10 min",
-    "title": "Sea bass fillets with lemon",
-    "body": "Sear the sea bass fillets skin-side down over high heat until crispy. Add a splash of lemon juice and flip the fish for just one minute.",
-    "btn": "Order sea bass →",
-    "prod": "Sea bass"
-   }
-  },
-  {
-   "prep": "filets",
-   "ca": {
-    "tag": "Forn · 15 min",
-    "title": "Gall arrebossat al forn amb herbes",
-    "body": "Passa els filets de gall per pa ratllat barrejat amb julivert i all picat. Enforna a 200 °C durant 12 minuts amb un rajolí d'oli d'oliva per sobre.",
-    "btn": "Encarregar gall →",
-    "prod": "Gall"
-   },
-   "es": {
-    "tag": "Horno · 15 min",
-    "title": "Gallo empanado al horno con hierbas",
-    "body": "Pasa los filetes de gallo por pan rallado mezclado con perejil y ajo picado. Hornea a 200 °C durante 12 minutos con un hilo de aceite de oliva por encima.",
-    "btn": "Encargar gallo →",
-    "prod": "Gallo"
-   },
-   "en": {
-    "tag": "Oven · 15 min",
-    "title": "Baked breaded megrim sole with herbs",
-    "body": "Coat the megrim sole fillets in breadcrumbs mixed with parsley and garlic. Bake at 200°C for 12 minutes with a drizzle of olive oil on top.",
-    "btn": "Order megrim sole →",
-    "prod": "Megrim sole"
+    "tag": "Pan · 15 min",
+    "title": "Sole meunière",
+    "body": "Dust lightly in flour and brown in butter for 3 minutes per side. Add lemon juice and parsley to the butter and spoon it over the fish.",
+    "btn": "Order sole →",
+    "prod": "Cleaned sole"
    }
   },
   {
    "prep": "rodanxes",
    "ca": {
-    "tag": "Guisat · 30 min",
-    "title": "Lluç amb cloïsses i pèsols",
-    "body": "Fes un sofregit de ceba i all, afegeix una cullerada de farina i vi blanc. Afegeix les rodanxes de lluç, les cloïsses i els pèsols, i cuina-ho tot tapat 10 minuts.",
+    "tag": "Cassola · 40 min",
+    "title": "Suquet de rap",
+    "body": "Sofregeix all i tomàquet, afegeix patata a rodanxes i fumet, i quan sigui gairebé cuita posa-hi el rap 8 minuts. Acaba amb una picada d'ametlla.",
+    "btn": "Encarregar rap →",
+    "prod": "Rap a rodanxes"
+   },
+   "es": {
+    "tag": "Cazuela · 40 min",
+    "title": "Suquet de rape",
+    "body": "Sofríe ajo y tomate, añade patata en rodajas y fumet, y cuando esté casi hecha pon el rape 8 minutos. Termina con un majado de almendra.",
+    "btn": "Encargar rape →",
+    "prod": "Rape en rodajas"
+   },
+   "en": {
+    "tag": "Stew · 40 min",
+    "title": "Catalan monkfish stew",
+    "body": "Fry garlic and tomato, add sliced potato and fish stock, and when almost done add the monkfish for 8 minutes. Finish with crushed almonds.",
+    "btn": "Order monkfish →",
+    "prod": "Monkfish in steaks"
+   }
+  },
+  {
+   "prep": "",
+   "ca": {
+    "tag": "Cassola · 15 min",
+    "title": "Cloïsses a la marinera",
+    "body": "Deixa-les en aigua amb sal una hora perquè treguin la sorra. Daura all, una mica de farina i vi blanc, i cou-hi les cloïsses tapades.",
+    "btn": "Encarregar cloïsses →",
+    "prod": "Cloïsses"
+   },
+   "es": {
+    "tag": "Cazuela · 15 min",
+    "title": "Almejas a la marinera",
+    "body": "Déjalas una hora en agua con sal para que suelten la arena. Dora ajo, un poco de harina y vino blanco, y cuece las almejas tapadas.",
+    "btn": "Encargar almejas →",
+    "prod": "Almejas"
+   },
+   "en": {
+    "tag": "Pan · 15 min",
+    "title": "Clams marinière",
+    "body": "Soak them in salted water for an hour to purge sand. Brown garlic, add a little flour and white wine, and cook the clams covered.",
+    "btn": "Order clams →",
+    "prod": "Clams"
+   }
+  },
+  {
+   "prep": "filets",
+   "ca": {
+    "tag": "Forn · 20 min",
+    "title": "Salmó en papillot",
+    "body": "Posa el filet sobre paper de forn amb verdures a tires, oli i una branca d'anet. Tanca el paquet i forn a 200 °C 12 minuts.",
+    "btn": "Encarregar salmó →",
+    "prod": "Salmó a filets"
+   },
+   "es": {
+    "tag": "Horno · 20 min",
+    "title": "Salmón en papillote",
+    "body": "Pon el filete sobre papel de horno con verduras en tiras, aceite y una rama de eneldo. Cierra el paquete y horno a 200 °C 12 minutos.",
+    "btn": "Encargar salmón →",
+    "prod": "Salmón en filetes"
+   },
+   "en": {
+    "tag": "Oven · 20 min",
+    "title": "Salmon en papillote",
+    "body": "Place the fillet on baking paper with vegetable strips, olive oil and dill. Seal the parcel and bake at 200 °C for 12 minutes.",
+    "btn": "Order salmon →",
+    "prod": "Salmon fillets"
+   }
+  },
+  {
+   "prep": "forn",
+   "ca": {
+    "tag": "Forn · 30 min",
+    "title": "Rèmol al forn",
+    "body": "Posa el rèmol sobre un llit de ceba i tomàquet, amb oli i vi blanc. Forn a 200 °C uns 20 minuts, fins que l'espina se separi fàcilment.",
+    "btn": "Encarregar rèmol →",
+    "prod": "Rèmol per al forn"
+   },
+   "es": {
+    "tag": "Horno · 30 min",
+    "title": "Rodaballo al horno",
+    "body": "Pon el rodaballo sobre una cama de cebolla y tomate, con aceite y vino blanco. Horno a 200 °C unos 20 minutos, hasta que la espina se separe fácil.",
+    "btn": "Encargar rodaballo →",
+    "prod": "Rodaballo para horno"
+   },
+   "en": {
+    "tag": "Oven · 30 min",
+    "title": "Baked turbot",
+    "body": "Lay the turbot on onion and tomato with olive oil and white wine. Bake at 200 °C for about 20 minutes, until the bone lifts away easily.",
+    "btn": "Order turbot →",
+    "prod": "Turbot for the oven"
+   }
+  },
+  {
+   "prep": "net",
+   "ca": {
+    "tag": "Planxa · 15 min",
+    "title": "Sípia a la planxa amb allioli",
+    "body": "Talla-la a tires, marca-la a la planxa ben calenta 3 o 4 minuts i amaneix-la amb all i julivert. Una mica d'allioli al costat.",
+    "btn": "Encarregar sípia →",
+    "prod": "Sípia neta"
+   },
+   "es": {
+    "tag": "Plancha · 15 min",
+    "title": "Sepia a la plancha con alioli",
+    "body": "Córtala en tiras, márcala en la plancha bien caliente 3 o 4 minutos y alíñala con ajo y perejil. Un poco de alioli al lado.",
+    "btn": "Encargar sepia →",
+    "prod": "Sepia limpia"
+   },
+   "en": {
+    "tag": "Grill · 15 min",
+    "title": "Grilled cuttlefish with aioli",
+    "body": "Cut into strips, sear on a very hot griddle for 3 or 4 minutes and dress with garlic and parsley. Serve with aioli.",
+    "btn": "Order cuttlefish →",
+    "prod": "Cleaned cuttlefish"
+   }
+  },
+  {
+   "prep": "rodanxes",
+   "ca": {
+    "tag": "Cassola · 20 min",
+    "title": "Lluç en salsa verda",
+    "body": "Daura all en oli, afegeix una cullerada de farina, julivert i un got de fumet. Cou-hi les rodanxes de lluç 6 minuts movent la cassola.",
     "btn": "Encarregar lluç →",
-    "prod": "Lluç"
+    "prod": "Lluç a rodanxes"
    },
    "es": {
-    "tag": "Guiso · 30 min",
-    "title": "Merluza con almejas y guisantes",
-    "body": "Haz un sofrito de cebolla y ajo, añade una cucharada de harina y vino blanco. Agrega las rodajas de merluza, las almejas y los guisantes, y cocina tapado 10 minutos.",
+    "tag": "Cazuela · 20 min",
+    "title": "Merluza en salsa verde",
+    "body": "Dora ajo en aceite, añade una cucharada de harina, perejil y un vaso de fumet. Cuece las rodajas de merluza 6 minutos moviendo la cazuela.",
     "btn": "Encargar merluza →",
-    "prod": "Merluza"
+    "prod": "Merluza en rodajas"
    },
    "en": {
-    "tag": "Stew · 30 min",
-    "title": "Hake stew with clams and peas",
-    "body": "Sauté onion and garlic, then add a tablespoon of flour and white wine. Add the hake slices, clams, and peas, and cook covered for 10 minutes.",
+    "tag": "Pan · 20 min",
+    "title": "Hake in green sauce",
+    "body": "Brown garlic in oil, stir in a spoon of flour, parsley and a glass of stock. Cook the hake steaks for 6 minutes, swirling the pan.",
     "btn": "Order hake →",
-    "prod": "Hake"
-   }
-  },
-  {
-   "prep": "sencer",
-   "ca": {
-    "tag": "Guisat · 20 min",
-    "title": "Calamars grans amb ceba",
-    "body": "Talla els calamars a anelles amples i cou molta ceba a foc lent fins que quedi ben caramel·litzada. Afegeix els calamars i cuina-ho 15 minuts fins que estiguin tendres.",
-    "btn": "Encarregar calamars →",
-    "prod": "Calamars"
-   },
-   "es": {
-    "tag": "Guiso · 20 min",
-    "title": "Calamares grandes encebollados",
-    "body": "Corta los calamares en anillas anchas y cocina mucha cebolla a fuego lento hasta caramelizar. Añade los calamares y cocina 15 minutos hasta que estén tiernos.",
-    "btn": "Encargar calamares →",
-    "prod": "Calamares"
-   },
-   "en": {
-    "tag": "Stew · 20 min",
-    "title": "Squid stewed with caramelised onions",
-    "body": "Cut the squid into thick rings and cook plenty of onions low and slow until caramelized. Add the squid and simmer for 15 minutes until tender.",
-    "btn": "Order squid →",
-    "prod": "Squid"
-   }
-  },
-  {
-   "prep": "cru",
-   "ca": {
-    "tag": "Marinat · 15 min",
-    "title": "Seitons en vinagre casolans",
-    "body": "Neteja els seitons i congela'ls prèviament 5 dies. Descongela'ls, marina els filets en vinagre de vi blanc durant 2 hores i serveix-los amb oli d'oliva i all picat.",
-    "btn": "Encarregar seitons →",
-    "prod": "Seitons"
-   },
-   "es": {
-    "tag": "Marinado · 15 min",
-    "title": "Boquerones en vinagre caseros",
-    "body": "Limpia los boquerones y congélalos previamente 5 días. Descongélalos, marina los filetes en vinagre de vino blanco durante 2 horas y sírvelos con aceite y ajo picado.",
-    "btn": "Encargar boquerones →",
-    "prod": "Boquerones"
-   },
-   "en": {
-    "tag": "Marinated · 15 min",
-    "title": "Pickled anchovies in vinegar",
-    "body": "Clean the anchovies and freeze them for 5 days beforehand. Thaw, marinate the fillets in white wine vinegar for 2 hours, and serve with olive oil and garlic.",
-    "btn": "Order anchovies →",
-    "prod": "Anchovies"
+    "prod": "Hake steaks"
    }
   }
  ]
