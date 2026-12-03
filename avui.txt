@@ -2,18 +2,17 @@
 # Aquest arxiu el genera el publicador del servidor a partir de Fotos_Pescaderia/AAAAMMDD/pissarra.txt
 # Una línia per producte:   Nom | preu | nota   (el preu i la nota són opcionals)
 
-data: 2026-12-02
+data: 2026-12-03
+Llobarro real 2/3 (1) | 29,90 €/kg |
 Salmó | 26,90 €/kg |
-Cua de rap | 49,90 €/kg |
-Orada | 18,90 €/kg |
-Llobarro gran | 24,90 €/kg |
-Llobarro real | 32,90 €/kg |
-Gallo | 27,90 €/kg |
-Palangre gran | 24,90 €/kg |
-Lluç (1) | 39,90 €/kg |
-Gamba petita | 49,90 €/kg |
-Lluç (2) | 24,90 €/kg |
+Abadejo | 26,90 €/kg |
+Cazon | 26,90 €/kg |
+Cua de rap petita | 32,90 €/kg |
 Escamarlans grans | 89,00 €/kg |
-Gamba gran | 110,00 €/kg |
-Calamars grans | 27,90 €/kg |
+Lluç | 19,90 €/kg |
+Gall 800+ A | 29,90 €/kg |
+Palangre gran A | 29,90 €/kg |
+Sardina | 9,90 €/kg |
 Seitons | 10,90 €/kg |
+Cueta de rap A | 44,90 €/kg |
+Cua de rap | 49,90 €/kg |

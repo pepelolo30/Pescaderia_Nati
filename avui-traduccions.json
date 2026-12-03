@@ -1,60 +1,56 @@
 {
  "textos": {
+  "Llobarro real 2/3 (1)": {
+   "es": "Lubina real 2/3 (1)",
+   "en": "Sea bass (real) 2/3 (1)"
+  },
   "Salmó": {
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Cua de rap": {
-   "es": "Cola de rape",
-   "en": "Monkfish tail"
+  "Abadejo": {
+   "es": "Abadejo",
+   "en": "Pollock"
   },
-  "Orada": {
-   "es": "Dorada",
-   "en": "Sea bream"
+  "Cazon": {
+   "es": "Cazón",
+   "en": "School shark"
   },
-  "Llobarro gran": {
-   "es": "Lubina grande",
-   "en": "Large sea bass"
-  },
-  "Llobarro real": {
-   "es": "Lubina real",
-   "en": "Sea bass (real)"
-  },
-  "Gallo": {
-   "es": "Gallo",
-   "en": "Megrim"
-  },
-  "Palangre gran": {
-   "es": "Palangre grande",
-   "en": "Large palangre"
-  },
-  "Lluç (1)": {
-   "es": "Merluza (1)",
-   "en": "Hake (1)"
-  },
-  "Gamba petita": {
-   "es": "Gamba pequeña",
-   "en": "Small prawn"
-  },
-  "Lluç (2)": {
-   "es": "Merluza (2)",
-   "en": "Hake (2)"
+  "Cua de rap petita": {
+   "es": "Cola de rape pequeña",
+   "en": "Small monkfish tail"
   },
   "Escamarlans grans": {
    "es": "Cigalas grandes",
    "en": "Large langoustines"
   },
-  "Gamba gran": {
-   "es": "Gamba grande",
-   "en": "Large prawn"
+  "Lluç": {
+   "es": "Merluza",
+   "en": "Hake"
   },
-  "Calamars grans": {
-   "es": "Calamares grandes",
-   "en": "Large squid"
+  "Gall 800+ A": {
+   "es": "Gallo 800+ A",
+   "en": "Sole 800+ A"
+  },
+  "Palangre gran A": {
+   "es": "Palangre grande A",
+   "en": "Longline large A"
+  },
+  "Sardina": {
+   "es": "Sardina",
+   "en": "Sardine"
   },
   "Seitons": {
    "es": "Boquerones",
    "en": "Anchovies"
+  },
+  "Cueta de rap A": {
+   "es": "Colita de rape A",
+   "en": "Monkfish tail A"
+  },
+  "Cua de rap": {
+   "es": "Cola de rape",
+   "en": "Monkfish tail"
   }
  }
 }
