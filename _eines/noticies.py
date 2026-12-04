@@ -57,7 +57,8 @@ article img{display:block;width:100%;height:auto}
 @media (prefers-reduced-motion:reduce){.like-btn[aria-pressed="true"] svg{animation:none}}
 .like-g{font-size:14px;color:var(--ink-soft)}
 .ig{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px}
-.ig svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}"""
+.ig svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+@media (max-width:600px){.top-in{padding-top:8px;padding-bottom:8px}.top img{height:44px}main{padding-top:16px}h1{font-size:28px;margin-bottom:12px}article img{aspect-ratio:16/10;object-fit:cover;object-position:50% 20%}article .cos{padding:14px 18px 18px}h2{font-size:23px;margin:2px 0 8px}article p{font-size:15px;line-height:1.5}.like{margin-top:12px}.ig{margin-top:8px}}"""
 JS = r"""(function(){
 var KEY=function(id){return 'like:'+id};
 document.querySelectorAll('.like-btn').forEach(function(b){
