@@ -9,6 +9,7 @@ from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import landings  # noqa: E402
+import noticies  # noqa: E402
 
 ARREL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMINI = "https://mulhacen.cat"
@@ -111,6 +112,8 @@ def tradueix(font, t, lang):
         atributs(per_id["nadalMore"], [("href", t["nadalMoreUrl"])])
     if "domiciliMore" in per_id and t.get("domiciliMoreUrl"):
         atributs(per_id["domiciliMore"], [("href", t["domiciliMoreUrl"])])
+    if "noticiesBtn" in per_id:
+        atributs(per_id["noticiesBtn"], [("href", t["noticiesUrl"])])
     if "radioBtn" in per_id:
         atributs(per_id["radioBtn"], [("aria-label", t["radioBtnLabel"]), ("title", t["radioBtnLabel"])])
     for ident, l in (("langCa", "ca"), ("langEs", "es"), ("langEn", "en")):
@@ -193,6 +196,10 @@ def escriu(ruta, contingut):
 def main():
     with open(os.path.join(ARREL, "index.html"), encoding="utf-8") as f:
         font = f.read()
+    nou = re.sub(r'data-ultima="[^"]*"', f'data-ultima="{noticies.ultima(ARREL)}"', font, count=1)
+    if nou != font:
+        font = nou
+        escriu("index.html", font)
     T = diccionari(font)
     canviats = []
     for lang in IDIOMES:
@@ -203,7 +210,11 @@ def main():
     for ruta, html_pagina in pagines.items():
         if escriu(ruta, html_pagina):
             canviats.append(ruta)
-    grups = [[("ca", "/"), ("es", "/es/"), ("en", "/en/")]] + grups_landings + [[("ca", "/noticies/")]]
+    pagines_noticies, grups_noticies = noticies.genera(ARREL)
+    for ruta, html_pagina in pagines_noticies.items():
+        if escriu(ruta, html_pagina):
+            canviats.append(ruta)
+    grups = [[("ca", "/"), ("es", "/es/"), ("en", "/en/")]] + grups_landings + grups_noticies
     if escriu("sitemap.xml", sitemap(grups)):
         canviats.append("sitemap.xml")
     print("Generat: " + (", ".join(canviats) if canviats else "sense canvis"))

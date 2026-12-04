@@ -66,6 +66,22 @@
   <url>
     <loc>https://mulhacen.cat/noticies/</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/noticies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/noticies/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/es/noticias/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/noticies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/noticies/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/en/news/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/noticies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/noticies/"/>
   </url>
 </urlset>
