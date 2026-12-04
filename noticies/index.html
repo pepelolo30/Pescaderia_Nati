@@ -19,6 +19,17 @@ article p{margin:0;color:var(--ink-soft)}
 article a{color:var(--gold-deep)}
 article img{display:block;width:100%;height:auto}
 .tornar{display:inline-block;font-weight:600;color:var(--gold-deep)}
+.like{display:flex;align-items:center;gap:12px;margin-top:16px}
+.like-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid var(--gold-deep);border-radius:999px;background:transparent;color:var(--gold-deep);font:700 14px "Libre Franklin",sans-serif;cursor:pointer}
+.like-btn:focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px}
+.like-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.like-btn[aria-pressed="true"]{color:#B3202A;border-color:#B3202A}
+.like-btn[aria-pressed="true"] svg{fill:#B3202A;animation:likePop .45s ease-out}
+@keyframes likePop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.like-btn[aria-pressed="true"] svg{animation:none}}
+.like-g{font-size:14px;color:var(--ink-soft)}
+.ig{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px}
+.ig svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
 </style><script data-goatcounter="https://mulhacen.goatcounter.com/count" async src="js/count.js"></script></head><body>
 <header class="top"><div class="top-in"><a href="/"><img src="img/mulhacen-logo.webp" width="900" height="595" alt="Peixateria Mulhacén"></a><nav class="idiomes" aria-label="Canviar idioma"><a href="/noticies/" hreflang="ca" lang="ca" aria-current="page">CA</a><a href="/es/noticias/" hreflang="es" lang="es">ES</a><a href="/en/news/" hreflang="en" lang="en">EN</a></nav></div></header>
 <main>
@@ -26,8 +37,29 @@ article img{display:block;width:100%;height:auto}
 <article>
 <a href="img/noticies/20261204-retol-1600.webp"><img src="img/noticies/20261204-retol-800.webp" srcset="img/noticies/20261204-retol-800.webp 800w, img/noticies/20261204-retol-1600.webp 1600w" sizes="(max-width:760px) 100vw, 760px" width="800" height="602" alt="Façana de la Peixateria Mulhacén amb el rètol nou"></a>
 <div class="cos"><time datetime="2026-12-04">4 de desembre 2026</time><h2>Ja tenim rètol nou!</h2>
-<p>Pas a pas avancem cap a la nostra reinauguració del 12 de desembre. JA TENIM RÈTOL NOU!!! Ha quedat espectacular. Gràcies, <a href="https://grafiplus.es/" target="_blank" rel="noopener">Grafiplus</a>!</p></div>
+<p>Pas a pas avancem cap a la nostra reinauguració del 12 de desembre. JA TENIM RÈTOL NOU!!! Ha quedat espectacular. Gràcies, <a href="https://grafiplus.es/" target="_blank" rel="noopener">Grafiplus</a>!</p>
+<div class="like"><button type="button" class="like-btn" data-id="20261204-retol" data-gracies="Gràcies!" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><span>M'agrada</span><span class="like-n"></span></button><span class="like-g" role="status"></span></div></div>
 </article>
 <a class="tornar" href="/">← Tornar a la web</a>
 </main>
+<script>(function(){
+var KEY=function(id){return 'like:'+id};
+document.querySelectorAll('.like-btn').forEach(function(b){
+var id=b.getAttribute('data-id'),n=b.querySelector('.like-n'),g=b.parentNode.querySelector('.like-g'),total=0,ok=false;
+function marca(){b.setAttribute('aria-pressed','true')}
+try{if(localStorage.getItem(KEY(id)))marca()}catch(e){}
+fetch('https://mulhacen.goatcounter.com/counter/'+encodeURIComponent('like/'+id)+'.json').then(function(r){
+if(r.status===404){ok=true;total=0;n.textContent='0';return}
+if(!r.ok)throw 0;
+return r.json().then(function(j){ok=true;n.textContent=j.count;total=parseInt(String(j.count).replace(/\D/g,''),10)||0})
+}).catch(function(){ok=false;n.textContent=''});
+b.addEventListener('click',function(){
+if(b.getAttribute('aria-pressed')==='true')return;
+marca();
+try{localStorage.setItem(KEY(id),'1')}catch(e){}
+try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'like/'+id,title:'like '+id,event:true})}catch(e){}
+if(ok){total++;n.textContent=total.toLocaleString(document.documentElement.lang)}
+g.textContent=b.getAttribute('data-gracies');
+setTimeout(function(){g.textContent=''},3000);
+})})})();</script>
 </body></html>
