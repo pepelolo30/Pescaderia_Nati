@@ -48,7 +48,7 @@ document.querySelectorAll('.like-btn').forEach(function(b){
 var id=b.getAttribute('data-id'),n=b.querySelector('.like-n'),g=b.parentNode.querySelector('.like-g'),total=0,ok=false;
 function marca(){b.setAttribute('aria-pressed','true')}
 try{if(localStorage.getItem(KEY(id)))marca()}catch(e){}
-fetch('https://mulhacen.goatcounter.com/counter/'+encodeURIComponent('like/'+id)+'.json').then(function(r){
+fetch('https://mulhacen.goatcounter.com/counter/'+encodeURIComponent('like/'+id)+'.json?t='+Date.now(),{cache:'no-store'}).then(function(r){
 if(r.status===404){ok=true;total=0;n.textContent='0';return}
 if(!r.ok)throw 0;
 return r.json().then(function(j){ok=true;n.textContent=j.count;total=parseInt(String(j.count).replace(/\D/g,''),10)||0})
