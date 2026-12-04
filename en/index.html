@@ -340,6 +340,16 @@
   .wa-float:hover{ background:#1EBE5A; }
   @media (max-width:640px){ .escrivint .wa-float, .escrivint .pan-mini, .escrivint .pan-teaser{ visibility:hidden; } }
   .wa-float svg{ width:28px; height:28px; fill:#fff; }
+  .noticies-fix{
+    position:fixed; right:20px; bottom:92px; z-index:45; display:flex; align-items:center; gap:8px;
+    padding:11px 18px; border-radius:999px; background:#B3202A; color:#fff; text-decoration:none;
+    font-weight:700; font-size:14px; letter-spacing:0.08em; text-transform:uppercase;
+    border:2px solid var(--gold-light); box-shadow:0 6px 18px rgba(60,10,10,0.38); animation:noticiesPols 1.4s ease-in-out infinite;
+  }
+  .noticies-fix::before{ content:""; width:9px; height:9px; border-radius:50%; background:#fff; flex:none; }
+  @keyframes noticiesPols{ 0%,100%{ transform:scale(1); filter:brightness(1); } 50%{ transform:scale(1.07); filter:brightness(1.18); } }
+  @media (prefers-reduced-motion:reduce){ .noticies-fix{ animation:none; } }
+  @media (max-width:640px){ .noticies-fix{ bottom:168px; right:16px; padding:9px 14px; font-size:13px; } }
 
   .section{ padding:clamp(56px,8vw,96px) 0; border-top:1px solid var(--line); }
   .section-head{ max-width:60ch; margin-bottom:32px; }
@@ -1455,6 +1465,7 @@
     </div>
   </div>
 </dialog>
+<a class="noticies-fix" id="noticiesBtn" href="/noticies/" data-t="navNoticies">News</a>
 <a class="wa-float" id="waFloatBtn" href="https://wa.me/34699088213?text=Hi%2C%20I&#x27;d%20like%20to%20place%20an%20order%20at%20Mulhac%C3%A9n%20fishmonger." target="_blank" rel="noopener" aria-label="Order on WhatsApp">
   <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.06-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Zm0 18a7.94 7.94 0 0 1-4.06-1.11l-.29-.17-3.02.79.8-2.94-.19-.3A7.96 7.96 0 1 1 12 20Zm4.36-5.97c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1-.37-1.9-1.17-.7-.62-1.18-1.39-1.32-1.63-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/></svg>
 </a>
@@ -1536,7 +1547,7 @@
   var X = {
     ca: {
       pageTitle:"Peixateria Mulhacén · Peix i marisc a Castelldefels", pageDesc:"Peix i marisc de llotja a Castelldefels des del 1954. Encarrega per WhatsApp i no facis cua: recollida a la botiga o a domicili, gratis des de 50 €.",
-      navAvui:"Avui tenim", navTaulell:"El taulell", navEncarrec:"Encàrrec", navCuina:"Idees per cuinar", swipeHint:"Llisca per veure'n més →", rnToggle:"Idees de receptes per a Nadal", storyMore:"Llegir més sobre nosaltres", navQuiSom:"Qui som", navSections:"Seccions de la web", navNadal:"Nadal", navOpinions:"Opinions", navOrderBtn:"Fer un encàrrec",
+      navAvui:"Avui tenim", navNoticies:"Notícies", navTaulell:"El taulell", navEncarrec:"Encàrrec", navCuina:"Idees per cuinar", swipeHint:"Llisca per veure'n més →", rnToggle:"Idees de receptes per a Nadal", storyMore:"Llegir més sobre nosaltres", navQuiSom:"Qui som", navSections:"Seccions de la web", navNadal:"Nadal", navOpinions:"Opinions", navOrderBtn:"Fer un encàrrec",
       heroOrderBtn:"Encarrega-ho i no facis cua", heroRating:"4,9 · 39 ressenyes a Google",
       avuiEyebrow:"La pissarra del dia", avuiH2:"Avui tenim",
       avuiLead:"El que ha arribat de la llotja. Toca «El vull» i ho afegim al teu encàrrec.",
@@ -1615,7 +1626,7 @@
     },
     es: {
       pageTitle:"Pescadería Mulhacén · Pescado y marisco en Castelldefels", pageDesc:"Pescado y marisco de lonja en Castelldefels desde 1954. Encarga por WhatsApp y sin colas: recogida en la tienda o a domicilio, gratis desde 50 €.",
-      navAvui:"Hoy tenemos", navTaulell:"El mostrador", navEncarrec:"Encargo", navCuina:"Ideas para cocinar", swipeHint:"Desliza para ver más →", rnToggle:"Ideas de recetas para Navidad", storyMore:"Leer más sobre nosotros", navQuiSom:"Quiénes somos", navSections:"Secciones de la web", navNadal:"Navidad", navOpinions:"Opiniones", navOrderBtn:"Hacer un encargo",
+      navAvui:"Hoy tenemos", navNoticies:"Noticias", navTaulell:"El mostrador", navEncarrec:"Encargo", navCuina:"Ideas para cocinar", swipeHint:"Desliza para ver más →", rnToggle:"Ideas de recetas para Navidad", storyMore:"Leer más sobre nosotros", navQuiSom:"Quiénes somos", navSections:"Secciones de la web", navNadal:"Navidad", navOpinions:"Opiniones", navOrderBtn:"Hacer un encargo",
       heroOrderBtn:"Encárgalo y no hagas cola", heroRating:"4,9 · 39 reseñas en Google",
       avuiEyebrow:"La pizarra del día", avuiH2:"Hoy tenemos",
       avuiLead:"Lo que ha llegado de la lonja. Toca «Lo quiero» y lo añadimos a tu encargo.",
@@ -1726,7 +1737,7 @@
       promoWaLink:"https://wa.me/34699088213?text=" + encodeURIComponent("Hi, I'd like a ticket (décimo) of number {num} for the Christmas Lottery."),
       footBrand:"Mulhacén Fishmonger · Castelldefels · Since 1954",
       waLink:"https://wa.me/34699088213?text=" + encodeURIComponent("Hi, I'd like to place an order at Mulhacén fishmonger."),
-      navAvui:"Today's catch", navTaulell:"Our counter", navEncarrec:"Order", navCuina:"Cooking ideas", swipeHint:"Swipe to see more →", rnToggle:"Christmas recipe ideas", storyMore:"Read more about us", navQuiSom:"About us", navSections:"Page sections", navNadal:"Christmas", navOpinions:"Reviews", navOrderBtn:"Place an order",
+      navAvui:"Today's catch", navNoticies:"News", navTaulell:"Our counter", navEncarrec:"Order", navCuina:"Cooking ideas", swipeHint:"Swipe to see more →", rnToggle:"Christmas recipe ideas", storyMore:"Read more about us", navQuiSom:"About us", navSections:"Page sections", navNadal:"Christmas", navOpinions:"Reviews", navOrderBtn:"Place an order",
       heroOrderBtn:"Order ahead, skip the queue", heroRating:"4.9 · 39 Google reviews",
       avuiEyebrow:"Today's board", avuiH2:"Today we have",
       avuiLead:"Fresh in from the fish market. Tap “I want it” and we'll add it to your order.",
@@ -2385,6 +2396,7 @@
     if(ri && ri.open) ri.addEventListener('close', surt, {once:true}); else surt();
   })();
   function startNadalOrder(){ if(nadalOpen()){ document.getElementById('nadalFlag').checked = true; applyNadalMode(); } }
+  document.getElementById('noticiesBtn').addEventListener('click', function(){ track('noticies'); });
   document.getElementById('nadalBtn').addEventListener('click', function(){ startNadalOrder(); track('nadal/boto'); });
   document.getElementById('bannerBtn').addEventListener('click', function(){ startNadalOrder(); track('nadal/banner'); });
 

@@ -203,7 +203,7 @@ def main():
     for ruta, html_pagina in pagines.items():
         if escriu(ruta, html_pagina):
             canviats.append(ruta)
-    grups = [[("ca", "/"), ("es", "/es/"), ("en", "/en/")]] + grups_landings
+    grups = [[("ca", "/"), ("es", "/es/"), ("en", "/en/")]] + grups_landings + [[("ca", "/noticies/")]]
     if escriu("sitemap.xml", sitemap(grups)):
         canviats.append("sitemap.xml")
     print("Generat: " + (", ".join(canviats) if canviats else "sense canvis"))

@@ -63,4 +63,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/fish-seafood-delivery-castelldefels/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/peix-marisc-domicili-castelldefels/"/>
   </url>
+  <url>
+    <loc>https://mulhacen.cat/noticies/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/noticies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/noticies/"/>
+  </url>
 </urlset>
