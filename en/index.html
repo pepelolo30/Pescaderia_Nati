@@ -719,6 +719,10 @@
   .ri-ara{ font-family:"Yellowtail", "Brush Script MT", cursive; font-size:28px; color:var(--gold-deep); margin:2px 0 0; }
   .ri-body h2{ font-family:"Playfair Display", Georgia, serif; font-size:clamp(25px,4.4vw,33px); line-height:1.15; margin:10px 0 12px; color:var(--ink); }
   .ri-body p{ font-size:16px; line-height:1.6; margin:0 auto 12px; max-width:46ch; }
+  .ri-compte{ display:flex; align-items:center; justify-content:center; gap:14px; margin:6px 0 16px; font-family:"Playfair Display", Georgia, serif; font-size:24px; font-weight:700; color:var(--ink); }
+  .ri-num{ display:inline-flex; align-items:center; justify-content:center; min-width:92px; height:92px; padding:0 12px; border-radius:22px; background:#E04A3F; color:#fff; font-size:60px; line-height:1; box-shadow:0 8px 0 #B8342A, 0 14px 24px rgba(224,74,63,0.35); transform:rotate(-4deg); animation:riBota 1.6s ease-in-out infinite; }
+  .ri-compte.avui .ri-num{ font-size:34px; min-width:0; padding:0 22px; }
+  @keyframes riBota{ 0%,100%{ transform:rotate(-4deg) translateY(0); } 50%{ transform:rotate(3deg) translateY(-6px); } }
   .ri-info{ display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:18px 0 16px; padding:0; list-style:none; }
   .ri-info li{ background:#fff; border:2px dashed var(--gold-light); border-radius:14px; padding:9px 14px; font-weight:700; font-size:15px; color:var(--ink); }
   .ri-info li span{ display:block; font-size:22px; line-height:1.1; margin-bottom:2px; }
@@ -738,10 +742,8 @@
   @media (max-width:640px){
     .ri-body{ padding:84px 16px 22px; }
     .ri-badge{ font-size:11px; padding:6px 11px; }
-    .ri-nom{ margin-top:14px; gap:10px; }
-    .ri-vell{ width:108px; }
-    .ri-logo{ width:130px; }
-    .ri-ara{ font-size:24px; }
+    .ri-compte{ font-size:20px; gap:10px; }
+    .ri-num{ min-width:78px; height:78px; font-size:50px; }
     .ri-body p{ font-size:15px; }
     .ri-info{ gap:6px; flex-wrap:nowrap; }
     .ri-info li{ font-size:12.5px; padding:7px 8px; }
@@ -749,7 +751,7 @@
     .ri-convit{ font-size:18px !important; }
   }
   @media (prefers-reduced-motion: reduce){
-    .ri-dlg[open], .ri-bunting i, .ri-fletxa{ animation:none; }
+    .ri-dlg[open], .ri-bunting i, .ri-num{ animation:none; }
     .ri-confeti{ display:none; }
   }
 
@@ -1436,26 +1438,25 @@
 <dialog class="ri-dlg" id="riDlg" aria-labelledby="riTitle">
   <div class="ri-confeti" id="riConfeti" aria-hidden="true"></div>
   <span class="ri-bunting" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-  <button type="button" class="ri-x" id="riClose" data-t-aria="riClose" aria-label="Tancar" title="Tancar">×</button>
+  <button type="button" class="ri-x" id="riClose" data-t-aria="riClose" aria-label="Close" title="Close">×</button>
   <div class="ri-body">
-    <span class="ri-badge" id="riBadge" data-t="riBadge">Dissabte 12 de desembre · Reinauguració</span>
-    <div class="ri-nom" aria-hidden="true">
-      <img class="ri-vell" src="img/ladorada-logo.webp" width="600" height="448" alt="">
-      <span class="ri-fletxa">➜</span>
-      <img class="ri-logo" src="img/mulhacen-logo.webp" width="900" height="595" alt="">
+    <span class="ri-badge" id="riBadge" data-t="riBadge">Saturday 12 December · Grand reopening</span>
+    <h2 id="riTitle" data-t="riTitle">Countdown to the party! 🎉</h2>
+    <div class="ri-compte" id="riCompte" role="timer">
+      <span class="ri-falten" id="riFalten">Falten</span>
+      <span class="ri-num" id="riNum">8</span>
+      <span class="ri-dies" id="riDies">dies</span>
     </div>
-    <p class="ri-ara" data-t="riAra">Nou nom, la mateixa família!</p>
-    <h2 id="riTitle" data-t="riTitle">Estrenem nom i ho celebrem! 🎉</h2>
-    <p data-t="riP1">La Peixateria La Dorada passa a dir-se <strong>Peixateria Mulhacén</strong>. Som els mateixos de sempre, amb el mateix peix fresc i les mateixes ganes, i ho volem celebrar amb vosaltres amb un bon pica-pica.</p>
+    <p data-t="riP1">Our grand reopening is getting closer every day… and we're already warming up! We're celebrating our new name, <strong>Peixateria Mulhacén</strong>, with some tasty nibbles. 🍾</p>
     <ul class="ri-info">
-      <li><span aria-hidden="true">🎊</span><b data-t="riDia">Dissabte 12/12</b></li>
-      <li><span aria-hidden="true">🕚</span><b data-t="riHora">D'11 a 13 h</b></li>
-      <li><span aria-hidden="true">🍤</span><b data-t="riPica">Pica-pica</b></li>
+      <li><span aria-hidden="true">🎊</span><b data-t="riDia">Saturday 12/12</b></li>
+      <li><span aria-hidden="true">🕚</span><b data-t="riHora">11 am – 1 pm</b></li>
+      <li><span aria-hidden="true">🍤</span><b data-t="riPica">Nibbles</b></li>
     </ul>
-    <p class="ri-convit" data-t="riConvit">Tots els nostres clients hi esteu convidats! 🥳</p>
+    <p class="ri-convit" data-t="riConvit">Remember, you're all invited! 🥳</p>
     <div class="ri-actions">
-      <button type="button" class="ri-ok" id="riOk" data-t="riOk">Hi serem! 🎈</button>
-      <a class="ri-com" id="riCom" href="#visitans" data-t="riCom">Com arribar-hi</a>
+      <button type="button" class="ri-ok" id="riOk" data-t="riOk">We'll be there! 🎈</button>
+      <a class="ri-com" id="riCom" href="#visitans" data-t="riCom">How to get here</a>
     </div>
   </div>
 </dialog>
@@ -1594,8 +1595,8 @@
       panP1:"Aquest Nadal, a més del millor peix, a la Peixateria Mulhacén repartim il·lusió: el <strong>22 de desembre</strong>, el mateix dia que canten El Gordo, <strong>sortegem aquesta panera plena de delícies</strong> entre els nostres clients.",
       panP2:"Si tens cap dubte, pregunta'ns a la botiga. Que la sort (i el bon peix) t'acompanyin! 🍀🐟",
       riBadge:"Dissabte 12 de desembre · Reinauguració", riBadgeAvui:"És avui! · Reinauguració", riAra:"Nou nom, la mateixa família!",
-      riTitle:"Estrenem nom i ho celebrem! 🎉", riP1:"La Peixateria La Dorada passa a dir-se <strong>Peixateria Mulhacén</strong>. Som els mateixos de sempre, amb el mateix peix fresc i les mateixes ganes, i ho volem celebrar amb vosaltres amb un bon pica-pica.",
-      riDia:"Dissabte 12/12", riHora:"D'11 a 13 h", riPica:"Pica-pica", riConvit:"Tots els nostres clients hi esteu convidats! 🥳",
+      riTitle:"Compte enrere per a la festa! 🎉", riP1:"Cada dia en queda menys per a la nostra reinauguració… i ja estem escalfant motors! Estrenem nom, <strong>Peixateria Mulhacén</strong>, i ho celebrarem amb un bon pica-pica. 🍾", riFalten:"Falten", riFalta:"Falta", riDies:"dies", riDia1:"dia", riAvui:"És avui!", riTitleAvui:"Avui és el gran dia! 🎉", riP1Avui:"Ja hi som! Estrenem nom, <strong>Peixateria Mulhacén</strong>, i ho celebrem amb un bon pica-pica. Passeu a brindar amb nosaltres! 🍾",
+      riDia:"Dissabte 12/12", riHora:"D'11 a 13 h", riPica:"Pica-pica", riConvit:"Recordeu que tots hi esteu convidats! 🥳",
       riOk:"Hi serem! 🎈", riCom:"Com arribar-hi", riClose:"Tancar",
       panOk:"Som-hi! 🎉", panMusicOff:"🔇 Apaga la música", panMusicOn:"🔊 Posa la música",
       labelCorreu:"Correu electrònic", legalLink:"Avís legal i privacitat", mapBtn:"Veure el mapa", mapNote:"En carregar-lo, Google pot fer servir galetes.", mapAlt:"Mapa: la Peixateria Mulhacén és al carrer de la Llibertat, 10, de Castelldefels", legalTitle:"Avís legal i privacitat", legalBody:"<h3>Qui som</h3><p>Aquest web és de la Peixateria Mulhacén, que porta <strong>Natividad Pérez Taulats</strong>, autònoma, amb NIF <strong>47615668X</strong>. Adreça: Carrer de la Llibertat, 10, 08860 Castelldefels (Barcelona). Telèfon i WhatsApp: 699 08 82 13. Correu: <a href=\"mailto:info@mulhacen.cat\">info@mulhacen.cat</a>.</p><h3>Les teves dades</h3><p>El formulari d'encàrrec no envia res a cap servidor: prepara un missatge que envies tu mateix per WhatsApp. Les dades que ens hi facilitis (nom, telèfon, adreça i comanda) només les fem servir per preparar i lliurar l'encàrrec i atendre't, perquè ens ho demanes tu. No les cedim a ningú i les guardem el temps necessari per a la comanda i per complir les obligacions legals. WhatsApp és un servei de Meta amb les seves pròpies condicions.</p><p>El teu navegador recorda el nom, l'adreça i l'idioma que tries perquè no els hagis de tornar a escriure. Es queden al teu dispositiu i els pots esborrar quan vulguis.</p><h3>Galetes i estadístiques</h3><p>Aquest web no fa servir galetes, ni pròpies ni de tercers, en obrir-lo. Comptem les visites amb GoatCounter, que no fa servir galetes ni sap qui ets. Les fonts tipogràfiques són al nostre propi servidor. El mapa interactiu de Google Maps només es carrega si toques «Veure el mapa»: llavors Google pot fer servir les seves galetes, segons la seva <a href=\"https://policies.google.com/privacy?hl=ca\" target=\"_blank\" rel=\"noopener\">política de privacitat</a>. El web està allotjat a GitHub Pages (GitHub), que rep l'adreça IP de qui el visita per poder servir-lo. Els vídeos del dia del taulell es serveixen des de pepelolo30.github.io (també GitHub Pages), que rep igualment l'adreça IP.</p><h3>Els teus drets</h3><p>Pots demanar-nos veure, corregir o esborrar les teves dades, o oposar-te que les fem servir, per WhatsApp, per correu o a la botiga. Si creus que no les tractem bé, pots reclamar a l'<a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">Agència Espanyola de Protecció de Dades</a>.</p><h3>Fotos i textos</h3><p>Les fotos i els textos d'aquest web són de la Peixateria Mulhacén. Si els vols fer servir, demana'ns-ho.</p>",
@@ -1672,10 +1673,10 @@
       panEyebrow:"Sorteo de Navidad · 22 de diciembre", panTitle:"¡Jo, jo, jo! ¡Esta cesta puede ser tuya! 🎅",
       panP1:"Esta Navidad, además del mejor pescado, en la Peixateria Mulhacén repartimos ilusión: el <strong>22 de diciembre</strong>, el mismo día que cantan El Gordo, <strong>sorteamos esta cesta llena de delicias</strong> entre nuestros clientes.",
       panP2:"Si tienes cualquier duda, pregúntanos en la tienda. ¡Que la suerte (y el buen pescado) te acompañen! 🍀🐟",
-      riBadge:"Dissabte 12 de desembre · Reinauguració", riBadgeAvui:"És avui! · Reinauguració", riAra:"Nou nom, la mateixa família!",
-      riTitle:"Estrenem nom i ho celebrem! 🎉", riP1:"La Peixateria La Dorada passa a dir-se <strong>Peixateria Mulhacén</strong>. Som els mateixos de sempre, amb el mateix peix fresc i les mateixes ganes, i ho volem celebrar amb vosaltres amb un bon pica-pica.",
-      riDia:"Dissabte 12/12", riHora:"D'11 a 13 h", riPica:"Pica-pica", riConvit:"Tots els nostres clients hi esteu convidats! 🥳",
-      riOk:"Hi serem! 🎈", riCom:"Com arribar-hi", riClose:"Tancar",
+      riBadge:"Sábado 12 de diciembre · Reinauguración", riBadgeAvui:"¡Es hoy! · Reinauguración", riAra:"¡Nuevo nombre, la misma familia!",
+      riTitle:"¡Cuenta atrás para la fiesta! 🎉", riP1:"Cada día queda menos para nuestra reinauguración… ¡y ya estamos calentando motores! Estrenamos nombre, <strong>Peixateria Mulhacén</strong>, y lo celebraremos con un buen picoteo. 🍾", riFalten:"Faltan", riFalta:"Falta", riDies:"días", riDia1:"día", riAvui:"¡Es hoy!", riTitleAvui:"¡Hoy es el gran día! 🎉", riP1Avui:"¡Ya estamos aquí! Estrenamos nombre, <strong>Peixateria Mulhacén</strong>, y lo celebramos con un buen picoteo. ¡Pasad a brindar con nosotros! 🍾",
+      riDia:"Sábado 12/12", riHora:"De 11 a 13 h", riPica:"Picoteo", riConvit:"¡Recordad que estáis todos invitados! 🥳",
+      riOk:"¡Allí estaremos! 🎈", riCom:"Cómo llegar", riClose:"Cerrar",
       panOk:"¡Vamos allá! 🎉", panMusicOff:"🔇 Apagar la música", panMusicOn:"🔊 Poner la música",
       labelCorreu:"Correo electrónico", legalLink:"Aviso legal y privacidad", mapBtn:"Ver el mapa", mapNote:"Al cargarlo, Google puede usar cookies.", mapAlt:"Mapa: la Peixateria Mulhacén está en el carrer de la Llibertat, 10, de Castelldefels", legalTitle:"Aviso legal y privacidad", legalBody:"<h3>Quiénes somos</h3><p>Esta web es de la Peixateria Mulhacén, que lleva <strong>Natividad Pérez Taulats</strong>, autónoma, con NIF <strong>47615668X</strong>. Dirección: Carrer de la Llibertat, 10, 08860 Castelldefels (Barcelona). Teléfono y WhatsApp: 699 08 82 13. Correo: <a href=\"mailto:info@mulhacen.cat\">info@mulhacen.cat</a>.</p><h3>Tus datos</h3><p>El formulario de encargo no envía nada a ningún servidor: prepara un mensaje que mandas tú por WhatsApp. Los datos que nos des (nombre, teléfono, dirección y pedido) solo los usamos para preparar y entregar el encargo y atenderte, porque nos lo pides tú. No los cedemos a nadie y los guardamos el tiempo necesario para el pedido y para cumplir las obligaciones legales. WhatsApp es un servicio de Meta con sus propias condiciones.</p><p>Tu navegador recuerda el nombre, la dirección y el idioma que elijas para que no tengas que volver a escribirlos. Se quedan en tu dispositivo y puedes borrarlos cuando quieras.</p><h3>Cookies y estadísticas</h3><p>Esta web no usa cookies, ni propias ni de terceros, al abrirla. Contamos las visitas con GoatCounter, que no usa cookies ni sabe quién eres. Las fuentes tipográficas están en nuestro propio servidor. El mapa interactivo de Google Maps solo se carga si tocas «Ver el mapa»: entonces Google puede usar sus cookies, según su <a href=\"https://policies.google.com/privacy?hl=es\" target=\"_blank\" rel=\"noopener\">política de privacidad</a>. La web está alojada en GitHub Pages (GitHub), que recibe la dirección IP de quien la visita para poder servirla. Los vídeos del día del mostrador se sirven desde pepelolo30.github.io (también GitHub Pages), que recibe igualmente la dirección IP.</p><h3>Tus derechos</h3><p>Puedes pedirnos ver, corregir o borrar tus datos, u oponerte a que los usemos, por WhatsApp, por correo o en la tienda. Si crees que no los tratamos bien, puedes reclamar a la <a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">Agencia Española de Protección de Datos</a>.</p><h3>Fotos y textos</h3><p>Las fotos y los textos de esta web son de la Peixateria Mulhacén. Si quieres usarlos, pídenoslo.</p>",
       lotsTitle:"Lotes listos para encargar", lotAdd:"Añadir al encargo →",
@@ -1783,10 +1784,10 @@
       panEyebrow:"Christmas raffle · 22 December", panTitle:"Ho, ho, ho! This hamper could be yours! 🎅",
       panP1:"This Christmas we're sharing more than the best fish: on <strong>22 December</strong>, the day of El Gordo, Spain's big Christmas lottery draw, <strong>we're raffling this hamper full of treats</strong> among our customers.",
       panP2:"Any questions? Just ask us in the shop. May luck (and great fish) be with you! 🍀🐟",
-      riBadge:"Dissabte 12 de desembre · Reinauguració", riBadgeAvui:"És avui! · Reinauguració", riAra:"Nou nom, la mateixa família!",
-      riTitle:"Estrenem nom i ho celebrem! 🎉", riP1:"La Peixateria La Dorada passa a dir-se <strong>Peixateria Mulhacén</strong>. Som els mateixos de sempre, amb el mateix peix fresc i les mateixes ganes, i ho volem celebrar amb vosaltres amb un bon pica-pica.",
-      riDia:"Dissabte 12/12", riHora:"D'11 a 13 h", riPica:"Pica-pica", riConvit:"Tots els nostres clients hi esteu convidats! 🥳",
-      riOk:"Hi serem! 🎈", riCom:"Com arribar-hi", riClose:"Tancar",
+      riBadge:"Saturday 12 December · Grand reopening", riBadgeAvui:"It's today! · Grand reopening", riAra:"New name, same family!",
+      riTitle:"Countdown to the party! 🎉", riP1:"Our grand reopening is getting closer every day… and we're already warming up! We're celebrating our new name, <strong>Peixateria Mulhacén</strong>, with some tasty nibbles. 🍾", riFalten:"", riFalta:"", riDies:"days to go!", riDia1:"day to go!", riAvui:"It's today!", riTitleAvui:"Today's the big day! 🎉", riP1Avui:"The day has come! We're celebrating our new name, <strong>Peixateria Mulhacén</strong>, with some tasty nibbles. Come and raise a glass with us! 🍾",
+      riDia:"Saturday 12/12", riHora:"11 am – 1 pm", riPica:"Nibbles", riConvit:"Remember, you're all invited! 🥳",
+      riOk:"We'll be there! 🎈", riCom:"How to get here", riClose:"Close",
       panOk:"Let's go! 🎉", panMusicOff:"🔇 Music off", panMusicOn:"🔊 Music on",
       labelCorreu:"Email", legalLink:"Legal notice and privacy", mapBtn:"Show map", mapNote:"When it loads, Google may use cookies.", mapAlt:"Map: Peixateria Mulhacén is at Carrer de la Llibertat, 10, Castelldefels", legalTitle:"Legal notice and privacy", legalBody:"<h3>Who we are</h3><p>This website belongs to Peixateria Mulhacén, run by <strong>Natividad Pérez Taulats</strong>, self-employed, tax ID (NIF) <strong>47615668X</strong>. Address: Carrer de la Llibertat, 10, 08860 Castelldefels (Barcelona), Spain. Phone and WhatsApp: +34 699 08 82 13. Email: <a href=\"mailto:info@mulhacen.cat\">info@mulhacen.cat</a>.</p><h3>Your data</h3><p>The order form does not send anything to a server: it prepares a message that you send yourself on WhatsApp. We only use the details you give us (name, phone, address and order) to prepare and deliver your order and to help you, because you ask us to. We do not share them with anyone and keep them only as long as the order and the law require. WhatsApp is a Meta service with its own terms.</p><p>Your browser remembers your name, address and chosen language so you don't have to type them again. They stay on your device and you can delete them at any time.</p><h3>Cookies and statistics</h3><p>This website sets no cookies, our own or third-party, when you open it. We count visits with GoatCounter, which uses no cookies and doesn't know who you are. The fonts are served from our own server. The interactive Google Maps map only loads if you tap “Show map”: Google may then use its own cookies, under its <a href=\"https://policies.google.com/privacy?hl=en\" target=\"_blank\" rel=\"noopener\">privacy policy</a>. The website is hosted on GitHub Pages (GitHub), which receives visitors' IP addresses in order to serve it. The counter videos of the day are served from pepelolo30.github.io (also GitHub Pages), which likewise receives the IP address.</p><h3>Your rights</h3><p>You can ask us to see, correct or delete your data, or object to its use, on WhatsApp, by email or in the shop. If you think we are not handling it properly, you can complain to the Spanish Data Protection Agency (<a href=\"https://www.aepd.es\" target=\"_blank\" rel=\"noopener\">AEPD</a>).</p><h3>Photos and texts</h3><p>The photos and texts on this website belong to Peixateria Mulhacén. If you would like to use them, please ask us.</p>",
       lotsTitle:"Ready-to-order boxes", lotAdd:"Add to order →",
@@ -2240,6 +2241,17 @@
     var forca = /[?&]reinauguracio/.test(location.search);
     if(!dlg || !dlg.showModal || !forca && ((R.des && avui < R.des) || isNaN(limit) || Date.now() >= limit)) return;
     if(R.dia && avui === R.dia){ var b = document.getElementById('riBadge'); b.removeAttribute('data-t'); b.textContent = (T[document.documentElement.lang] || T.ca).riBadgeAvui; }
+    window.riCompte = function(){
+      if(!R.dia) return;
+      var t = T[document.documentElement.lang] || T.ca, p = R.dia.split('-'), ara = new Date();
+      var n = Math.round((new Date(+p[0], p[1] - 1, +p[2]) - new Date(ara.getFullYear(), ara.getMonth(), ara.getDate())) / 864e5);
+      document.getElementById('riCompte').classList.toggle('avui', n <= 0);
+      if(n <= 0){ document.getElementById('riTitle').textContent = t.riTitleAvui; document.querySelector('#riDlg [data-t="riP1"]').innerHTML = t.riP1Avui; }
+      document.getElementById('riNum').textContent = n <= 0 ? t.riAvui : n;
+      document.getElementById('riFalten').textContent = n <= 0 ? '' : (n === 1 ? t.riFalta : t.riFalten);
+      document.getElementById('riDies').textContent = n <= 0 ? '' : (n === 1 ? t.riDia1 : t.riDies);
+    };
+    riCompte(); setInterval(riCompte, 60000);
     var conf = document.getElementById('riConfeti'), COLORS = ['#E04A3F','#F2B632','#2F8FD8','#3FAE6A','#D9B98F','#B05FD0'];
     if(!reduceMotion) for(var k = 0; k < 26; k++){
       var c = document.createElement('span');
@@ -2605,6 +2617,7 @@
   function afterLang(lang, t){
     curLang = lang;
     translateIn(document, t);
+    if(window.riCompte) riCompte();
     fillProductList(t);
     renderChips(t);
     renderSpecialHours(t);
