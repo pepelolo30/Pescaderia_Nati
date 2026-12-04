@@ -1,56 +1,76 @@
 {
  "textos": {
-  "Llobarro real 2/3 (1)": {
-   "es": "Lubina real 2/3 (1)",
-   "en": "Sea bass (real) 2/3 (1)"
-  },
   "Salmó": {
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Abadejo": {
-   "es": "Abadejo",
-   "en": "Pollock"
+  "Llobarro real": {
+   "es": "Lubina real",
+   "en": "Sea bass (real)"
   },
-  "Cazon": {
-   "es": "Cazón",
-   "en": "School shark"
+  "Llobarro gran": {
+   "es": "Lubina grande",
+   "en": "Large sea bass"
   },
-  "Cua de rap petita": {
-   "es": "Cola de rape pequeña",
-   "en": "Small monkfish tail"
+  "Orada": {
+   "es": "Dorada",
+   "en": "Sea bream"
   },
-  "Escamarlans grans": {
-   "es": "Cigalas grandes",
-   "en": "Large langoustines"
+  "Orada gran": {
+   "es": "Dorada grande",
+   "en": "Large sea bream"
+  },
+  "Palangre gran": {
+   "es": "Palangre grande",
+   "en": "Large palangre"
+  },
+  "Tonyina": {
+   "es": "Atún",
+   "en": "Tuna"
+  },
+  "Bruixes grans": {
+   "es": "Gallos grandes",
+   "en": "Large megrim"
+  },
+  "Llenguado gran": {
+   "es": "Lenguado grande",
+   "en": "Large sole"
+  },
+  "Gamba petita": {
+   "es": "Gamba pequeña",
+   "en": "Small prawn"
+  },
+  "Gamba gran": {
+   "es": "Gamba grande",
+   "en": "Large prawn"
   },
   "Lluç": {
    "es": "Merluza",
    "en": "Hake"
   },
-  "Gall 800+ A": {
-   "es": "Gallo 800+ A",
-   "en": "Sole 800+ A"
+  "Lluç gran": {
+   "es": "Merluza grande",
+   "en": "Large hake"
   },
-  "Palangre gran A": {
-   "es": "Palangre grande A",
-   "en": "Longline large A"
+  "Escamarlans grans": {
+   "es": "Cigalas grandes",
+   "en": "Large langoustines"
   },
-  "Sardina": {
-   "es": "Sardina",
-   "en": "Sardine"
+  "Sípia petita": {
+   "es": "Sepia pequeña",
+   "en": "Small cuttlefish"
+  },
+  "Calamars grans": {
+   "es": "Calamares grandes",
+   "en": "Large squid"
   },
   "Seitons": {
    "es": "Boquerones",
    "en": "Anchovies"
   },
-  "Cueta de rap A": {
-   "es": "Colita de rape A",
-   "en": "Monkfish tail A"
-  },
-  "Cua de rap": {
-   "es": "Cola de rape",
-   "en": "Monkfish tail"
+  "Sardina": {
+   "es": "Sardina",
+   "en": "Sardine"
   }
  }
 }
