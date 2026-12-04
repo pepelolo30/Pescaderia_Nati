@@ -7,7 +7,7 @@ Salmó | 26,90 €/kg |
 Llobarro real | 32,90 €/kg |
 Llobarro gran | 24,90 €/kg |
 Orada | 18,90 €/kg |
-Orada gran | - |
+Orada gran | 32,90 €/kg |
 Palangre gran | 29,90 €/kg |
 Tonyina | 39,90 €/kg |
 Bruixes grans | 27,90 €/kg |
