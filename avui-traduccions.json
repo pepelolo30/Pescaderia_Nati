@@ -4,73 +4,53 @@
    "es": "Salmón",
    "en": "Salmon"
   },
+  "Llenguado 2/3": {
+   "es": "Lenguado 2/3",
+   "en": "Sole 2/3"
+  },
   "Llobarro real": {
    "es": "Lubina real",
    "en": "Sea bass (real)"
-  },
-  "Llobarro gran": {
-   "es": "Lubina grande",
-   "en": "Large sea bass"
-  },
-  "Orada": {
-   "es": "Dorada",
-   "en": "Sea bream"
-  },
-  "Orada gran": {
-   "es": "Dorada grande",
-   "en": "Large sea bream"
-  },
-  "Palangre gran": {
-   "es": "Palangre grande",
-   "en": "Large palangre"
-  },
-  "Tonyina": {
-   "es": "Atún",
-   "en": "Tuna"
-  },
-  "Bruixes grans": {
-   "es": "Gallos grandes",
-   "en": "Large megrim"
-  },
-  "Llenguado gran": {
-   "es": "Lenguado grande",
-   "en": "Large sole"
-  },
-  "Gamba petita": {
-   "es": "Gamba pequeña",
-   "en": "Small prawn"
-  },
-  "Gamba gran": {
-   "es": "Gamba grande",
-   "en": "Large prawn"
-  },
-  "Lluç": {
-   "es": "Merluza",
-   "en": "Hake"
-  },
-  "Lluç gran": {
-   "es": "Merluza grande",
-   "en": "Large hake"
-  },
-  "Escamarlans grans": {
-   "es": "Cigalas grandes",
-   "en": "Large langoustines"
   },
   "Sípia petita": {
    "es": "Sepia pequeña",
    "en": "Small cuttlefish"
   },
+  "Gamba gran": {
+   "es": "Gamba grande",
+   "en": "Large prawn"
+  },
+  "Gamba petita": {
+   "es": "Gamba pequeña",
+   "en": "Small prawn"
+  },
   "Calamars grans": {
    "es": "Calamares grandes",
    "en": "Large squid"
+  },
+  "Lluç": {
+   "es": "Merluza",
+   "en": "Hake"
   },
   "Seitons": {
    "es": "Boquerones",
    "en": "Anchovies"
   },
-  "Sardina": {
-   "es": "Sardina",
-   "en": "Sardine"
+  "Cua de rap petita": {
+   "es": "Cola de rape pequeña",
+   "en": "Small monkfish tail"
+  },
+  "Llenguado 3/4": {
+   "es": "Lenguado 3/4",
+   "en": "Sole 3/4"
+  },
+  "Xipiro": {
+   "es": "Chipirón",
+   "en": "Baby squid"
+  },
+  "Gall gran": {
+   "es": "Gallo grande",
+   "en": "Large megrim"
   }
  }
 }
