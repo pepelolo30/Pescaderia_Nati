@@ -1,197 +1,197 @@
 {
- "data": "2026-12-04",
- "font": "ia",
+ "data": "2026-12-05",
+ "font": "receptari",
  "receptes": [
+  {
+   "prep": "net",
+   "ca": {
+    "tag": "Arròs · 45 min",
+    "title": "Arròs a la marinera",
+    "body": "Sofregeix la sípia a daus i les gambes, afegeix tomàquet, l'arròs i el doble de fumet calent. 18 minuts sense remenar i 5 de repòs.",
+    "btn": "Encarregar per a arròs →",
+    "prod": "Sípia i gambes per a arròs"
+   },
+   "es": {
+    "tag": "Arroz · 45 min",
+    "title": "Arroz a la marinera",
+    "body": "Sofríe la sepia en dados y las gambas, añade tomate, el arroz y el doble de fumet caliente. 18 minutos sin remover y 5 de reposo.",
+    "btn": "Encargar para arroz →",
+    "prod": "Sepia y gambas para arroz"
+   },
+   "en": {
+    "tag": "Rice · 45 min",
+    "title": "Seafood rice",
+    "body": "Fry diced cuttlefish and prawns, add tomato, the rice and twice its volume of hot stock. 18 minutes without stirring and 5 to rest.",
+    "btn": "Order for rice →",
+    "prod": "Cuttlefish and prawns for rice"
+   }
+  },
   {
    "prep": "forn",
    "ca": {
+    "tag": "Forn · 45 min",
+    "title": "Llobarro al forn amb patates",
+    "body": "Enforna patata i ceba a làmines 25 minuts. Posa-hi el llobarro amb all, julivert i un raig de vi blanc, i 15 minuts més a 190 °C.",
+    "btn": "Encarregar llobarro →",
+    "prod": "Llobarro per al forn"
+   },
+   "es": {
+    "tag": "Horno · 45 min",
+    "title": "Lubina al horno con patatas",
+    "body": "Hornea patata y cebolla en láminas 25 minutos. Pon encima la lubina con ajo, perejil y un chorrito de vino blanco, y 15 minutos más a 190 °C.",
+    "btn": "Encargar lubina →",
+    "prod": "Lubina para horno"
+   },
+   "en": {
+    "tag": "Oven · 45 min",
+    "title": "Baked sea bass with potatoes",
+    "body": "Bake sliced potato and onion for 25 minutes. Lay the sea bass on top with garlic, parsley and white wine, and 15 more minutes at 190 °C.",
+    "btn": "Order sea bass →",
+    "prod": "Sea bass for the oven"
+   }
+  },
+  {
+   "prep": "sal",
+   "ca": {
+    "tag": "Forn · 30 min",
+    "title": "Orada o llobarro a la sal",
+    "body": "Cobreix la peça sencera amb sal grossa humida i forn ben calent uns 20 minuts. Te la deixem buidada però amb les escates.",
+    "btn": "Encarregar per a la sal →",
+    "prod": "Orada o llobarro"
+   },
+   "es": {
+    "tag": "Horno · 30 min",
+    "title": "Dorada o lubina a la sal",
+    "body": "Cubre la pieza entera con sal gruesa húmeda y horno bien caliente unos 20 minutos. Te la dejamos vaciada pero con las escamas.",
+    "btn": "Encargar para la sal →",
+    "prod": "Dorada o lubina"
+   },
+   "en": {
+    "tag": "Oven · 30 min",
+    "title": "Salt-baked bream or sea bass",
+    "body": "Cover the whole fish in damp coarse salt and bake in a very hot oven for about 20 minutes. We gut it but keep the scales on.",
+    "btn": "Order for salt-baking →",
+    "prod": "Bream or sea bass"
+   }
+  },
+  {
+   "prep": "",
+   "ca": {
+    "tag": "Entrant · 10 min",
+    "title": "Llagostins bullits",
+    "body": "Aigua amb molta sal; quan bulli, tira-hi els llagostins i compta 1 o 2 minuts des que torni a bullir. Passa'ls a aigua amb gel.",
+    "btn": "Encarregar llagostins →",
+    "prod": "Llagostins"
+   },
+   "es": {
+    "tag": "Entrante · 10 min",
+    "title": "Langostinos cocidos",
+    "body": "Agua con mucha sal; cuando hierva, echa los langostinos y cuenta 1 o 2 minutos desde que vuelva a hervir. Pásalos a agua con hielo.",
+    "btn": "Encargar langostinos →",
+    "prod": "Langostinos"
+   },
+   "en": {
+    "tag": "Starter · 10 min",
+    "title": "Boiled prawns",
+    "body": "Very salty water; when it boils add the prawns and count 1 or 2 minutes once it returns to the boil. Move them to iced water.",
+    "btn": "Order prawns →",
+    "prod": "Prawns"
+   }
+  },
+  {
+   "prep": "",
+   "ca": {
+    "tag": "Cassola · 15 min",
+    "title": "Cloïsses a la marinera",
+    "body": "Deixa-les en aigua amb sal una hora perquè treguin la sorra. Daura all, una mica de farina i vi blanc, i cou-hi les cloïsses tapades.",
+    "btn": "Encarregar cloïsses →",
+    "prod": "Cloïsses"
+   },
+   "es": {
+    "tag": "Cazuela · 15 min",
+    "title": "Almejas a la marinera",
+    "body": "Déjalas una hora en agua con sal para que suelten la arena. Dora ajo, un poco de harina y vino blanco, y cuece las almejas tapadas.",
+    "btn": "Encargar almejas →",
+    "prod": "Almejas"
+   },
+   "en": {
+    "tag": "Pan · 15 min",
+    "title": "Clams marinière",
+    "body": "Soak them in salted water for an hour to purge sand. Brown garlic, add a little flour and white wine, and cook the clams covered.",
+    "btn": "Order clams →",
+    "prod": "Clams"
+   }
+  },
+  {
+   "prep": "forn",
+   "ca": {
+    "tag": "Forn · 30 min",
+    "title": "Rèmol al forn",
+    "body": "Posa el rèmol sobre un llit de ceba i tomàquet, amb oli i vi blanc. Forn a 200 °C uns 20 minuts, fins que l'espina se separi fàcilment.",
+    "btn": "Encarregar rèmol →",
+    "prod": "Rèmol per al forn"
+   },
+   "es": {
+    "tag": "Horno · 30 min",
+    "title": "Rodaballo al horno",
+    "body": "Pon el rodaballo sobre una cama de cebolla y tomate, con aceite y vino blanco. Horno a 200 °C unos 20 minutos, hasta que la espina se separe fácil.",
+    "btn": "Encargar rodaballo →",
+    "prod": "Rodaballo para horno"
+   },
+   "en": {
+    "tag": "Oven · 30 min",
+    "title": "Baked turbot",
+    "body": "Lay the turbot on onion and tomato with olive oil and white wine. Bake at 200 °C for about 20 minutes, until the bone lifts away easily.",
+    "btn": "Order turbot →",
+    "prod": "Turbot for the oven"
+   }
+  },
+  {
+   "prep": "filets",
+   "ca": {
     "tag": "Forn · 25 min",
-    "title": "Llobarro gran al forn amb patates",
-    "body": "Posa patates tallades i cebes a la safata amb oli i vi blanc a 180 graus. Col·loca el peix al damunt i cou-lo durant vint minuts fins que quedi daurat.",
-    "btn": "Encarregar llobarro gran →",
-    "prod": "Llobarro"
+    "title": "Verat al forn amb tomàquet",
+    "body": "Posa els filets en una safata amb tomàquet a rodanxes, ceba, orenga i oli. Forn a 200 °C uns 12 minuts. Peix blau, saborós i econòmic.",
+    "btn": "Encarregar verat →",
+    "prod": "Verat a filets"
    },
    "es": {
     "tag": "Horno · 25 min",
-    "title": "Lubina grande al horno con patatas",
-    "body": "Pon patatas cortadas y cebollas en la bandeja con aceite y vino blanco a 180 grados. Coloca el pescado encima y hornéalo durante veinte minutos hasta que quede dorado.",
-    "btn": "Encargar lubina grande →",
-    "prod": "Lubina"
+    "title": "Caballa al horno con tomate",
+    "body": "Pon los filetes en una bandeja con tomate en rodajas, cebolla, orégano y aceite. Horno a 200 °C unos 12 minutos. Pescado azul, sabroso y económico.",
+    "btn": "Encargar caballa →",
+    "prod": "Caballa en filetes"
    },
    "en": {
     "tag": "Oven · 25 min",
-    "title": "Large seabass baked with potatoes",
-    "body": "Place sliced potatoes and onions on a tray with oil and white wine at 180 degrees. Put the fish on top and bake for twenty minutes until golden.",
-    "btn": "Order large seabass →",
-    "prod": "Seabass"
-   }
-  },
-  {
-   "prep": "planxa",
-   "ca": {
-    "tag": "Planxa · 8 min",
-    "title": "Tonyina a la planxa amb salsa d'all",
-    "body": "Escalfa la planxa ben calenta amb unes gotes d'oli i marca el tall de tonyina dos minuts per cada costat. Afegeix un picat d'all i julivert abans de servir.",
-    "btn": "Encarregar tonyina →",
-    "prod": "Tonyina"
-   },
-   "es": {
-    "tag": "Plancha · 8 min",
-    "title": "Atún a la plancha con salsa de ajo",
-    "body": "Calienta la plancha bien fuerte con unas gotas de aceite y marca el corte de atún dos minutos por cada lado. Añade un picadillo de ajo y perejil antes de servir.",
-    "btn": "Encargar atún →",
-    "prod": "Atún"
-   },
-   "en": {
-    "tag": "Griddle · 8 min",
-    "title": "Pan-seared tuna with garlic sauce",
-    "body": "Heat a griddle well with a few drops of oil and sear the tuna cut for two minutes on each side. Add minced garlic and parsley before serving.",
-    "btn": "Order tuna →",
-    "prod": "Tuna"
-   }
-  },
-  {
-   "prep": "sopa",
-   "ca": {
-    "tag": "Guisat · 20 min",
-    "title": "Lluç amb patates i brou",
-    "body": "Ofega ceba i tomàquet en una cassola amb oli, afegeix brou de peix i patates a rodanxes. Incorpora el lluç a l'últim moment perquè quedi ben tendre.",
-    "btn": "Encarregar lluç →",
-    "prod": "Lluç"
-   },
-   "es": {
-    "tag": "Guiso · 20 min",
-    "title": "Merluza con patatas y caldo",
-    "body": "Sofríe cebolla y tomate en una cazuela con aceite, añade caldo de pescado y patatas en rodajas. Incorpora la merluza en el último momento para que quede tierna.",
-    "btn": "Encargar merluza →",
-    "prod": "Merluza"
-   },
-   "en": {
-    "tag": "Stew · 20 min",
-    "title": "Hake with potatoes and broth",
-    "body": "Sauté onion and tomato in a pot with oil, add fish broth and sliced potatoes. Add the hake at the very last moment so it stays tender.",
-    "btn": "Order hake →",
-    "prod": "Hake"
+    "title": "Baked mackerel with tomato",
+    "body": "Place the fillets in a tray with sliced tomato, onion, oregano and olive oil. Bake at 200 °C for about 12 minutes. Tasty and affordable oily fish.",
+    "btn": "Order mackerel →",
+    "prod": "Mackerel fillets"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Fregit · 6 min",
-    "title": "Bruixes grans fregides amb farina",
-    "body": "Renta el peix, assaona'l amb sal i passa'l lleugerament per farina de fregir. Fregeix-lo en abundant oli calent fins que quedi ben cruixent.",
-    "btn": "Encarregar bruixes grans →",
-    "prod": "Bruixa"
+    "tag": "Cassola · 50 min",
+    "title": "Calamars farcits",
+    "body": "Farceix els tubs amb les potes picades, ceba, ou dur i pa ratllat. Tanca'ls amb un escuradents i cou-los en salsa de tomàquet 30 minuts.",
+    "btn": "Encarregar calamars →",
+    "prod": "Calamars nets per farcir"
    },
    "es": {
-    "tag": "Frito · 6 min",
-    "title": "Gallos grandes fritos con harina",
-    "body": "Lava el pescado, sazónalo con sal y pásalo ligeramente por harina de freír. Fríelo en abundante aceite caliente hasta que quede bien crujiente.",
-    "btn": "Encargar gallos grandes →",
-    "prod": "Gallo"
+    "tag": "Cazuela · 50 min",
+    "title": "Calamares rellenos",
+    "body": "Rellena los tubos con las patas picadas, cebolla, huevo duro y pan rallado. Ciérralos con un palillo y cuécelos en salsa de tomate 30 minutos.",
+    "btn": "Encargar calamares →",
+    "prod": "Calamares limpios para rellenar"
    },
    "en": {
-    "tag": "Fried · 6 min",
-    "title": "Fried large megrim with flour",
-    "body": "Wash the fish, season with salt, and lightly coat in frying flour. Fry in plenty of hot oil until crispy.",
-    "btn": "Order large megrim →",
-    "prod": "Megrim"
-   }
-  },
-  {
-   "prep": "cru",
-   "ca": {
-    "tag": "Cru · 15 min",
-    "title": "Salmó marinat amb cítrics",
-    "body": "Congela el peix prèviament per seguretat. Talla'l a daus i barreja'l amb suc de llimona, taronja, un raig d'oli i cebollí ben picat.",
-    "btn": "Encarregar salmó →",
-    "prod": "Salmó"
-   },
-   "es": {
-    "tag": "Crudo · 15 min",
-    "title": "Salmón marinado con cítricos",
-    "body": "Congela el pescado previamente por seguridad. Córtalo en dados y mézclalo con zumo de limón, naranja, un chorro de aceite y cebollino picado.",
-    "btn": "Encargar salmón →",
-    "prod": "Salmón"
-   },
-   "en": {
-    "tag": "Raw · 15 min",
-    "title": "Citrus-marinated salmon",
-    "body": "Freeze the fish beforehand for safety. Dice it and mix with lemon juice, orange juice, a drizzle of oil, and minced chives.",
-    "btn": "Order salmon →",
-    "prod": "Salmon"
-   }
-  },
-  {
-   "prep": "sencer",
-   "ca": {
-    "tag": "Forn · 20 min",
-    "title": "Orada a la sal",
-    "body": "Cobreix totalment l'orada amb sal grossa barrejada amb aigua dins d'una safata. Cou-la al forn a 200 graus durant vint minuts i trenca la costra per servir.",
-    "btn": "Encarregar orada →",
-    "prod": "Orada"
-   },
-   "es": {
-    "tag": "Horno · 20 min",
-    "title": "Dorada a la sal",
-    "body": "Cubre totalmente la dorada con sal gorda mezclada con agua en una bandeja. Hornéala a 200 grados durante veinte minutos y rompe la costra para servir.",
-    "btn": "Encargar dorada →",
-    "prod": "Dorada"
-   },
-   "en": {
-    "tag": "Oven · 20 min",
-    "title": "Salt-crusted seabream",
-    "body": "Totally cover the seabream with coarse salt mixed with water in a tray. Bake at 200 degrees for twenty minutes and crack the crust to serve.",
-    "btn": "Order seabream →",
-    "prod": "Seabream"
-   }
-  },
-  {
-   "prep": "net",
-   "ca": {
-    "tag": "Guisat · 15 min",
-    "title": "Sípia petita amb ceba",
-    "body": "Talla la sípia i daura-la en una cassola amb un fons de ceba tallada ben fina. Afegeix un rajolí de conyac i deixa reduir a foc lent.",
-    "btn": "Encarregar sípia petita →",
-    "prod": "Sípia"
-   },
-   "es": {
-    "tag": "Guiso · 15 min",
-    "title": "Sepia pequeña con cebolla",
-    "body": "Corta la sepia y dórala en una cazuela con un fondo de cebolla cortada muy fina. Añade un chorrito de coñac y deja reducir a fuego lento.",
-    "btn": "Encargar sepia pequeña →",
-    "prod": "Sepia"
-   },
-   "en": {
-    "tag": "Stew · 15 min",
-    "title": "Small cuttlefish with onion",
-    "body": "Cut the cuttlefish and brown it in a pot with a base of finely sliced onion. Add a splash of brandy and let it reduce over low heat.",
-    "btn": "Order small cuttlefish →",
-    "prod": "Cuttlefish"
-   }
-  },
-  {
-   "prep": "forn",
-   "ca": {
-    "tag": "Forn · 18 min",
-    "title": "Peix espasa gran al forn amb tomàquet",
-    "body": "Disposa rodanxes de tomàquet i ceba al fons de la safata amb un polsim d'orègan. Posa el peix al damunt amb oli d'oliva i cou a 190 graus.",
-    "btn": "Encarregar peix espasa gran →",
-    "prod": "Peix espasa"
-   },
-   "es": {
-    "tag": "Horno · 18 min",
-    "title": "Pez espada grande al horno con tomate",
-    "body": "Dispón rodajas de tomate y cebolla en el fondo de la bandeja con una pizca de orégano. Pon el pescado encima con aceite de oliva y cuece a 190 grados.",
-    "btn": "Encargar pez espada grande →",
-    "prod": "Pez espada"
-   },
-   "en": {
-    "tag": "Oven · 18 min",
-    "title": "Large swordfish baked with tomato",
-    "body": "Arrange tomato and onion slices at the bottom of the tray with a pinch of oregano. Put the fish on top with olive oil and bake at 190 degrees.",
-    "btn": "Order large swordfish →",
-    "prod": "Swordfish"
+    "tag": "Stew · 50 min",
+    "title": "Stuffed squid",
+    "body": "Fill the tubes with chopped tentacles, onion, boiled egg and breadcrumbs. Close with a toothpick and simmer in tomato sauce for 30 minutes.",
+    "btn": "Order squid →",
+    "prod": "Cleaned squid for stuffing"
    }
   }
  ]
