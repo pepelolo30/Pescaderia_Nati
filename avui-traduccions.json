@@ -4,53 +4,57 @@
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Llenguado 2/3": {
-   "es": "Lenguado 2/3",
-   "en": "Sole 2/3"
-  },
   "Llobarro real": {
    "es": "Lubina real",
    "en": "Sea bass (real)"
+  },
+  "Turbot": {
+   "es": "Rodaballo",
+   "en": "Turbot"
+  },
+  "Llobarro": {
+   "es": "Lubina",
+   "en": "Sea bass"
+  },
+  "Orada": {
+   "es": "Dorada",
+   "en": "Sea bream"
+  },
+  "Sardina": {
+   "es": "Sardina",
+   "en": "Sardine"
+  },
+  "Cueta de rap": {
+   "es": "Colita de rape",
+   "en": "Monkfish tail"
+  },
+  "Gallo": {
+   "es": "Gallo",
+   "en": "Megrim"
   },
   "Sípia petita": {
    "es": "Sepia pequeña",
    "en": "Small cuttlefish"
   },
-  "Gamba gran": {
-   "es": "Gamba grande",
-   "en": "Large prawn"
-  },
-  "Gamba petita": {
-   "es": "Gamba pequeña",
-   "en": "Small prawn"
-  },
-  "Calamars grans": {
-   "es": "Calamares grandes",
-   "en": "Large squid"
-  },
-  "Lluç": {
-   "es": "Merluza",
-   "en": "Hake"
-  },
   "Seitons": {
    "es": "Boquerones",
    "en": "Anchovies"
   },
-  "Cua de rap petita": {
-   "es": "Cola de rape pequeña",
-   "en": "Small monkfish tail"
+  "Palangre gran": {
+   "es": "Palangre grande",
+   "en": "Large palangre"
   },
-  "Llenguado 3/4": {
-   "es": "Lenguado 3/4",
-   "en": "Sole 3/4"
+  "Abadejo": {
+   "es": "Abadejo",
+   "en": "Pollock"
   },
-  "Xipiro": {
-   "es": "Chipirón",
-   "en": "Baby squid"
+  "Tonyina": {
+   "es": "Atún",
+   "en": "Tuna"
   },
-  "Gall gran": {
-   "es": "Gallo grande",
-   "en": "Large megrim"
+  "Calamars grans": {
+   "es": "Calamares grandes",
+   "en": "Large squid"
   }
  }
 }
