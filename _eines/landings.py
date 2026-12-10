@@ -26,9 +26,9 @@ NADAL = {
     "ca": {
         "url": "/marisc-nadal-castelldefels/",
         "title": "Marisc per Nadal a Castelldefels · Peixateria Mulhacén",
-        "desc": "Reserva el marisc i el peix de Nadal a Castelldefels i recull-lo sense cues el 24 i el 31 de desembre. Llagostins, gambes, escamarlans i més, des del 1954.",
+        "desc": "Marisc de Nadal a Castelldefels: reserva el marisc i el peix per Nadal i Cap d'Any i recull-lo sense cues el 24 i el 31 de desembre, o te'l portem a casa. Llagostins, gambes, escamarlans i més.",
         "h1": "Marisc per Nadal a Castelldefels",
-        "intro": "A la Peixateria Mulhacén triem cada matí el millor de la llotja des del 1954. Per Nadal i Cap d'Any, reserva amb temps el marisc i el peix de les festes: t'ho preparem tal com ho vols i el reculls sense fer cua, o te'l portem a casa a Castelldefels.",
+        "intro": "A la Peixateria Mulhacén triem cada matí el millor de la llotja des del 1954. Per Nadal i Cap d'Any, reserva amb temps el marisc de Nadal i el peix de les festes a Castelldefels: t'ho preparem tal com ho vols i el reculls sense fer cua, o te'l portem a casa a Castelldefels.",
         "wa": "Hola, voldria fer un encàrrec de Nadal.",
         "waBtn": "Reservar per WhatsApp",
         "howTitle": "Com funciona",
@@ -371,11 +371,11 @@ def pagina_domicili(lang, T, cfg, pagines):
 DOMICILI = {
     "ca": {
         "url": "/peix-marisc-domicili-castelldefels/",
-        "title": "Peix i marisc a domicili a Castelldefels · Peixateria Mulhacén",
-        "desc": "Peix i marisc de llotja a domicili a Castelldefels, net i a punt per cuinar. Encarrega per WhatsApp: lliurament gratuït a partir de 50 €. Des del 1954.",
+        "title": "Peix a domicili a Castelldefels · Peix i marisc fresc · Peixateria Mulhacén",
+        "desc": "Peix a domicili a Castelldefels: peix fresc i marisc de llotja, net i a punt per cuinar. Encarrega per WhatsApp: lliurament gratuït a partir de 50 €. Des del 1954.",
         "eyebrow": "Peix a domicili a Castelldefels",
         "h1": "Peix i marisc a domicili a Castelldefels",
-        "intro": "Triem cada matí el millor de la llotja i t'ho portem a casa, a Castelldefels, preparat tal com ho demanaries al taulell. Encarrega-ho per WhatsApp i acordem amb tu l'hora del lliurament. Gratuït a partir de 50 € de compra.",
+        "intro": "Peix fresc a domicili a Castelldefels: triem cada matí el millor de la llotja i t'ho portem a casa, preparat tal com ho demanaries al taulell. Encarrega-ho per WhatsApp i acordem amb tu l'hora del lliurament. Gratuït a partir de 50 € de compra.",
         "wa": "Hola, voldria fer un encàrrec a domicili.",
         "waBtn": "Demanar per WhatsApp",
         "formBtn": "Fer l'encàrrec al web",
