@@ -1,197 +1,197 @@
 {
- "data": "2026-12-09",
- "font": "ia",
+ "data": "2026-12-10",
+ "font": "receptari",
  "receptes": [
   {
-   "prep": "forn",
+   "prep": "planxa",
    "ca": {
-    "tag": "Forn · 25 min",
-    "title": "Turbot al forn amb llit de patates i alls",
-    "body": "Col·loca les patates a làmines fines com a base i enforna-les deu minuts. Després afegeix el turbot amb un raig de vi blanc, alls laminats i enforna-ho a cent vuitanta graus.",
-    "btn": "Encarregar turbot →",
-    "prod": "Turbot"
+    "tag": "Planxa · 8 min",
+    "title": "Escamarlans a la planxa",
+    "body": "Obre'ls per la meitat, posa-hi un fil d'oli i sal, i a la planxa ben calenta 2 minuts per la carn i 1 per la closca.",
+    "btn": "Encarregar escamarlans →",
+    "prod": "Escamarlans"
    },
    "es": {
-    "tag": "Horno · 25 min",
-    "title": "Rodaballo al horno con cama de patatas y ajos",
-    "body": "Coloca las patatas en láminas finas como base y hornéalas diez minutos. Después añade el rodaballo con un chorro de vino blanco, ajos laminados y hornéalo a ciento ochenta grados.",
-    "btn": "Encargar rodaballo →",
-    "prod": "Rodaballo"
+    "tag": "Plancha · 8 min",
+    "title": "Cigalas a la plancha",
+    "body": "Ábrelas por la mitad, un hilo de aceite y sal, y a la plancha bien caliente 2 minutos por la carne y 1 por el caparazón.",
+    "btn": "Encargar cigalas →",
+    "prod": "Cigalas"
    },
    "en": {
-    "tag": "Oven · 25 min",
-    "title": "Baked turbot on a bed of potatoes and garlic",
-    "body": "Place thinly sliced potatoes as a base and bake for ten minutes. Then add the turbot with a splash of white wine, sliced garlic, and bake at one hundred and eighty degrees.",
-    "btn": "Order turbot →",
-    "prod": "Turbot"
+    "tag": "Grill · 8 min",
+    "title": "Grilled langoustines",
+    "body": "Split them in half, add a drizzle of oil and salt, and grill on a very hot griddle 2 minutes flesh side and 1 on the shell.",
+    "btn": "Order langoustines →",
+    "prod": "Langoustines"
    }
   },
   {
-   "prep": "cru",
+   "prep": "net",
    "ca": {
-    "tag": "Marinat · 15 min",
-    "title": "Seitons en vinagre i oli d'oliva verge",
-    "body": "Neteja bé els seitons i congela'ls durant cinc dies abans de marinar-los. Després cobreix-los amb vinagre, amaneix-los amb oli d'oliva verge, all picat i julivert fresc.",
-    "btn": "Encarregar seitons →",
-    "prod": "Seitons"
+    "tag": "Fregit · 15 min",
+    "title": "Molls fregits",
+    "body": "Enfarina'ls sencers i nets, i fregeix-los en oli ben calent 3 minuts per costat. Amb una amanida de tomàquet són un àpat.",
+    "btn": "Encarregar molls →",
+    "prod": "Molls nets"
    },
    "es": {
-    "tag": "Marinado · 15 min",
-    "title": "Boquerones en vinagre y aceite de oliva virgen",
-    "body": "Limpia bien los boquerones y congélalos durante cinco días antes de marinarlos. Después cúbrelos con vinagre, alíñalos con aceite de oliva virgen, ajo picado y perejil fresco.",
-    "btn": "Encargar boquerones →",
-    "prod": "Boquerones"
+    "tag": "Frito · 15 min",
+    "title": "Salmonetes fritos",
+    "body": "Enharínalos enteros y limpios, y fríelos en aceite bien caliente 3 minutos por lado. Con una ensalada de tomate son una comida.",
+    "btn": "Encargar salmonetes →",
+    "prod": "Salmonetes limpios"
    },
    "en": {
-    "tag": "Marinated · 15 min",
-    "title": "Anchovies in vinegar and virgin olive oil",
-    "body": "Clean the anchovies well and freeze them for five days before marinating. Then cover them in vinegar, season with virgin olive oil, minced garlic, and fresh parsley.",
-    "btn": "Order anchovies →",
-    "prod": "Anchovies"
+    "tag": "Fried · 15 min",
+    "title": "Fried red mullet",
+    "body": "Flour them whole and cleaned, and fry in very hot oil for 3 minutes per side. With a tomato salad they make a meal.",
+    "btn": "Order red mullet →",
+    "prod": "Cleaned red mullet"
+   }
+  },
+  {
+   "prep": "",
+   "ca": {
+    "tag": "Tapa · 5 min",
+    "title": "Navalles a la planxa",
+    "body": "Renta-les bé i a la planxa molt calenta fins que s'obrin, 1 o 2 minuts. Un raig d'oli amb all i julivert picats.",
+    "btn": "Encarregar navalles →",
+    "prod": "Navalles"
+   },
+   "es": {
+    "tag": "Tapa · 5 min",
+    "title": "Navajas a la plancha",
+    "body": "Lávalas bien y a la plancha muy caliente hasta que se abran, 1 o 2 minutos. Un chorrito de aceite con ajo y perejil picados.",
+    "btn": "Encargar navajas →",
+    "prod": "Navajas"
+   },
+   "en": {
+    "tag": "Tapa · 5 min",
+    "title": "Grilled razor clams",
+    "body": "Rinse them well and grill on a very hot griddle until they open, 1 or 2 minutes. Drizzle with oil, chopped garlic and parsley.",
+    "btn": "Order razor clams →",
+    "prod": "Razor clams"
    }
   },
   {
    "prep": "rodanxes",
    "ca": {
-    "tag": "Guisat · 35 min",
-    "title": "Suquet de cueta de rap amb patates i picada",
-    "body": "Enrosseix les patates amb un sofregit de ceba i tomàquet, cobrint-ho tot amb brou de peix. Afegeix la cueta de rap i una picada d'ametlles en els últims deu minuts.",
+    "tag": "Cassola · 40 min",
+    "title": "Suquet de rap",
+    "body": "Sofregeix all i tomàquet, afegeix patata a rodanxes i fumet, i quan sigui gairebé cuita posa-hi el rap 8 minuts. Acaba amb una picada d'ametlla.",
     "btn": "Encarregar rap →",
-    "prod": "Rap"
+    "prod": "Rap a rodanxes"
    },
    "es": {
-    "tag": "Guiso · 35 min",
-    "title": "Suquet de cola de rape con patatas y majado",
-    "body": "Dora las patatas con un sofrito de cebolla y tomate, cubriéndolo todo con caldo de pescado. Añade la cola de rape y un majado de almendras en los últimos diez minutos.",
+    "tag": "Cazuela · 40 min",
+    "title": "Suquet de rape",
+    "body": "Sofríe ajo y tomate, añade patata en rodajas y fumet, y cuando esté casi hecha pon el rape 8 minutos. Termina con un majado de almendra.",
     "btn": "Encargar rape →",
-    "prod": "Rape"
+    "prod": "Rape en rodajas"
    },
    "en": {
-    "tag": "Stew · 35 min",
-    "title": "Monkfish tail stew with potatoes and picada",
-    "body": "Brown the potatoes with a tomato and onion sauce, covering everything with fish stock. Add the monkfish tail and an almond picada during the last ten minutes.",
+    "tag": "Stew · 40 min",
+    "title": "Catalan monkfish stew",
+    "body": "Fry garlic and tomato, add sliced potato and fish stock, and when almost done add the monkfish for 8 minutes. Finish with crushed almonds.",
     "btn": "Order monkfish →",
-    "prod": "Monkfish"
-   }
-  },
-  {
-   "prep": "net",
-   "ca": {
-    "tag": "Fregit · 10 min",
-    "title": "Sardines arrebossades amb farina de blat de moro",
-    "body": "Obre les sardines netes, passa-les per farina de blat de moro i treu l'excés. Fregeix-les en oli d'oliva ben calent durant dos minuts per cada costat fins que quedin cruixents.",
-    "btn": "Encarregar sardines →",
-    "prod": "Sardina"
-   },
-   "es": {
-    "tag": "Frito · 10 min",
-    "title": "Sardinas rebozadas con harina de maíz",
-    "body": "Abre las sardinas limpias, pásalas por harina de maíz y retira el exceso. Fríelas en aceite de oliva bien caliente durante dos minutos por lado hasta que queden crujientes.",
-    "btn": "Encargar sardinas →",
-    "prod": "Sardina"
-   },
-   "en": {
-    "tag": "Fried · 10 min",
-    "title": "Deep-fried sardines coated in cornflour",
-    "body": "Open the clean sardines, coat them in cornflour, and shake off any excess. Fry them in very hot olive oil for two minutes per side until crisp.",
-    "btn": "Order sardines →",
-    "prod": "Sardine"
-   }
-  },
-  {
-   "prep": "net",
-   "ca": {
-    "tag": "Guisat · 30 min",
-    "title": "Sípia petita guisada amb pèsols de temporada",
-    "body": "Sofregeix ceba picada ben a poc a poc fins que quedi caramel·litzada i afegeix-hi la sípia petita. Incorpora els pèsols amb un raig de vi blanc i deixa-ho coure tapat.",
-    "btn": "Encarregar sípia →",
-    "prod": "Sípia"
-   },
-   "es": {
-    "tag": "Guiso · 30 min",
-    "title": "Sepia pequeña guisada con guisantes de temporada",
-    "body": "Sofríe cebolla picada muy despacio hasta que quede caramelizada y añade la sepia pequeña. Incorpora los guisantes con un chorro de vino blanco y déjalo cocer tapado.",
-    "btn": "Encargar sepia →",
-    "prod": "Sepia"
-   },
-   "en": {
-    "tag": "Stew · 30 min",
-    "title": "Baby cuttlefish stewed with seasonal peas",
-    "body": "Sauté chopped onion very slowly until caramelized and add the baby cuttlefish. Stir in the peas with a splash of white wine and leave to simmer covered.",
-    "btn": "Order cuttlefish →",
-    "prod": "Cuttlefish"
-   }
-  },
-  {
-   "prep": "sopa",
-   "ca": {
-    "tag": "Sopa · 40 min",
-    "title": "Sopa tradicional d'abadejo amb arròs",
-    "body": "Prepara un brou concentrat coent l'abadejo amb verduretes i una mica de pebre vermell. Afegeix-hi l'arròs deu minuts abans de servir perquè quedi al punt exactament.",
-    "btn": "Encarregar abadejo →",
-    "prod": "Abadejo"
-   },
-   "es": {
-    "tag": "Sopa · 40 min",
-    "title": "Sopa tradicional de abadejo con arroz",
-    "body": "Prepara un caldo concentrado cociendo el abadejo con verduritas y un poco de pimentón. Añade el arroz diez minutos antes de servir para que quede en su punto exacto.",
-    "btn": "Encargar abadejo →",
-    "prod": "Abadejo"
-   },
-   "en": {
-    "tag": "Soup · 40 min",
-    "title": "Traditional pollack soup with rice",
-    "body": "Prepare a rich broth by simmering pollack with diced vegetables and a touch of paprika. Add the rice ten minutes before serving so it cooks to the exact right point.",
-    "btn": "Order pollack →",
-    "prod": "Pollack"
+    "prod": "Monkfish in steaks"
    }
   },
   {
    "prep": "filets",
    "ca": {
-    "tag": "Planxa · 10 min",
-    "title": "Gall a la planxa amb salsa de llimona i tàperes",
-    "body": "Marca els filets de gall a la planxa ben calenta un minut per cada costat. Prepara una salsa ràpida a la paella amb un fil d'oli, suc de llimona i tàperes.",
-    "btn": "Encarregar gall →",
-    "prod": "Gall"
+    "tag": "Forn · 25 min",
+    "title": "Bacallà a la llauna",
+    "body": "Enfarina els talls, daura'ls i posa'ls en una safata. Sofregeix all i pebre vermell, afegeix vi blanc, rega el bacallà i forn 10 minuts.",
+    "btn": "Encarregar bacallà →",
+    "prod": "Bacallà a talls"
    },
    "es": {
-    "tag": "Plancha · 10 min",
-    "title": "Gallo a la plancha con salsa de limón y alcaparras",
-    "body": "Marca los filetes de gallo en la plancha bien caliente un minuto por cada lado. Prepara una salsa rápida en la sartén con un hilo de aceite, jugo de limón y alcaparras.",
-    "btn": "Encargar gallo →",
-    "prod": "Gallo"
+    "tag": "Horno · 25 min",
+    "title": "Bacalao a la llauna",
+    "body": "Enharina los trozos, dóralos y ponlos en una bandeja. Sofríe ajo y pimentón, añade vino blanco, riega el bacalao y horno 10 minutos.",
+    "btn": "Encargar bacalao →",
+    "prod": "Bacalao en trozos"
    },
    "en": {
-    "tag": "Grill · 10 min",
-    "title": "Grilled megrim sole with lemon and caper sauce",
-    "body": "Sear the megrim sole fillets on a very hot grill for one minute per side. Prepare a quick pan sauce with a drizzle of oil, lemon juice, and capers.",
-    "btn": "Order megrim sole →",
-    "prod": "Megrim sole"
+    "tag": "Oven · 25 min",
+    "title": "Catalan-style baked cod",
+    "body": "Flour the pieces, brown them and place in a tray. Fry garlic and paprika, add white wine, pour over the cod and bake 10 minutes.",
+    "btn": "Order cod →",
+    "prod": "Cod pieces"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Guisat · 45 min",
-    "title": "Calamars grans en la seva tinta amb arròs blanc",
-    "body": "Talla els calamars i cou-los a foc lent amb ceba picada, tomàquet i la seva pròpia tinta. Acompanya aquest guisat tradicional amb una mica d'arròs blanc bullit.",
-    "btn": "Encarregar calamars →",
-    "prod": "Calamar"
+    "tag": "Paella · 15 min",
+    "title": "Llenguado a la mantega",
+    "body": "Enfarina'l lleugerament i daura'l en mantega 3 minuts per costat. Afegeix suc de llimona i julivert a la mantega i rega-hi el peix.",
+    "btn": "Encarregar llenguado →",
+    "prod": "Llenguado net"
    },
    "es": {
-    "tag": "Guiso · 45 min",
-    "title": "Calamares grandes en su tinta con arroz blanco",
-    "body": "Corta los calamares y guísalos a fuego lento con cebolla picada, tomate y su propia tinta. Acompaña este guiso tradicional con un poco de arroz blanco cocido.",
-    "btn": "Encargar calamares →",
-    "prod": "Calamar"
+    "tag": "Sartén · 15 min",
+    "title": "Lenguado a la mantequilla",
+    "body": "Enharínalo ligeramente y dóralo en mantequilla 3 minutos por lado. Añade zumo de limón y perejil a la mantequilla y riega el pescado.",
+    "btn": "Encargar lenguado →",
+    "prod": "Lenguado limpio"
    },
    "en": {
-    "tag": "Stew · 45 min",
-    "title": "Large squid stewed in its own ink with white rice",
-    "body": "Slice the squid and simmer slowly with chopped onion, tomato, and its own ink. Serve this traditional stew accompanied by a side of boiled white rice.",
+    "tag": "Pan · 15 min",
+    "title": "Sole meunière",
+    "body": "Dust lightly in flour and brown in butter for 3 minutes per side. Add lemon juice and parsley to the butter and spoon it over the fish.",
+    "btn": "Order sole →",
+    "prod": "Cleaned sole"
+   }
+  },
+  {
+   "prep": "rodanxes",
+   "ca": {
+    "tag": "Cassola · 20 min",
+    "title": "Lluç en salsa verda",
+    "body": "Daura all en oli, afegeix una cullerada de farina, julivert i un got de fumet. Cou-hi les rodanxes de lluç 6 minuts movent la cassola.",
+    "btn": "Encarregar lluç →",
+    "prod": "Lluç a rodanxes"
+   },
+   "es": {
+    "tag": "Cazuela · 20 min",
+    "title": "Merluza en salsa verde",
+    "body": "Dora ajo en aceite, añade una cucharada de harina, perejil y un vaso de fumet. Cuece las rodajas de merluza 6 minutos moviendo la cazuela.",
+    "btn": "Encargar merluza →",
+    "prod": "Merluza en rodajas"
+   },
+   "en": {
+    "tag": "Pan · 20 min",
+    "title": "Hake in green sauce",
+    "body": "Brown garlic in oil, stir in a spoon of flour, parsley and a glass of stock. Cook the hake steaks for 6 minutes, swirling the pan.",
+    "btn": "Order hake →",
+    "prod": "Hake steaks"
+   }
+  },
+  {
+   "prep": "net",
+   "ca": {
+    "tag": "Fregit · 20 min",
+    "title": "Calamars a la romana",
+    "body": "Talla'ls a anelles, passa'ls per farina i ou batut i fregeix-los en oli ben calent fins que siguin daurats. Servits amb llimona.",
+    "btn": "Encarregar calamars →",
+    "prod": "Calamars nets"
+   },
+   "es": {
+    "tag": "Frito · 20 min",
+    "title": "Calamares a la romana",
+    "body": "Córtalos en anillas, pásalos por harina y huevo batido y fríelos en aceite bien caliente hasta dorarlos. Con limón.",
+    "btn": "Encargar calamares →",
+    "prod": "Calamares limpios"
+   },
+   "en": {
+    "tag": "Fried · 20 min",
+    "title": "Fried calamari rings",
+    "body": "Cut into rings, dip in flour and beaten egg and fry in very hot oil until golden. Serve with lemon.",
     "btn": "Order squid →",
-    "prod": "Squid"
+    "prod": "Cleaned squid"
    }
   }
  ]
