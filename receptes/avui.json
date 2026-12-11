@@ -1,197 +1,197 @@
 {
- "data": "2026-12-10",
- "font": "ia",
+ "data": "2026-12-11",
+ "font": "receptari",
  "receptes": [
   {
-   "prep": "planxa",
+   "prep": "rodanxes",
    "ca": {
-    "tag": "Guisat · 25 min",
-    "title": "Calamars grans amb ceba confitada",
-    "body": "Talla els calamars a anelles i enrosseix-los a la paella amb una mica d'oli. Afegeix molta ceba en tires fines i deixa-ho coure a foc lent fins que quedi ben melós.",
-    "btn": "Encarregar calamars →",
-    "prod": "Calamars"
+    "tag": "Planxa · 8 min",
+    "title": "Tonyina a la planxa",
+    "body": "Talls gruixuts, planxa molt calenta i només 1 minut per costat perquè quedi rosada per dins. Sal en escates i un raig d'oli.",
+    "btn": "Encarregar tonyina →",
+    "prod": "Tonyina a rodanxes"
    },
    "es": {
-    "tag": "Guiso · 25 min",
-    "title": "Calamares grandes con cebolla confitada",
-    "body": "Corta los calamares en anillas y dóralos en la sartén con un poco de aceite. Añade abundante cebolla en tiras finas y deja cocer a fuego lento hasta que quede muy meloso.",
-    "btn": "Encargar calamares →",
-    "prod": "Calamares"
+    "tag": "Plancha · 8 min",
+    "title": "Atún a la plancha",
+    "body": "Rodajas gruesas, plancha muy caliente y solo 1 minuto por lado para que quede rosado por dentro. Sal en escamas y un chorrito de aceite.",
+    "btn": "Encargar atún →",
+    "prod": "Atún en rodajas"
    },
    "en": {
-    "tag": "Stew · 25 min",
-    "title": "Large squid with caramelized onions",
-    "body": "Cut the squid into rings and brown them in a pan with a little oil. Add plenty of sliced onion and simmer on low heat until soft and tender.",
-    "btn": "Order squid →",
-    "prod": "Squid"
-   }
-  },
-  {
-   "prep": "cru",
-   "ca": {
-    "tag": "Marinat · 10 min",
-    "title": "Tàrtar de gamba gran amb alvocat",
-    "body": "Assegura't de congelar la gamba prèviament durant cinc dies. Pica la carn a ganivet, barreja-la amb alvocat a daus, un raig de llimona, oli d'oliva i un punt de sal.",
-    "btn": "Encarregar gambes →",
-    "prod": "Gamba"
-   },
-   "es": {
-    "tag": "Marinado · 10 min",
-    "title": "Tartar de gamba grande con aguacate",
-    "body": "Asegúrate de congelar la gamba previamente durante cinco días. Pica la carne a cuchillo, mézclala con aguacate en dados, un chorro de limón, aceite de oliva y sal.",
-    "btn": "Encargar gambas →",
-    "prod": "Gamba"
-   },
-   "en": {
-    "tag": "Marinated · 10 min",
-    "title": "Large prawn tartar with avocado",
-    "body": "Make sure to freeze the prawns for five days beforehand. Dice the meat with a knife, mix with cubed avocado, a squeeze of lemon, olive oil, and salt.",
-    "btn": "Order prawns →",
-    "prod": "Prawns"
-   }
-  },
-  {
-   "prep": "forn",
-   "ca": {
-    "tag": "Forn · 20 min",
-    "title": "Cua de rap petita al forn amb verduretes",
-    "body": "Posa la cua de rap en una font amb pastanaga i carbassó en tires. Afegeix un raig de vi blanc, oli i enforna a 180 graus durant quinze minuts.",
-    "btn": "Encarregar rap →",
-    "prod": "Rap"
-   },
-   "es": {
-    "tag": "Horno · 20 min",
-    "title": "Colita de rape pequeña al horno con verduras",
-    "body": "Coloca la cola de rape en una fuente con zanahoria y calabacín en tiras. Añade un chorro de vino blanco, aceite y hornea a 180 grados durante quince minutos.",
-    "btn": "Encargar rape →",
-    "prod": "Rape"
-   },
-   "en": {
-    "tag": "Oven · 20 min",
-    "title": "Baked small monkfish tail with vegetables",
-    "body": "Place the monkfish tail in a baking dish with julienned carrots and zucchini. Add a splash of white wine, oil, and bake at 180°C for fifteen minutes.",
-    "btn": "Order monkfish →",
-    "prod": "Monkfish"
-   }
-  },
-  {
-   "prep": "sopa",
-   "ca": {
-    "tag": "Sopa · 30 min",
-    "title": "Arròs caldós amb gamba petita i alls tendres",
-    "body": "Fes un sofregit amb els alls tendres i tomàquet ratllat a la cassola. Afegeix l'arròs, el brou de peix i incorpora la gamba petita just l'últim minut de cocció.",
-    "btn": "Encarregar gambes →",
-    "prod": "Gamba"
-   },
-   "es": {
-    "tag": "Sopa · 30 min",
-    "title": "Arroz caldoso con gamba pequeña y ajetes",
-    "body": "Haz un sofrito con los ajetes y tomate rallado en la cazuela. Añade el arroz, el caldo de pescado e incorpora la gamba pequeña justo en el último minuto de cocción.",
-    "btn": "Encargar gambas →",
-    "prod": "Gamba"
-   },
-   "en": {
-    "tag": "Soup · 30 min",
-    "title": "Brothy rice with small prawns and garlic sprouts",
-    "body": "Sauté tender garlic and grated tomato in a pot. Add rice, fish stock, and toss in the small prawns during the very last minute of cooking.",
-    "btn": "Order prawns →",
-    "prod": "Prawns"
+    "tag": "Grill · 8 min",
+    "title": "Seared tuna steak",
+    "body": "Thick steaks, very hot griddle and just 1 minute per side so it stays pink inside. Flaky salt and a drizzle of oil.",
+    "btn": "Order tuna →",
+    "prod": "Tuna steaks"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Fregit · 10 min",
-    "title": "Seitons arrebossats amb llimona",
-    "body": "Neteja els seitons retirant l'espina central i passa'ls per farina de blat. Fregeix-los en oli ben calent durant un minut i serveix-los amb un tall de llimona.",
+    "tag": "Arròs · 45 min",
+    "title": "Arròs a la marinera",
+    "body": "Sofregeix la sípia a daus i les gambes, afegeix tomàquet, l'arròs i el doble de fumet calent. 18 minuts sense remenar i 5 de repòs.",
+    "btn": "Encarregar per a arròs →",
+    "prod": "Sípia i gambes per a arròs"
+   },
+   "es": {
+    "tag": "Arroz · 45 min",
+    "title": "Arroz a la marinera",
+    "body": "Sofríe la sepia en dados y las gambas, añade tomate, el arroz y el doble de fumet caliente. 18 minutos sin remover y 5 de reposo.",
+    "btn": "Encargar para arroz →",
+    "prod": "Sepia y gambas para arroz"
+   },
+   "en": {
+    "tag": "Rice · 45 min",
+    "title": "Seafood rice",
+    "body": "Fry diced cuttlefish and prawns, add tomato, the rice and twice its volume of hot stock. 18 minutes without stirring and 5 to rest.",
+    "btn": "Order for rice →",
+    "prod": "Cuttlefish and prawns for rice"
+   }
+  },
+  {
+   "prep": "",
+   "ca": {
+    "tag": "Bullit · 50 min",
+    "title": "Pop a la gallega",
+    "body": "Escalda'l tres cops en aigua bullint i cou-lo 40 minuts. Talla'l a rodanxes sobre patata bullida amb oli, sal grossa i pebre vermell.",
+    "btn": "Encarregar pop →",
+    "prod": "Pop"
+   },
+   "es": {
+    "tag": "Cocido · 50 min",
+    "title": "Pulpo a la gallega",
+    "body": "Asústalo tres veces en agua hirviendo y cuécelo 40 minutos. Córtalo en rodajas sobre patata cocida con aceite, sal gruesa y pimentón.",
+    "btn": "Encargar pulpo →",
+    "prod": "Pulpo"
+   },
+   "en": {
+    "tag": "Boiled · 50 min",
+    "title": "Galician-style octopus",
+    "body": "Dip it three times in boiling water, then cook 40 minutes. Slice over boiled potato with olive oil, coarse salt and paprika.",
+    "btn": "Order octopus →",
+    "prod": "Octopus"
+   }
+  },
+  {
+   "prep": "filets",
+   "ca": {
+    "tag": "Marinat · 1 dia",
+    "title": "Seitons en vinagre",
+    "body": "Congela'ls 5 dies abans per seguretat. Deixa'ls en vinagre i sal 8 hores, escorre'ls i cobreix-los d'oli amb all i julivert.",
     "btn": "Encarregar seitons →",
-    "prod": "Seitons"
+    "prod": "Seitons a filets"
    },
    "es": {
-    "tag": "Frito · 10 min",
-    "title": "Boquerones rebozados con limón",
-    "body": "Limpia los boquerones retirando la espina central y pásalos por harina de trigo. Fríelos en abundante aceite caliente durante un minuto y sirve con limón.",
+    "tag": "Marinado · 1 día",
+    "title": "Boquerones en vinagre",
+    "body": "Congélalos 5 días antes por seguridad. Déjalos en vinagre y sal 8 horas, escúrrelos y cúbrelos de aceite con ajo y perejil.",
     "btn": "Encargar boquerones →",
-    "prod": "Boquerones"
+    "prod": "Boquerones en filetes"
    },
    "en": {
-    "tag": "Fried · 10 min",
-    "title": "Crispy fried anchovies with lemon",
-    "body": "Clean the anchovies by removing the central bone and coat them in flour. Fry in very hot oil for one minute and serve immediately with a lemon wedge.",
+    "tag": "Marinated · 1 day",
+    "title": "Anchovies in vinegar",
+    "body": "Freeze them for 5 days first for safety. Leave in vinegar and salt for 8 hours, drain and cover with oil, garlic and parsley.",
     "btn": "Order anchovies →",
-    "prod": "Anchovies"
+    "prod": "Anchovy fillets"
    }
   },
   {
-   "prep": "planxa",
+   "prep": "net",
    "ca": {
-    "tag": "Planxa · 15 min",
-    "title": "Escamarlans grans saltats amb all i julivert",
-    "body": "Obre els escamarlans per la meitat al llarg amb un ganivet de cuina. Posa'ls a la paella ben calenta per la part de la carn amb oli, all picat i julivert fresc.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
+    "tag": "Cassola · 15 min",
+    "title": "Musclos a la marinera",
+    "body": "Sofregeix ceba i all, afegeix tomàquet i un raig de vi blanc. Hi tires els musclos, tapes i en 5 minuts estan oberts.",
+    "btn": "Encarregar musclos →",
+    "prod": "Musclos nets"
    },
    "es": {
-    "tag": "Plancha · 15 min",
-    "title": "Cigalas grandes salteadas con ajo y perejil",
-    "body": "Abre las cigalas por la mitad a lo largo con un cuchillo afilado. Ponlas en la sartén muy caliente por el lado de la carne con aceite, ajo picado y perejil fresco.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
+    "tag": "Cazuela · 15 min",
+    "title": "Mejillones a la marinera",
+    "body": "Sofríe cebolla y ajo, añade tomate y un chorrito de vino blanco. Echa los mejillones, tapa y en 5 minutos están abiertos.",
+    "btn": "Encargar mejillones →",
+    "prod": "Mejillones limpios"
    },
    "en": {
-    "tag": "Grill · 15 min",
-    "title": "Sautéed large langoustines with garlic",
-    "body": "Cut the langoustines in half lengthwise using a sharp knife. Place them flesh-side down in a very hot pan with olive oil, minced garlic, and fresh parsley.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
+    "tag": "Pot · 15 min",
+    "title": "Mussels marinière",
+    "body": "Fry onion and garlic, add tomato and a splash of white wine. Add the mussels, cover, and in 5 minutes they open.",
+    "btn": "Order mussels →",
+    "prod": "Cleaned mussels"
    }
   },
   {
-   "prep": "rodanxes",
+   "prep": "forn",
    "ca": {
-    "tag": "Guisat · 30 min",
-    "title": "Cua de rap petita amb salsa de tomàquet",
-    "body": "Enrosseix els talls de rap prèviament enfarinats en una cassola. Afegeix salsa de tomàquet casolana amb un toc de pebre vermell i cuina deu minuts.",
-    "btn": "Encarregar rap →",
-    "prod": "Rap"
+    "tag": "Forn · 45 min",
+    "title": "Llobarro al forn amb patates",
+    "body": "Enforna patata i ceba a làmines 25 minuts. Posa-hi el llobarro amb all, julivert i un raig de vi blanc, i 15 minuts més a 190 °C.",
+    "btn": "Encarregar llobarro →",
+    "prod": "Llobarro per al forn"
    },
    "es": {
-    "tag": "Guiso · 30 min",
-    "title": "Colita de rape pequeña en salsa de tomate",
-    "body": "Dora los trozos de rape previamente enharinados en una cazuela. Añade salsa de tomate casera con un toque de pimentón y deja cocinar durante diez minutos.",
-    "btn": "Encargar rape →",
-    "prod": "Rape"
+    "tag": "Horno · 45 min",
+    "title": "Lubina al horno con patatas",
+    "body": "Hornea patata y cebolla en láminas 25 minutos. Pon encima la lubina con ajo, perejil y un chorrito de vino blanco, y 15 minutos más a 190 °C.",
+    "btn": "Encargar lubina →",
+    "prod": "Lubina para horno"
    },
    "en": {
-    "tag": "Stew · 30 min",
-    "title": "Small monkfish tail in tomato sauce",
-    "body": "Lightly flour and brown the monkfish pieces in a shallow pot. Add homemade tomato sauce with a pinch of paprika and simmer gently for ten minutes.",
-    "btn": "Order monkfish →",
-    "prod": "Monkfish"
+    "tag": "Oven · 45 min",
+    "title": "Baked sea bass with potatoes",
+    "body": "Bake sliced potato and onion for 25 minutes. Lay the sea bass on top with garlic, parsley and white wine, and 15 more minutes at 190 °C.",
+    "btn": "Order sea bass →",
+    "prod": "Sea bass for the oven"
    }
   },
   {
-   "prep": "cru",
+   "prep": "",
    "ca": {
-    "tag": "Marinat · 15 min",
-    "title": "Ceviche de calamar gran amb llima i coriandre",
-    "body": "Recorda congelar el calamar prèviament durant cinc dies. Talla'l en tires molt fines i marina'l vint minuts amb suc de llima, ceba vermella i coriandre picat.",
-    "btn": "Encarregar calamars →",
-    "prod": "Calamars"
+    "tag": "Cassola · 15 min",
+    "title": "Cloïsses a la marinera",
+    "body": "Deixa-les en aigua amb sal una hora perquè treguin la sorra. Daura all, una mica de farina i vi blanc, i cou-hi les cloïsses tapades.",
+    "btn": "Encarregar cloïsses →",
+    "prod": "Cloïsses"
    },
    "es": {
-    "tag": "Marinado · 15 min",
-    "title": "Ceviche de calamar grande con lima y cilantro",
-    "body": "Recuerda congelar el calamar previamente durante cinco días. Córtalo en tiras muy finas y marínalo veinte minutos con jugo de lima, cebolla morada y cilantro.",
-    "btn": "Encargar calamares →",
-    "prod": "Calamares"
+    "tag": "Cazuela · 15 min",
+    "title": "Almejas a la marinera",
+    "body": "Déjalas una hora en agua con sal para que suelten la arena. Dora ajo, un poco de harina y vino blanco, y cuece las almejas tapadas.",
+    "btn": "Encargar almejas →",
+    "prod": "Almejas"
    },
    "en": {
-    "tag": "Marinated · 15 min",
-    "title": "Large squid ceviche with lime and cilantro",
-    "body": "Remember to freeze the squid for five days in advance. Slice it into very thin strips and marinate for twenty minutes in lime juice, red onion, and cilantro.",
-    "btn": "Order squid →",
-    "prod": "Squid"
+    "tag": "Pan · 15 min",
+    "title": "Clams marinière",
+    "body": "Soak them in salted water for an hour to purge sand. Brown garlic, add a little flour and white wine, and cook the clams covered.",
+    "btn": "Order clams →",
+    "prod": "Clams"
+   }
+  },
+  {
+   "prep": "forn",
+   "ca": {
+    "tag": "Forn · 45 min",
+    "title": "Besuc al forn",
+    "body": "Fes un llit de patata i ceba i enforna'l 20 minuts. Posa-hi el besuc amb llimona i 20 minuts més a 180 °C. Acaba'l amb un sofregit d'all i vinagre.",
+    "btn": "Encarregar besuc →",
+    "prod": "Besuc per al forn"
+   },
+   "es": {
+    "tag": "Horno · 45 min",
+    "title": "Besugo al horno",
+    "body": "Haz una cama de patata y cebolla y hornéala 20 minutos. Pon el besugo con limón y 20 minutos más a 180 °C. Termínalo con un refrito de ajo y vinagre.",
+    "btn": "Encargar besugo →",
+    "prod": "Besugo para horno"
+   },
+   "en": {
+    "tag": "Oven · 45 min",
+    "title": "Baked sea bream",
+    "body": "Bake a bed of potato and onion for 20 minutes. Add the bream with lemon and bake 20 more at 180 °C. Finish with garlic fried in oil and a dash of vinegar.",
+    "btn": "Order sea bream →",
+    "prod": "Sea bream for the oven"
    }
   }
  ]
