@@ -1,12 +1,40 @@
 {
  "textos": {
-  "Cua de rap petita": {
-   "es": "Cola de rape pequeña",
-   "en": "Small monkfish tail"
+  "Peix espasa gran": {
+   "es": "Pez espada grande",
+   "en": "Large swordfish"
   },
-  "Escamarlans grans": {
-   "es": "Cigalas grandes",
-   "en": "Large langoustines"
+  "Tonyina": {
+   "es": "Atún",
+   "en": "Tuna"
+  },
+  "Llobarro real": {
+   "es": "Lubina real",
+   "en": "Sea bass (real)"
+  },
+  "Rèmol": {
+   "es": "Rodaballo",
+   "en": "Turbot"
+  },
+  "Llobarro": {
+   "es": "Lubina",
+   "en": "Sea bass"
+  },
+  "Cua de rap (1)": {
+   "es": "Cola de rape (1)",
+   "en": "Monkfish tail (1)"
+  },
+  "Cua de rap (2)": {
+   "es": "Cola de rape (2)",
+   "en": "Monkfish tail (2)"
+  },
+  "Gall": {
+   "es": "Gallo",
+   "en": "Megrim"
+  },
+  "Lluç": {
+   "es": "Merluza",
+   "en": "Hake"
   },
   "Gamba petita": {
    "es": "Gamba pequeña",
@@ -16,9 +44,21 @@
    "es": "Gamba grande",
    "en": "Large prawn"
   },
-  "Calamars grans": {
-   "es": "Calamares grandes",
-   "en": "Large squid"
+  "Sípia petita": {
+   "es": "Sepia pequeña",
+   "en": "Small cuttlefish"
+  },
+  "Escamarlans mitjans": {
+   "es": "Cigalas medianas",
+   "en": "Medium langoustines"
+  },
+  "Tallarines": {
+   "es": "Coquinas",
+   "en": "Wedge clams"
+  },
+  "Salmó": {
+   "es": "Salmón",
+   "en": "Salmon"
   },
   "Seitons": {
    "es": "Boquerones",

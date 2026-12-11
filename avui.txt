@@ -2,10 +2,20 @@
 # Aquest arxiu el genera el publicador del servidor a partir de Fotos_Pescaderia/AAAAMMDD/pissarra.txt
 # Una línia per producte:   Nom | preu | nota   (el preu i la nota són opcionals)
 
-data: 2026-12-10
-Cua de rap petita | 32,90 €/kg |
-Escamarlans grans | 89,00 €/kg |
-Gamba petita | 49,90 €/kg |
-Gamba gran | 110,00 €/kg |
-Calamars grans | 27,90 €/kg |
+data: 2026-12-11
+Peix espasa gran | 38,90 €/kg |
+Tonyina | 42,00 €/kg |
+Llobarro real | 28,90 €/kg |
+Rèmol | 32,90 €/kg |
+Llobarro | 24,90 €/kg |
+Cua de rap (1) | 44,90 €/kg |
+Cua de rap (2) | 44,90 €/kg |
+Gall | 29,90 €/kg |
+Lluç | 22,90 €/kg |
+Gamba petita | 59,00 €/kg |
+Gamba gran | 120,00 €/kg |
+Sípia petita | 29,90 €/kg |
+Escamarlans mitjans | 79,00 €/kg |
+Tallarines | 39,90 €/kg |
+Salmó | 26,90 €/kg |
 Seitons | 10,90 €/kg |
