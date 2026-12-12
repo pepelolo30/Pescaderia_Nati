@@ -3,195 +3,195 @@
  "font": "ia",
  "receptes": [
   {
-   "prep": "planxa",
-   "ca": {
-    "tag": "Planxa · 10 min",
-    "title": "Escamarlans flambejats amb brandy",
-    "body": "Obre els escamarlans per la meitat i marca'ls a la planxa molt calenta amb un raig d'oli. Afegeix el brandy, flambeja amb cura un minut i serveix-los immediatament.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
-   },
-   "es": {
-    "tag": "Plancha · 10 min",
-    "title": "Cigalas flameadas con brandy",
-    "body": "Abre las cigalas por la mitad y márcalas en la plancha muy caliente con un chorro de aceite. Añade el brandy, flamea con cuidado un minuto y sírvelas inmediatamente.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
-   },
-   "en": {
-    "tag": "Grill · 10 min",
-    "title": "Flambéed langoustines with brandy",
-    "body": "Slice the langoustines in half and sear them on a hot griddle with olive oil. Add the brandy, flambé carefully for one minute and serve immediately.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
-   }
-  },
-  {
-   "prep": "sopa",
-   "ca": {
-    "tag": "Guisat · 45 min",
-    "title": "Suquet d'escamarlans i patates",
-    "body": "Sofregeix all, tomàquet i una picada d'ametlles en una cassola. Afegeix les patates trencades, el fumet i cuina-ho fins que estiguin tendres; afegeix els escamarlans al final.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
-   },
-   "es": {
-    "tag": "Guiso · 45 min",
-    "title": "Suquet de cigalas y patatas",
-    "body": "Sofríe ajo, tomate y una picada de almendras en una cazuela. Añade las patatas cascadas, el caldo y cocina hasta que estén tiernas; incorpora las cigalas al final.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
-   },
-   "en": {
-    "tag": "Stew · 45 min",
-    "title": "Langoustine and potato stew",
-    "body": "Sauté garlic, tomato and crushed almonds in a pot. Add chunked potatoes, fish stock and simmer until tender; stir in the langoustines right at the end.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
-   }
-  },
-  {
    "prep": "forn",
    "ca": {
-    "tag": "Forn · 15 min",
-    "title": "Escamarlans al forn amb all i julivert",
-    "body": "Col·loca els escamarlans en una safata de forn i cobreix-los amb una picada d'all, julivert i oli d'oliva. Enforna a 200°C durant vuit minuts fins que estiguin daurats.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
+    "tag": "Forn · 25 min",
+    "title": "Lluç al forn amb llit de patates i tomàquet",
+    "body": "Talla les patates fines i enforna-les deu minuts. Afegeix el lluç a sobre amb un raig de vi blanc i cou-ho tot quinze minuts més a cent vuitanta graus.",
+    "btn": "Encarregar lluç →",
+    "prod": "lluç"
    },
    "es": {
-    "tag": "Horno · 15 min",
-    "title": "Cigalas al horno con ajo y perejil",
-    "body": "Coloca las cigalas en una bandeja de horno y cúbrelas con un majado de ajo, perejil y aceite de oliva. Hornea a 200°C durante ocho minutos hasta que se doren.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
+    "tag": "Horno · 25 min",
+    "title": "Merluza al horno con cama de patatas y tomate",
+    "body": "Corta las patatas finas y hornéalas diez minutos. Añade la merluza encima con un chorro de vino blanco y cocina todo quince minutos más a ciento ochenta grados.",
+    "btn": "Encargar merluza →",
+    "prod": "merluza"
    },
    "en": {
-    "tag": "Oven · 15 min",
-    "title": "Baked langoustines with garlic and parsley",
-    "body": "Place the langoustines on a baking tray and top with minced garlic, parsley and olive oil. Bake at 200°C for eight minutes until lightly browned.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
-   }
-  },
-  {
-   "prep": "cru",
-   "ca": {
-    "tag": "Marinat · 20 min",
-    "title": "Carpaccio d'escamarlans i llima",
-    "body": "Congela prèviament el peix. Lamina les cues aixafades d'escamarlà i amaneix-les amb suc de llima, oli d'oliva verge i un toc de sal en escates abans de servir.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
-   },
-   "es": {
-    "tag": "Marinado · 20 min",
-    "title": "Carpaccio de cigalas y lima",
-    "body": "Congela previamente el pescado. Lamina las colas chafadas de cigala y alíñalas con zumo de lima, aceite de oliva virgen y un toque de sal en escamas antes de servir.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
-   },
-   "en": {
-    "tag": "Marinated · 20 min",
-    "title": "Langoustine and lime carpaccio",
-    "body": "Freeze the fish beforehand. Thinly flatten the langoustine tails and dress with lime juice, extra virgin olive oil and sea salt flakes right before serving.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
+    "tag": "Oven · 25 min",
+    "title": "Baked hake with sliced potatoes and tomato",
+    "body": "Slice the potatoes thinly and bake for ten minutes. Place the hake on top with a splash of white wine and bake for fifteen more minutes at one hundred eighty degrees.",
+    "btn": "Order hake →",
+    "prod": "hake"
    }
   },
   {
    "prep": "sopa",
    "ca": {
-    "tag": "Sopa · 40 min",
-    "title": "Crema fina d'escamarlans",
-    "body": "Sofregeix els caps d'escamarlà amb ceba i porro, flameja amb rom i afegeix aigua. Cuina el brou, tritura-ho bé i passa-ho pel xinès per aconseguir una textura fina.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
+    "tag": "Sopa · 30 min",
+    "title": "Arròs caldós de marisc amb gamba petita",
+    "body": "Sofregeix all, ceba i tomàquet, afegeix l'arròs i el brou de peix. Incorpora la gamba petita durant els últims dos minuts de cocció.",
+    "btn": "Encarregar gamba petita →",
+    "prod": "gamba"
    },
    "es": {
-    "tag": "Sopa · 40 min",
-    "title": "Crema fina de cigalas",
-    "body": "Sofríe las cabezas de cigala con cebolla y puerro, flamea con ron y añade agua. Cuece el caldo, tritura bien y pásalo por un chino para obtener una textura fina.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
+    "tag": "Sopa · 30 min",
+    "title": "Arroz caldoso de marisco con gamba pequeña",
+    "body": "Sofríe ajo, cebolla y tomate, añade el arroz y el caldo de pescado. Incorpora la gamba pequeña durante los últimos dos minutos de cocción.",
+    "btn": "Encargar gamba pequeña →",
+    "prod": "gamba"
    },
    "en": {
-    "tag": "Soup · 40 min",
-    "title": "Cream of langoustine soup",
-    "body": "Sauté the langoustine heads with onion and leek, flambé with rum and add water. Simmer the broth, blend thoroughly and strain through a fine sieve.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
+    "tag": "Soup · 30 min",
+    "title": "Seafood rice soup with small prawns",
+    "body": "Sauté garlic, onion, and tomato, then add rice and fish stock. Stir in the small prawns during the last two minutes of cooking.",
+    "btn": "Order small prawns →",
+    "prod": "prawn"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Fregit · 15 min",
-    "title": "Escamarlans arrebossats amb panko",
-    "body": "Pela les cues d'escamarlà, passa-les per farina, ou batut i panko ben cruixent. Fregeix-les en oli d'oliva ben calent durant dos minuts fins que es daurin.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
+    "tag": "Guisat · 40 min",
+    "title": "Sípia petita guisada amb pèsols i ceba",
+    "body": "Enrosseix la ceba picada en una cassola i afegeix la sípia petita. Incorpora els pèsols i una mica de brou, i deixa-ho coure a foc lent mitja hora.",
+    "btn": "Encarregar sípia petita →",
+    "prod": "sípia"
    },
    "es": {
-    "tag": "Frito · 15 min",
-    "title": "Cigalas rebozadas con panko",
-    "body": "Pela las colas de cigala, pásalas por harina, huevo batido y panko crujiente. Fríelas en abundante aceite de oliva muy caliente durante dos minutos hasta dorarlas.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
+    "tag": "Guiso · 40 min",
+    "title": "Sepia pequeña guisada con guisantes y cebolla",
+    "body": "Dora la cebolla picada en una cazuela y añade la sepia pequeña. Incorpora los guisantes y un poco de caldo, y déjalo cocer a fuego lento media hora.",
+    "btn": "Encargar sepia pequeña →",
+    "prod": "sepia"
    },
    "en": {
-    "tag": "Fried · 15 min",
-    "title": "Crispy panko fried langoustines",
-    "body": "Shell the langoustine tails, coat them in flour, beaten egg and crispy panko. Deep-fry in hot olive oil for two minutes until golden brown.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
+    "tag": "Stew · 40 min",
+    "title": "Small cuttlefish stewed with peas and onion",
+    "body": "Brown the chopped onion in a pot and add the small cuttlefish. Add the peas and a bit of broth, and let it simmer for half an hour.",
+    "btn": "Order small cuttlefish →",
+    "prod": "cuttlefish"
+   }
+  },
+  {
+   "prep": "sencer",
+   "ca": {
+    "tag": "Forn · 35 min",
+    "title": "Turbot al forn amb allada i vinagre",
+    "body": "Posa el turbot en una safata amb un fil d'oli i enforna a dos-cents graus durant trenta minuts. Sofregeix alls laminats, afegeix un raig de vinagre i aboca-ho a sobre.",
+    "btn": "Encarregar turbot →",
+    "prod": "turbot"
+   },
+   "es": {
+    "tag": "Horno · 35 min",
+    "title": "Rodaballo al horno con ajada y vinagre",
+    "body": "Pon el rodaballo en una fuente con un hilo de aceite y hornea a doscientos grados durante treinta minutos. Sofríe ajos laminados, añade un chorro de vinagre y viértelo encima.",
+    "btn": "Encargar rodaballo →",
+    "prod": "rodaballo"
+   },
+   "en": {
+    "tag": "Oven · 35 min",
+    "title": "Baked turbot with garlic and vinegar sauce",
+    "body": "Place the turbot in a baking dish with oil and bake at two hundred degrees for thirty minutes. Fry sliced garlic, add a splash of vinegar, and pour it over.",
+    "btn": "Order turbot →",
+    "prod": "turbot"
    }
   },
   {
    "prep": "planxa",
    "ca": {
-    "tag": "Pasta · 25 min",
-    "title": "Tallarines amb escamarlans i bitxo",
-    "body": "Dora alls laminats i un bitxo en oli, i salta-hi les cues d'escamarlà un minut. Barreja-ho immediatament amb els tallarines bullits al dente i julivert picat.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
+    "tag": "Planxa · 12 min",
+    "title": "Sardina a la planxa amb sal gruixuda",
+    "body": "Escalfa bé la planxa amb unes gotes d'oli. Cuina la sardina dos o tres minuts per costat i escampa-hi sal gruixuda just abans de servir.",
+    "btn": "Encarregar sardina →",
+    "prod": "sardina"
    },
    "es": {
-    "tag": "Pasta · 25 min",
-    "title": "Tallarines con cigalas y guindilla",
-    "body": "Dora ajos laminados y guindilla en aceite, y saltea las colas de cigala un minuto. Mezcla inmediatamente con los tallarines cocidos al dente y perejil picado.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
+    "tag": "Plancha · 12 min",
+    "title": "Sardina a la plancha con sal gorda",
+    "body": "Calienta bien la plancha con unas gotas de aceite. Cocina la sardina dos o tres minutos por lado y espolvorea sal gorda justo antes de servir.",
+    "btn": "Encargar sardina →",
+    "prod": "sardina"
    },
    "en": {
-    "tag": "Pasta · 25 min",
-    "title": "Tagliatelle with langoustines and chilli",
-    "body": "Sauté sliced garlic and chilli in oil, then toss the langoustine tails for one minute. Combine immediately with al dente cooked tagliatelle and fresh parsley.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
+    "tag": "Griddle · 12 min",
+    "title": "Grilled sardine with coarse salt",
+    "body": "Heat the griddle well with a few drops of oil. Cook the sardine for two to three minutes per side and sprinkle coarse salt just before serving.",
+    "btn": "Order sardine →",
+    "prod": "sardine"
    }
   },
   {
-   "prep": "planxa",
+   "prep": "cru",
    "ca": {
-    "tag": "Wok · 15 min",
-    "title": "Escamarlans saltats amb verdures",
-    "body": "Talla pebrot, ceba i carbassó en tires i salta-ho al wok a foc viu. Incorpora els escamarlans al final amb un darrer raig de salsa de soja.",
-    "btn": "Encarregar escamarlans →",
-    "prod": "Escamarlans"
+    "tag": "Marinat · 15 min",
+    "title": "Seitons marinats en vinagre de poma",
+    "body": "Congela el peix prèviament quaranta-vuit hores. Descongela, cobreix els seitons amb vinagre de poma durant dues hores i serveix-los amb oli d'oliva i all picat.",
+    "btn": "Encarregar seitons →",
+    "prod": "seitons"
    },
    "es": {
-    "tag": "Wok · 15 min",
-    "title": "Cigalas salteadas con verduras",
-    "body": "Corta pimiento, cebolla y calabacín en tiras y saltéalos en el wok a fuego fuerte. Incorpora las cigalas al final junto con un último chorro de salsa de soja.",
-    "btn": "Encargar cigalas →",
-    "prod": "Cigalas"
+    "tag": "Marinado · 15 min",
+    "title": "Boquerones marinados en vinagre de manzana",
+    "body": "Congela el pescado previamente cuarenta y ocho horas. Descongela, cubre los boquerones con vinagre de manzana durante dos horas y sírvelos con aceite de oliva y ajo picado.",
+    "btn": "Encargar boquerones →",
+    "prod": "boquerones"
    },
    "en": {
-    "tag": "Wok · 15 min",
-    "title": "Stir-fried langoustines with vegetables",
-    "body": "Slice bell pepper, onion and zucchini into strips and stir-fry in a hot wok. Add the langoustines right at the end with a splash of soy sauce.",
-    "btn": "Order langoustines →",
-    "prod": "Langoustines"
+    "tag": "Marinated · 15 min",
+    "title": "Marinated anchovies in apple cider vinegar",
+    "body": "Freeze the fish forty-eight hours prior to prep. Thaw, cover the anchovies in cider vinegar for two hours, and serve with olive oil and minced garlic.",
+    "btn": "Order anchovies →",
+    "prod": "anchovies"
+   }
+  },
+  {
+   "prep": "rodanxes",
+   "ca": {
+    "tag": "Fritura · 15 min",
+    "title": "Calamars grans a la romana ben cruixents",
+    "body": "Talla el calamar gran en anelles i passa-les per farina i ou batut. Fregeix-ho en abundant oli ben calent fins que estiguin daurades.",
+    "btn": "Encarregar calamars grans →",
+    "prod": "calamars"
+   },
+   "es": {
+    "tag": "Fritura · 15 min",
+    "title": "Calamares grandes a la romana crujientes",
+    "body": "Corta el calamar grande en anillas y pásalas por harina y huevo batido. Fríelas en abundante aceite muy caliente hasta que queden doradas.",
+    "btn": "Encargar calamares grandes →",
+    "prod": "calamares"
+   },
+   "en": {
+    "tag": "Frying · 15 min",
+    "title": "Crispy fried large squid rings",
+    "body": "Slice the large squid into rings and coat them in flour and beaten egg. Deep-fry in plenty of hot oil until golden brown.",
+    "btn": "Order large squid →",
+    "prod": "squid"
+   }
+  },
+  {
+   "prep": "filets",
+   "ca": {
+    "tag": "Planxa · 10 min",
+    "title": "Salmó a la planxa amb salsa de mostassa",
+    "body": "Marca el filet de salmó per la part de la pell a foc mitjà durant quatre minuts. Dona-li la volta dos minuts més i acompanya-ho amb una mica de salsa de mostassa.",
+    "btn": "Encarregar salmó →",
+    "prod": "salmó"
+   },
+   "es": {
+    "tag": "Plancha · 10 min",
+    "title": "Salmón a la plancha con salsa de mostaza",
+    "body": "Marca el filete de salmón por la parte de la piel a fuego medio durante cuatro minutos. Dale la vuelta dos minutos más y acompaña con un poco de salsa de mostaza.",
+    "btn": "Encargar salmón →",
+    "prod": "salmón"
+   },
+   "en": {
+    "tag": "Griddle · 10 min",
+    "title": "Pan-seared salmon with mustard sauce",
+    "body": "Sear the salmon fillet skin-side down over medium heat for four minutes. Flip for two more minutes and serve with a spoonful of mustard sauce.",
+    "btn": "Order salmon →",
+    "prod": "salmon"
    }
   }
  ]
