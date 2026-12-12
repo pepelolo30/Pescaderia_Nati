@@ -1,8 +1,60 @@
 {
  "textos": {
-  "Que tiene ahora mismo Escamerla?": {
-   "es": "Que tiene ahora mismo Escamerla?",
-   "en": "Que tiene ahora mismo Escamerla?"
+  "Lluç": {
+   "es": "Merluza",
+   "en": "Hake"
+  },
+  "Gamba petita": {
+   "es": "Gamba pequeña",
+   "en": "Small prawn"
+  },
+  "Gamba gran": {
+   "es": "Gamba grande",
+   "en": "Large prawn"
+  },
+  "Sípia petita": {
+   "es": "Sepia pequeña",
+   "en": "Small cuttlefish"
+  },
+  "Turbot": {
+   "es": "Rodaballo",
+   "en": "Turbot"
+  },
+  "Orada": {
+   "es": "Dorada",
+   "en": "Sea bream"
+  },
+  "Sardina": {
+   "es": "Sardina",
+   "en": "Sardine"
+  },
+  "Escamarlans grans": {
+   "es": "Cigalas grandes",
+   "en": "Large langoustines"
+  },
+  "Salmó": {
+   "es": "Salmón",
+   "en": "Salmon"
+  },
+  "Seitons": {
+   "es": "Boquerones",
+   "en": "Anchovies"
+  },
+  "Calamars grans": {
+   "es": "Calamares grandes",
+   "en": "Large squid"
+  },
+  "Cueta de rap": {
+   "es": "Colita de rape",
+   "en": "Monkfish tail"
+  },
+  "Cua de rap": {
+   "es": "Cola de rape",
+   "en": "Monkfish tail"
+  },
+  "Palangre gran": {
+   "es": "Palangre grande",
+   "en": "Large palangre"
   }
  }
 }
