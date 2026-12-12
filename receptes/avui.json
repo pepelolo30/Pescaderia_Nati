@@ -1,197 +1,197 @@
 {
- "data": "2026-12-11",
- "font": "ia",
+ "data": "2026-12-12",
+ "font": "receptari",
  "receptes": [
   {
-   "prep": "rodanxes",
-   "ca": {
-    "tag": "Guisat · 35 min",
-    "title": "Peix espasa amb salsa de tomàquet i tàperes",
-    "body": "Dora les rodanxes a la paella i reserva-les. Prepara un sofregit de ceba, tomàquet i tàperes, afegeix el peix i cuina-ho tot junt durant cinc minuts a foc lent.",
-    "btn": "Encarregar peix espasa →",
-    "prod": "Peix espasa"
-   },
-   "es": {
-    "tag": "Guiso · 35 min",
-    "title": "Pez espada con salsa de tomate y alcaparras",
-    "body": "Dora las rodajas en la sartén y resérvalas. Prepara un sofrito de cebolla, tomate y alcaparras, añade el pescado y cocina todo junto durante cinco minutos a fuego lento.",
-    "btn": "Encargar pez espada →",
-    "prod": "Pez espada"
-   },
-   "en": {
-    "tag": "Stew · 35 min",
-    "title": "Swordfish with tomato and caper sauce",
-    "body": "Sear the steaks in a pan and set aside. Prepare a sauté of onion, tomato, and capers, add the fish, and simmer everything together for five minutes.",
-    "btn": "Order swordfish →",
-    "prod": "Swordfish"
-   }
-  },
-  {
-   "prep": "forn",
-   "ca": {
-    "tag": "Forn · 25 min",
-    "title": "Rèmol al forn amb llit de patates",
-    "body": "Talla patates fines i enforna-les deu minuts a 180 graus. Afegeix el rèmol a sobre amb un broll d'oli i vi blanc, i cou-lo vint minuts més.",
-    "btn": "Encarregar rèmol →",
-    "prod": "Rèmol"
-   },
-   "es": {
-    "tag": "Horno · 25 min",
-    "title": "Rodaballo al horno con cama de patatas",
-    "body": "Corta patatas finas y hornéalas diez minutos a 180 grados. Añade el rodaballo encima con un chorro de aceite y vino blanco, y cocina veinte minutos más.",
-    "btn": "Encargar rodaballo →",
-    "prod": "Rodaballo"
-   },
-   "en": {
-    "tag": "Oven · 25 min",
-    "title": "Baked turbot on a bed of potatoes",
-    "body": "Slice potatoes thinly and bake them for ten minutes at 180 degrees. Place the turbot on top with oil and white wine, then bake for twenty more minutes.",
-    "btn": "Order turbot →",
-    "prod": "Turbot"
-   }
-  },
-  {
-   "prep": "filets",
+   "prep": "net",
    "ca": {
     "tag": "Fregit · 15 min",
-    "title": "Gall arrebossat amb farina de garrofa",
-    "body": "Sala els filets nets i passa'ls per farina fent una pressió lleugera. Fregeix-los en oli ben calent durant dos minuts per costat fins que quedin daurats.",
-    "btn": "Encarregar gall →",
-    "prod": "Gall"
+    "title": "Molls fregits",
+    "body": "Enfarina'ls sencers i nets, i fregeix-los en oli ben calent 3 minuts per costat. Amb una amanida de tomàquet són un àpat.",
+    "btn": "Encarregar molls →",
+    "prod": "Molls nets"
    },
    "es": {
     "tag": "Frito · 15 min",
-    "title": "Gallo empanado con harina de algarroba",
-    "body": "Sazona los filetes limpios y pásalos por harina presionando suavemente. Fríelos en aceite bien caliente durante dos minutos por lado hasta que estén dorados.",
-    "btn": "Encargar gallo →",
-    "prod": "Gallo"
+    "title": "Salmonetes fritos",
+    "body": "Enharínalos enteros y limpios, y fríelos en aceite bien caliente 3 minutos por lado. Con una ensalada de tomate son una comida.",
+    "btn": "Encargar salmonetes →",
+    "prod": "Salmonetes limpios"
    },
    "en": {
     "tag": "Fried · 15 min",
-    "title": "Pan-fried megrim sole",
-    "body": "Season the cleaned fillets and coat them gently in flour. Fry in hot oil for two minutes per side until crisp and golden brown.",
-    "btn": "Order megrim sole →",
-    "prod": "Megrim sole"
+    "title": "Fried red mullet",
+    "body": "Flour them whole and cleaned, and fry in very hot oil for 3 minutes per side. With a tomato salad they make a meal.",
+    "btn": "Order red mullet →",
+    "prod": "Cleaned red mullet"
    }
   },
   {
-   "prep": "sopa",
+   "prep": "sal",
    "ca": {
-    "tag": "Sopa · 30 min",
-    "title": "Sopa concentrada de gamba petita",
-    "body": "Sofregeix els caps i les meitats de les gambes, afegeix aigua i cou-ho deu minuts. Cola el brou prement bé i afegeix fideus fins al gust.",
-    "btn": "Encarregar gamba petita →",
-    "prod": "Gamba"
+    "tag": "Forn · 30 min",
+    "title": "Orada o llobarro a la sal",
+    "body": "Cobreix la peça sencera amb sal grossa humida i forn ben calent uns 20 minuts. Te la deixem buidada però amb les escates.",
+    "btn": "Encarregar per a la sal →",
+    "prod": "Orada o llobarro"
    },
    "es": {
-    "tag": "Sopa · 30 min",
-    "title": "Sopa concentrada de gamba pequeña",
-    "body": "Sofríe las cabezas y las gambas, añade agua y cuece diez minutos. Cuela el caldo apretando bien y añade fideos finos al gusto.",
-    "btn": "Encargar gamba pequeña →",
-    "prod": "Gamba"
+    "tag": "Horno · 30 min",
+    "title": "Dorada o lubina a la sal",
+    "body": "Cubre la pieza entera con sal gruesa húmeda y horno bien caliente unos 20 minutos. Te la dejamos vaciada pero con las escamas.",
+    "btn": "Encargar para la sal →",
+    "prod": "Dorada o lubina"
    },
    "en": {
-    "tag": "Soup · 30 min",
-    "title": "Small shrimp broth soup",
-    "body": "Sauté the shrimp heads and bodies, add water, and boil for ten minutes. Strain the broth well and cook thin noodles in it.",
-    "btn": "Order small shrimp →",
-    "prod": "Shrimp"
+    "tag": "Oven · 30 min",
+    "title": "Salt-baked bream or sea bass",
+    "body": "Cover the whole fish in damp coarse salt and bake in a very hot oven for about 20 minutes. We gut it but keep the scales on.",
+    "btn": "Order for salt-baking →",
+    "prod": "Bream or sea bass"
+   }
+  },
+  {
+   "prep": "net",
+   "ca": {
+    "tag": "Vapor · 8 min",
+    "title": "Musclos al vapor amb llimona",
+    "body": "En una olla tapada amb un dit d'aigua, una fulla de llorer i pell de llimona. Quan s'obrin, fora del foc i un raig de llimona.",
+    "btn": "Encarregar musclos →",
+    "prod": "Musclos nets"
+   },
+   "es": {
+    "tag": "Vapor · 8 min",
+    "title": "Mejillones al vapor con limón",
+    "body": "En una olla tapada con un dedo de agua, una hoja de laurel y piel de limón. Cuando se abran, fuera del fuego y un chorrito de limón.",
+    "btn": "Encargar mejillones →",
+    "prod": "Mejillones limpios"
+   },
+   "en": {
+    "tag": "Steamed · 8 min",
+    "title": "Steamed mussels with lemon",
+    "body": "In a covered pot with a little water, a bay leaf and lemon zest. Once they open, take off the heat and add lemon juice.",
+    "btn": "Order mussels →",
+    "prod": "Cleaned mussels"
    }
   },
   {
    "prep": "planxa",
    "ca": {
-    "tag": "Planxa · 15 min",
-    "title": "Sípia petita a la planxa amb all i julivert",
-    "body": "Escalfa la planxa al màxim i cou la sípia un minut per costat sense moure-la. Afegeix picada d'all, julivert i oli d'oliva just abans de retirar-la.",
-    "btn": "Encarregar sípia petita →",
-    "prod": "Sípia"
+    "tag": "Planxa · 5 min",
+    "title": "Gambes a la planxa",
+    "body": "Planxa molt calenta amb sal grossa. Un minut i mig per costat i a taula. No les rentis: el sabor és al cap.",
+    "btn": "Encarregar gambes →",
+    "prod": "Gambes"
    },
    "es": {
-    "tag": "Plancha · 15 min",
-    "title": "Sepia pequeña a la plancha con ajo y perejil",
-    "body": "Calienta la plancha al máximo y cocina la sepia un minuto por lado sin moverla. Añade picada de ajo, perejil y aceite de oliva justo antes de retirarla.",
-    "btn": "Encargar sepia pequeña →",
-    "prod": "Sepia"
+    "tag": "Plancha · 5 min",
+    "title": "Gambas a la plancha",
+    "body": "Plancha muy caliente con sal gruesa. Minuto y medio por lado y a la mesa. No las laves: el sabor está en la cabeza.",
+    "btn": "Encargar gambas →",
+    "prod": "Gambas"
    },
    "en": {
-    "tag": "Grill · 15 min",
-    "title": "Grilled small cuttlefish with garlic and parsley",
-    "body": "Heat the grill high and cook the cuttlefish for one minute per side. Add minced garlic, parsley, and olive oil right before serving.",
-    "btn": "Order small cuttlefish →",
-    "prod": "Cuttlefish"
-   }
-  },
-  {
-   "prep": "net",
-   "ca": {
-    "tag": "Vapor · 10 min",
-    "title": "Tallarines al vapor amb vi blanc",
-    "body": "Neteja bé les tallarines en aigua freda amb sal. Posa-les en una paella tapada amb un raig de vi blanc fins que s'obrin totes.",
-    "btn": "Encarregar tallarines →",
-    "prod": "Tallarines"
-   },
-   "es": {
-    "tag": "Vapor · 10 min",
-    "title": "Coquinas al vapor con vino blanco",
-    "body": "Limpia bien las coquinas en agua fría con sal. Ponlas en una sartén tapada con un chorro de vino blanco hasta que se abran todas.",
-    "btn": "Encargar coquinas →",
-    "prod": "Coquinas"
-   },
-   "en": {
-    "tag": "Steamed · 10 min",
-    "title": "Steamed wedge clams with white wine",
-    "body": "Rinse the wedge clams well in cold salted water. Place them in a covered pan with a splash of white wine until they all open up.",
-    "btn": "Order wedge clams →",
-    "prod": "Wedge clams"
+    "tag": "Grill · 5 min",
+    "title": "Grilled red prawns",
+    "body": "Very hot griddle with coarse salt. A minute and a half per side and serve. Don't rinse them: the flavour is in the head.",
+    "btn": "Order prawns →",
+    "prod": "Red prawns"
    }
   },
   {
    "prep": "cru",
    "ca": {
-    "tag": "Marinat · 20 min",
-    "title": "Sashimi de salmó amb salsa de soja i gingebre",
-    "body": "Utilitza salmó prèviament congelat durant quaranta-vuit hores. Talla'l a làmines fines i acompanya'l amb salsa de soja, gingebre ratllat i oli de sèsam.",
-    "btn": "Encarregar salmó →",
-    "prod": "Salmó"
+    "tag": "Cru · 10 min",
+    "title": "Tàrtar de ventresca de tonyina",
+    "body": "Talla-la a daus i amaneix-la amb soja, oli, cibulet i una mica de llima. Demana-la apta per menjar crua (prèviament congelada).",
+    "btn": "Encarregar ventresca →",
+    "prod": "Ventresca de tonyina"
    },
    "es": {
-    "tag": "Marinado · 20 min",
-    "title": "Sashimi de salmón con soja y jengibre",
-    "body": "Utiliza salmón previamente congelado durante cuarenta y ocho horas. Corta en láminas finas y acompaña con salsa de soja, jengibre rallado y aceite de sésamo.",
-    "btn": "Encargar salmón →",
-    "prod": "Salmón"
+    "tag": "Crudo · 10 min",
+    "title": "Tartar de ventresca de atún",
+    "body": "Córtala en dados y alíñala con soja, aceite, cebollino y un poco de lima. Pídela apta para comer cruda (previamente congelada).",
+    "btn": "Encargar ventresca →",
+    "prod": "Ventresca de atún"
    },
    "en": {
-    "tag": "Marinated · 20 min",
-    "title": "Salmon sashimi with soy sauce and ginger",
-    "body": "Use salmon previously frozen for forty-eight hours. Slice thinly and serve with soy sauce, grated ginger, and a drizzle of sesame oil.",
-    "btn": "Order salmon →",
-    "prod": "Salmon"
+    "tag": "Raw · 10 min",
+    "title": "Tuna belly tartare",
+    "body": "Dice it and dress with soy, olive oil, chives and a little lime. Ask for it suitable to eat raw (previously frozen).",
+    "btn": "Order tuna belly →",
+    "prod": "Tuna belly"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Guisat · 40 min",
-    "title": "Cua de rap guisada amb patates",
-    "body": "Fes un sofregit de ceba i nyora, afegeix patates a daus i fumet de peix. Quan la patata sigui tova, afegeix la cua de rap a trossos i cou-ho vuit minuts.",
-    "btn": "Encarregar cua de rap →",
-    "prod": "Cua de rap"
+    "tag": "Fregit · 15 min",
+    "title": "Peix petit fregit",
+    "body": "Enfarina'l, sacseja l'excés i fregeix-lo en oli ben calent en poques quantitats. Sal al final i un raig de llimona.",
+    "btn": "Encarregar-lo net →",
+    "prod": "Peix petit per fregir"
    },
    "es": {
-    "tag": "Guiso · 40 min",
-    "title": "Cola de rape guisada con patatas",
-    "body": "Haz un sofrito de cebolla y ñora, añade patatas en dados y caldo de pescado. Cuando la patata esté tierna, añade la cola de rape a trozos y cocina ocho minutos.",
-    "btn": "Encargar cola de rape →",
-    "prod": "Cola de rape"
+    "tag": "Frito · 15 min",
+    "title": "Pescadito frito",
+    "body": "Enharínalo, sacude el exceso y fríelo en aceite bien caliente en tandas pequeñas. Sal al final y un chorrito de limón.",
+    "btn": "Encargarlo limpio →",
+    "prod": "Pescadito para freír"
    },
    "en": {
-    "tag": "Stew · 40 min",
-    "title": "Monkfish tail stew with potatoes",
-    "body": "Sauté onion and dried pepper, add diced potatoes and fish stock. When potatoes are tender, add monkfish tail chunks and cook for eight minutes.",
-    "btn": "Order monkfish tail →",
-    "prod": "Monkfish tail"
+    "tag": "Fried · 15 min",
+    "title": "Fried small fish",
+    "body": "Dust in flour, shake off the excess and fry in very hot oil in small batches. Salt at the end and a squeeze of lemon.",
+    "btn": "Order it cleaned →",
+    "prod": "Small fish for frying"
+   }
+  },
+  {
+   "prep": "planxa",
+   "ca": {
+    "tag": "Planxa · 8 min",
+    "title": "Escamarlans a la planxa",
+    "body": "Obre'ls per la meitat, posa-hi un fil d'oli i sal, i a la planxa ben calenta 2 minuts per la carn i 1 per la closca.",
+    "btn": "Encarregar escamarlans →",
+    "prod": "Escamarlans"
+   },
+   "es": {
+    "tag": "Plancha · 8 min",
+    "title": "Cigalas a la plancha",
+    "body": "Ábrelas por la mitad, un hilo de aceite y sal, y a la plancha bien caliente 2 minutos por la carne y 1 por el caparazón.",
+    "btn": "Encargar cigalas →",
+    "prod": "Cigalas"
+   },
+   "en": {
+    "tag": "Grill · 8 min",
+    "title": "Grilled langoustines",
+    "body": "Split them in half, add a drizzle of oil and salt, and grill on a very hot griddle 2 minutes flesh side and 1 on the shell.",
+    "btn": "Order langoustines →",
+    "prod": "Langoustines"
+   }
+  },
+  {
+   "prep": "",
+   "ca": {
+    "tag": "Tapa · 5 min",
+    "title": "Navalles a la planxa",
+    "body": "Renta-les bé i a la planxa molt calenta fins que s'obrin, 1 o 2 minuts. Un raig d'oli amb all i julivert picats.",
+    "btn": "Encarregar navalles →",
+    "prod": "Navalles"
+   },
+   "es": {
+    "tag": "Tapa · 5 min",
+    "title": "Navajas a la plancha",
+    "body": "Lávalas bien y a la plancha muy caliente hasta que se abran, 1 o 2 minutos. Un chorrito de aceite con ajo y perejil picados.",
+    "btn": "Encargar navajas →",
+    "prod": "Navajas"
+   },
+   "en": {
+    "tag": "Tapa · 5 min",
+    "title": "Grilled razor clams",
+    "body": "Rinse them well and grill on a very hot griddle until they open, 1 or 2 minutes. Drizzle with oil, chopped garlic and parsley.",
+    "btn": "Order razor clams →",
+    "prod": "Razor clams"
    }
   }
  ]
