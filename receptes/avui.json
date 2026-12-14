@@ -1,197 +1,197 @@
 {
- "data": "2026-12-13",
+ "data": "2026-12-14",
  "font": "receptari",
  "receptes": [
   {
-   "prep": "filets",
+   "prep": "net",
    "ca": {
-    "tag": "Forn · 25 min",
-    "title": "Verat al forn amb tomàquet",
-    "body": "Posa els filets en una safata amb tomàquet a rodanxes, ceba, orenga i oli. Forn a 200 °C uns 12 minuts. Peix blau, saborós i econòmic.",
-    "btn": "Encarregar verat →",
-    "prod": "Verat a filets"
+    "tag": "Arròs · 45 min",
+    "title": "Arròs a la marinera",
+    "body": "Sofregeix la sípia a daus i les gambes, afegeix tomàquet, l'arròs i el doble de fumet calent. 18 minuts sense remenar i 5 de repòs.",
+    "btn": "Encarregar per a arròs →",
+    "prod": "Sípia i gambes per a arròs"
    },
    "es": {
-    "tag": "Horno · 25 min",
-    "title": "Caballa al horno con tomate",
-    "body": "Pon los filetes en una bandeja con tomate en rodajas, cebolla, orégano y aceite. Horno a 200 °C unos 12 minutos. Pescado azul, sabroso y económico.",
-    "btn": "Encargar caballa →",
-    "prod": "Caballa en filetes"
+    "tag": "Arroz · 45 min",
+    "title": "Arroz a la marinera",
+    "body": "Sofríe la sepia en dados y las gambas, añade tomate, el arroz y el doble de fumet caliente. 18 minutos sin remover y 5 de reposo.",
+    "btn": "Encargar para arroz →",
+    "prod": "Sepia y gambas para arroz"
    },
    "en": {
-    "tag": "Oven · 25 min",
-    "title": "Baked mackerel with tomato",
-    "body": "Place the fillets in a tray with sliced tomato, onion, oregano and olive oil. Bake at 200 °C for about 12 minutes. Tasty and affordable oily fish.",
-    "btn": "Order mackerel →",
-    "prod": "Mackerel fillets"
+    "tag": "Rice · 45 min",
+    "title": "Seafood rice",
+    "body": "Fry diced cuttlefish and prawns, add tomato, the rice and twice its volume of hot stock. 18 minutes without stirring and 5 to rest.",
+    "btn": "Order for rice →",
+    "prod": "Cuttlefish and prawns for rice"
    }
   },
   {
-   "prep": "forn",
+   "prep": "sopa",
    "ca": {
-    "tag": "Forn · 30 min",
-    "title": "Rèmol al forn",
-    "body": "Posa el rèmol sobre un llit de ceba i tomàquet, amb oli i vi blanc. Forn a 200 °C uns 20 minuts, fins que l'espina se separi fàcilment.",
-    "btn": "Encarregar rèmol →",
-    "prod": "Rèmol per al forn"
+    "tag": "Sopa · 50 min",
+    "title": "Sopa de peix",
+    "body": "Fes un fumet amb peix de roca, cola'l i torna-hi a posar trossets de peix net i una mica d'arròs. Acaba amb julivert i un raig de llimona.",
+    "btn": "Encarregar per a sopa →",
+    "prod": "Peix per a sopa"
    },
    "es": {
-    "tag": "Horno · 30 min",
-    "title": "Rodaballo al horno",
-    "body": "Pon el rodaballo sobre una cama de cebolla y tomate, con aceite y vino blanco. Horno a 200 °C unos 20 minutos, hasta que la espina se separe fácil.",
-    "btn": "Encargar rodaballo →",
-    "prod": "Rodaballo para horno"
+    "tag": "Sopa · 50 min",
+    "title": "Sopa de pescado",
+    "body": "Haz un fumet con pescado de roca, cuélalo y vuelve a añadir trocitos de pescado limpio y un poco de arroz. Termina con perejil y limón.",
+    "btn": "Encargar para sopa →",
+    "prod": "Pescado para sopa"
    },
    "en": {
-    "tag": "Oven · 30 min",
-    "title": "Baked turbot",
-    "body": "Lay the turbot on onion and tomato with olive oil and white wine. Bake at 200 °C for about 20 minutes, until the bone lifts away easily.",
-    "btn": "Order turbot →",
-    "prod": "Turbot for the oven"
-   }
-  },
-  {
-   "prep": "filets",
-   "ca": {
-    "tag": "Forn · 25 min",
-    "title": "Bacallà a la llauna",
-    "body": "Enfarina els talls, daura'ls i posa'ls en una safata. Sofregeix all i pebre vermell, afegeix vi blanc, rega el bacallà i forn 10 minuts.",
-    "btn": "Encarregar bacallà →",
-    "prod": "Bacallà a talls"
-   },
-   "es": {
-    "tag": "Horno · 25 min",
-    "title": "Bacalao a la llauna",
-    "body": "Enharina los trozos, dóralos y ponlos en una bandeja. Sofríe ajo y pimentón, añade vino blanco, riega el bacalao y horno 10 minutos.",
-    "btn": "Encargar bacalao →",
-    "prod": "Bacalao en trozos"
-   },
-   "en": {
-    "tag": "Oven · 25 min",
-    "title": "Catalan-style baked cod",
-    "body": "Flour the pieces, brown them and place in a tray. Fry garlic and paprika, add white wine, pour over the cod and bake 10 minutes.",
-    "btn": "Order cod →",
-    "prod": "Cod pieces"
-   }
-  },
-  {
-   "prep": "filets",
-   "ca": {
-    "tag": "Marinat · 1 dia",
-    "title": "Seitons en vinagre",
-    "body": "Congela'ls 5 dies abans per seguretat. Deixa'ls en vinagre i sal 8 hores, escorre'ls i cobreix-los d'oli amb all i julivert.",
-    "btn": "Encarregar seitons →",
-    "prod": "Seitons a filets"
-   },
-   "es": {
-    "tag": "Marinado · 1 día",
-    "title": "Boquerones en vinagre",
-    "body": "Congélalos 5 días antes por seguridad. Déjalos en vinagre y sal 8 horas, escúrrelos y cúbrelos de aceite con ajo y perejil.",
-    "btn": "Encargar boquerones →",
-    "prod": "Boquerones en filetes"
-   },
-   "en": {
-    "tag": "Marinated · 1 day",
-    "title": "Anchovies in vinegar",
-    "body": "Freeze them for 5 days first for safety. Leave in vinegar and salt for 8 hours, drain and cover with oil, garlic and parsley.",
-    "btn": "Order anchovies →",
-    "prod": "Anchovy fillets"
-   }
-  },
-  {
-   "prep": "filets",
-   "ca": {
-    "tag": "Fregit · 15 min",
-    "title": "Lluç arrebossat",
-    "body": "Passa els filets per farina i ou batut i fregeix-los en oli calent fins que siguin daurats. Sense espines, ideal per als nens.",
-    "btn": "Encarregar lluç →",
-    "prod": "Lluç a filets"
-   },
-   "es": {
-    "tag": "Frito · 15 min",
-    "title": "Merluza rebozada",
-    "body": "Pasa los filetes por harina y huevo batido y fríelos en aceite caliente hasta dorarlos. Sin espinas, ideal para los niños.",
-    "btn": "Encargar merluza →",
-    "prod": "Merluza en filetes"
-   },
-   "en": {
-    "tag": "Fried · 15 min",
-    "title": "Battered hake",
-    "body": "Dip the fillets in flour and beaten egg and fry in hot oil until golden. Boneless, great for children.",
-    "btn": "Order hake →",
-    "prod": "Hake fillets"
+    "tag": "Soup · 50 min",
+    "title": "Fish soup",
+    "body": "Make a rockfish stock, strain it and add bite-size pieces of clean fish and a little rice. Finish with parsley and lemon.",
+    "btn": "Order for soup →",
+    "prod": "Fish for soup"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Planxa · 15 min",
-    "title": "Sípia a la planxa amb allioli",
-    "body": "Talla-la a tires, marca-la a la planxa ben calenta 3 o 4 minuts i amaneix-la amb all i julivert. Una mica d'allioli al costat.",
-    "btn": "Encarregar sípia →",
-    "prod": "Sípia neta"
+    "tag": "Paella · 15 min",
+    "title": "Llenguado a la mantega",
+    "body": "Enfarina'l lleugerament i daura'l en mantega 3 minuts per costat. Afegeix suc de llimona i julivert a la mantega i rega-hi el peix.",
+    "btn": "Encarregar llenguado →",
+    "prod": "Llenguado net"
    },
    "es": {
-    "tag": "Plancha · 15 min",
-    "title": "Sepia a la plancha con alioli",
-    "body": "Córtala en tiras, márcala en la plancha bien caliente 3 o 4 minutos y alíñala con ajo y perejil. Un poco de alioli al lado.",
-    "btn": "Encargar sepia →",
-    "prod": "Sepia limpia"
-   },
-   "en": {
-    "tag": "Grill · 15 min",
-    "title": "Grilled cuttlefish with aioli",
-    "body": "Cut into strips, sear on a very hot griddle for 3 or 4 minutes and dress with garlic and parsley. Serve with aioli.",
-    "btn": "Order cuttlefish →",
-    "prod": "Cleaned cuttlefish"
-   }
-  },
-  {
-   "prep": "",
-   "ca": {
-    "tag": "Cassola · 15 min",
-    "title": "Cloïsses a la marinera",
-    "body": "Deixa-les en aigua amb sal una hora perquè treguin la sorra. Daura all, una mica de farina i vi blanc, i cou-hi les cloïsses tapades.",
-    "btn": "Encarregar cloïsses →",
-    "prod": "Cloïsses"
-   },
-   "es": {
-    "tag": "Cazuela · 15 min",
-    "title": "Almejas a la marinera",
-    "body": "Déjalas una hora en agua con sal para que suelten la arena. Dora ajo, un poco de harina y vino blanco, y cuece las almejas tapadas.",
-    "btn": "Encargar almejas →",
-    "prod": "Almejas"
+    "tag": "Sartén · 15 min",
+    "title": "Lenguado a la mantequilla",
+    "body": "Enharínalo ligeramente y dóralo en mantequilla 3 minutos por lado. Añade zumo de limón y perejil a la mantequilla y riega el pescado.",
+    "btn": "Encargar lenguado →",
+    "prod": "Lenguado limpio"
    },
    "en": {
     "tag": "Pan · 15 min",
-    "title": "Clams marinière",
-    "body": "Soak them in salted water for an hour to purge sand. Brown garlic, add a little flour and white wine, and cook the clams covered.",
-    "btn": "Order clams →",
-    "prod": "Clams"
+    "title": "Sole meunière",
+    "body": "Dust lightly in flour and brown in butter for 3 minutes per side. Add lemon juice and parsley to the butter and spoon it over the fish.",
+    "btn": "Order sole →",
+    "prod": "Cleaned sole"
+   }
+  },
+  {
+   "prep": "cru",
+   "ca": {
+    "tag": "Cru · 10 min",
+    "title": "Tàrtar de ventresca de tonyina",
+    "body": "Talla-la a daus i amaneix-la amb soja, oli, cibulet i una mica de llima. Demana-la apta per menjar crua (prèviament congelada).",
+    "btn": "Encarregar ventresca →",
+    "prod": "Ventresca de tonyina"
+   },
+   "es": {
+    "tag": "Crudo · 10 min",
+    "title": "Tartar de ventresca de atún",
+    "body": "Córtala en dados y alíñala con soja, aceite, cebollino y un poco de lima. Pídela apta para comer cruda (previamente congelada).",
+    "btn": "Encargar ventresca →",
+    "prod": "Ventresca de atún"
+   },
+   "en": {
+    "tag": "Raw · 10 min",
+    "title": "Tuna belly tartare",
+    "body": "Dice it and dress with soy, olive oil, chives and a little lime. Ask for it suitable to eat raw (previously frozen).",
+    "btn": "Order tuna belly →",
+    "prod": "Tuna belly"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Planxa · 10 min",
-    "title": "Sardines a la planxa",
-    "body": "Planxa molt calenta amb un fil d'oli i sal grossa. 2 o 3 minuts per costat i acaba amb all i julivert picats.",
-    "btn": "Encarregar sardines →",
-    "prod": "Sardines netes"
+    "tag": "Cassola · 15 min",
+    "title": "Musclos a la marinera",
+    "body": "Sofregeix ceba i all, afegeix tomàquet i un raig de vi blanc. Hi tires els musclos, tapes i en 5 minuts estan oberts.",
+    "btn": "Encarregar musclos →",
+    "prod": "Musclos nets"
    },
    "es": {
-    "tag": "Plancha · 10 min",
-    "title": "Sardinas a la plancha",
-    "body": "Plancha muy caliente con un hilo de aceite y sal gruesa. 2 o 3 minutos por lado y termina con ajo y perejil picados.",
-    "btn": "Encargar sardinas →",
-    "prod": "Sardinas limpias"
+    "tag": "Cazuela · 15 min",
+    "title": "Mejillones a la marinera",
+    "body": "Sofríe cebolla y ajo, añade tomate y un chorrito de vino blanco. Echa los mejillones, tapa y en 5 minutos están abiertos.",
+    "btn": "Encargar mejillones →",
+    "prod": "Mejillones limpios"
    },
    "en": {
-    "tag": "Grill · 10 min",
-    "title": "Grilled sardines",
-    "body": "Very hot griddle with a drizzle of oil and coarse salt. 2 or 3 minutes per side, finished with chopped garlic and parsley.",
-    "btn": "Order sardines →",
-    "prod": "Cleaned sardines"
+    "tag": "Pot · 15 min",
+    "title": "Mussels marinière",
+    "body": "Fry onion and garlic, add tomato and a splash of white wine. Add the mussels, cover, and in 5 minutes they open.",
+    "btn": "Order mussels →",
+    "prod": "Cleaned mussels"
+   }
+  },
+  {
+   "prep": "rodanxes",
+   "ca": {
+    "tag": "Cassola · 20 min",
+    "title": "Lluç en salsa verda",
+    "body": "Daura all en oli, afegeix una cullerada de farina, julivert i un got de fumet. Cou-hi les rodanxes de lluç 6 minuts movent la cassola.",
+    "btn": "Encarregar lluç →",
+    "prod": "Lluç a rodanxes"
+   },
+   "es": {
+    "tag": "Cazuela · 20 min",
+    "title": "Merluza en salsa verde",
+    "body": "Dora ajo en aceite, añade una cucharada de harina, perejil y un vaso de fumet. Cuece las rodajas de merluza 6 minutos moviendo la cazuela.",
+    "btn": "Encargar merluza →",
+    "prod": "Merluza en rodajas"
+   },
+   "en": {
+    "tag": "Pan · 20 min",
+    "title": "Hake in green sauce",
+    "body": "Brown garlic in oil, stir in a spoon of flour, parsley and a glass of stock. Cook the hake steaks for 6 minutes, swirling the pan.",
+    "btn": "Order hake →",
+    "prod": "Hake steaks"
+   }
+  },
+  {
+   "prep": "planxa",
+   "ca": {
+    "tag": "Planxa · 5 min",
+    "title": "Gambes a la planxa",
+    "body": "Planxa molt calenta amb sal grossa. Un minut i mig per costat i a taula. No les rentis: el sabor és al cap.",
+    "btn": "Encarregar gambes →",
+    "prod": "Gambes"
+   },
+   "es": {
+    "tag": "Plancha · 5 min",
+    "title": "Gambas a la plancha",
+    "body": "Plancha muy caliente con sal gruesa. Minuto y medio por lado y a la mesa. No las laves: el sabor está en la cabeza.",
+    "btn": "Encargar gambas →",
+    "prod": "Gambas"
+   },
+   "en": {
+    "tag": "Grill · 5 min",
+    "title": "Grilled red prawns",
+    "body": "Very hot griddle with coarse salt. A minute and a half per side and serve. Don't rinse them: the flavour is in the head.",
+    "btn": "Order prawns →",
+    "prod": "Red prawns"
+   }
+  },
+  {
+   "prep": "filets",
+   "ca": {
+    "tag": "Forn · 20 min",
+    "title": "Salmó en papillot",
+    "body": "Posa el filet sobre paper de forn amb verdures a tires, oli i una branca d'anet. Tanca el paquet i forn a 200 °C 12 minuts.",
+    "btn": "Encarregar salmó →",
+    "prod": "Salmó a filets"
+   },
+   "es": {
+    "tag": "Horno · 20 min",
+    "title": "Salmón en papillote",
+    "body": "Pon el filete sobre papel de horno con verduras en tiras, aceite y una rama de eneldo. Cierra el paquete y horno a 200 °C 12 minutos.",
+    "btn": "Encargar salmón →",
+    "prod": "Salmón en filetes"
+   },
+   "en": {
+    "tag": "Oven · 20 min",
+    "title": "Salmon en papillote",
+    "body": "Place the fillet on baking paper with vegetable strips, olive oil and dill. Seal the parcel and bake at 200 °C for 12 minutes.",
+    "btn": "Order salmon →",
+    "prod": "Salmon fillets"
    }
   }
  ]
