@@ -1,197 +1,197 @@
 {
  "data": "2026-12-15",
- "font": "receptari",
+ "font": "ia",
  "receptes": [
   {
-   "prep": "net",
+   "prep": "rodanxes",
    "ca": {
-    "tag": "Fregit · 20 min",
-    "title": "Calamars a la romana",
-    "body": "Talla'ls a anelles, passa'ls per farina i ou batut i fregeix-los en oli ben calent fins que siguin daurats. Servits amb llimona.",
-    "btn": "Encarregar calamars →",
-    "prod": "Calamars nets"
+    "tag": "Guisat · 35 min",
+    "title": "Tonyina amb samfaina",
+    "body": "Sofregeix ceba, pebrot i tomàquet en una cassola fins que quedi melós. Afegeix les rodanxes de tonyina un parell de minuts per costat perquè no quedin seques.",
+    "btn": "Encarregar tonyina →",
+    "prod": "Tonyina"
    },
    "es": {
-    "tag": "Frito · 20 min",
-    "title": "Calamares a la romana",
-    "body": "Córtalos en anillas, pásalos por harina y huevo batido y fríelos en aceite bien caliente hasta dorarlos. Con limón.",
-    "btn": "Encargar calamares →",
-    "prod": "Calamares limpios"
+    "tag": "Guiso · 35 min",
+    "title": "Atún con samfaina",
+    "body": "Sofríe cebolla, pimiento y tomate en una cazuela hasta que quede meloso. Añade las rodajas de atún un par de minutos por lado para que no se sequen.",
+    "btn": "Encargar atún →",
+    "prod": "Atún"
    },
    "en": {
-    "tag": "Fried · 20 min",
-    "title": "Fried calamari rings",
-    "body": "Cut into rings, dip in flour and beaten egg and fry in very hot oil until golden. Serve with lemon.",
-    "btn": "Order squid →",
-    "prod": "Cleaned squid"
+    "tag": "Stew · 35 min",
+    "title": "Tuna with samfaina",
+    "body": "Sauté onion, pepper, and tomato in a casserole until soft. Add the tuna slices for two minutes per side so they remain juicy.",
+    "btn": "Order tuna →",
+    "prod": "Tuna"
    }
   },
   {
-   "prep": "net",
+   "prep": "planxa",
    "ca": {
-    "tag": "Fideuà · 40 min",
-    "title": "Fideuà",
-    "body": "Daura els fideus en oli, sofregeix-hi el peix i el marisc, afegeix fumet calent i deixa-ho 10 minuts. Uns minuts de forn i allioli.",
-    "btn": "Encarregar per a fideuà →",
-    "prod": "Peix i marisc per a fideuà"
+    "tag": "Planxa · 12 min",
+    "title": "Salmó a la planxa amb llimona",
+    "body": "Escalfa la planxa amb un raig d'oli i marca el salmó per la part de la pell fins que quedi cruixent. Gira el tall, cuina un minut més i amaneix amb llimona i julivert.",
+    "btn": "Encarregar salmó →",
+    "prod": "Salmó"
    },
    "es": {
-    "tag": "Fideuá · 40 min",
-    "title": "Fideuá",
-    "body": "Dora los fideos en aceite, sofríe el pescado y el marisco, añade fumet caliente y deja 10 minutos. Unos minutos de horno y alioli.",
-    "btn": "Encargar para fideuá →",
-    "prod": "Pescado y marisco para fideuá"
+    "tag": "Plancha · 12 min",
+    "title": "Salmón a la plancha con limón",
+    "body": "Calienta la plancha con un chorro de aceite y marca el salmón por la piel hasta que quede crujiente. Da la vuelta, cocina un minuto más y aliña con limón y perejil.",
+    "btn": "Encargar salmón →",
+    "prod": "Salmón"
    },
    "en": {
-    "tag": "Noodles · 40 min",
-    "title": "Seafood fideuà",
-    "body": "Toast the thin noodles in oil, fry the fish and seafood, add hot stock and cook 10 minutes. A few minutes in the oven and aioli.",
-    "btn": "Order for fideuà →",
-    "prod": "Fish and seafood for fideuà"
+    "tag": "Griddle · 12 min",
+    "title": "Grilled salmon with lemon",
+    "body": "Heat a griddle with oil and sear the salmon skin-side down until crispy. Flip, cook for one more minute, and season with lemon and parsley.",
+    "btn": "Order salmon →",
+    "prod": "Salmon"
    }
   },
   {
-   "prep": "net",
+   "prep": "filets",
    "ca": {
     "tag": "Fregit · 15 min",
-    "title": "Molls fregits",
-    "body": "Enfarina'ls sencers i nets, i fregeix-los en oli ben calent 3 minuts per costat. Amb una amanida de tomàquet són un àpat.",
-    "btn": "Encarregar molls →",
-    "prod": "Molls nets"
+    "title": "Gall arrebossat",
+    "body": "Passa els filets de gall per farina i ou batut amb una mica de sal. Fregeix-los en oli ben calent fins que estiguin daurats i escórre'ls sobre paper absorbent.",
+    "btn": "Encarregar gall →",
+    "prod": "Gall"
    },
    "es": {
     "tag": "Frito · 15 min",
-    "title": "Salmonetes fritos",
-    "body": "Enharínalos enteros y limpios, y fríelos en aceite bien caliente 3 minutos por lado. Con una ensalada de tomate son una comida.",
-    "btn": "Encargar salmonetes →",
-    "prod": "Salmonetes limpios"
+    "title": "Gallo rebozado",
+    "body": "Pasa los filetes de gallo por harina y huevo batido con una pizca de sal. Fríelos en aceite muy caliente hasta que estén dorados y escúrrelos sobre papel absorbente.",
+    "btn": "Encargar gallo →",
+    "prod": "Gallo"
    },
    "en": {
     "tag": "Fried · 15 min",
-    "title": "Fried red mullet",
-    "body": "Flour them whole and cleaned, and fry in very hot oil for 3 minutes per side. With a tomato salad they make a meal.",
-    "btn": "Order red mullet →",
-    "prod": "Cleaned red mullet"
-   }
-  },
-  {
-   "prep": "sal",
-   "ca": {
-    "tag": "Forn · 30 min",
-    "title": "Orada o llobarro a la sal",
-    "body": "Cobreix la peça sencera amb sal grossa humida i forn ben calent uns 20 minuts. Te la deixem buidada però amb les escates.",
-    "btn": "Encarregar per a la sal →",
-    "prod": "Orada o llobarro"
-   },
-   "es": {
-    "tag": "Horno · 30 min",
-    "title": "Dorada o lubina a la sal",
-    "body": "Cubre la pieza entera con sal gruesa húmeda y horno bien caliente unos 20 minutos. Te la dejamos vaciada pero con las escamas.",
-    "btn": "Encargar para la sal →",
-    "prod": "Dorada o lubina"
-   },
-   "en": {
-    "tag": "Oven · 30 min",
-    "title": "Salt-baked bream or sea bass",
-    "body": "Cover the whole fish in damp coarse salt and bake in a very hot oven for about 20 minutes. We gut it but keep the scales on.",
-    "btn": "Order for salt-baking →",
-    "prod": "Bream or sea bass"
+    "title": "Battered megrim sole",
+    "body": "Coat the megrim sole fillets in flour and beaten egg with a pinch of salt. Fry them in very hot oil until golden brown and drain on paper towels.",
+    "btn": "Order megrim sole →",
+    "prod": "Megrim sole"
    }
   },
   {
    "prep": "forn",
    "ca": {
-    "tag": "Forn · 45 min",
-    "title": "Besuc al forn",
-    "body": "Fes un llit de patata i ceba i enforna'l 20 minuts. Posa-hi el besuc amb llimona i 20 minuts més a 180 °C. Acaba'l amb un sofregit d'all i vinagre.",
-    "btn": "Encarregar besuc →",
-    "prod": "Besuc per al forn"
+    "tag": "Forn · 25 min",
+    "title": "Orada al forn amb verduretes",
+    "body": "Col·loca l'orada sobre una base de ceba i carbassó a làmines primes. Enforna a 190°C durant vint minuts amb un raig de vi blanc i un fil d'oli d'oliva.",
+    "btn": "Encarregar orada →",
+    "prod": "Orada"
    },
    "es": {
-    "tag": "Horno · 45 min",
-    "title": "Besugo al horno",
-    "body": "Haz una cama de patata y cebolla y hornéala 20 minutos. Pon el besugo con limón y 20 minutos más a 180 °C. Termínalo con un refrito de ajo y vinagre.",
-    "btn": "Encargar besugo →",
-    "prod": "Besugo para horno"
+    "tag": "Horno · 25 min",
+    "title": "Dorada al horno con verduritas",
+    "body": "Coloca la dorada sobre una base de cebolla y calabacín en láminas finas. Hornea a 190°C durante veinte minutos con un chorro de vino blanco y un hilo de aceite.",
+    "btn": "Encargar dorada →",
+    "prod": "Dorada"
    },
    "en": {
-    "tag": "Oven · 45 min",
-    "title": "Baked sea bream",
-    "body": "Bake a bed of potato and onion for 20 minutes. Add the bream with lemon and bake 20 more at 180 °C. Finish with garlic fried in oil and a dash of vinegar.",
+    "tag": "Oven · 25 min",
+    "title": "Baked sea bream with vegetables",
+    "body": "Place the sea bream on a bed of thinly sliced onion and zucchini. Bake at 190°C for twenty minutes with a splash of white wine and olive oil.",
     "btn": "Order sea bream →",
-    "prod": "Sea bream for the oven"
+    "prod": "Sea bream"
    }
   },
   {
-   "prep": "forn",
+   "prep": "cru",
    "ca": {
-    "tag": "Forn · 45 min",
-    "title": "Llobarro al forn amb patates",
-    "body": "Enforna patata i ceba a làmines 25 minuts. Posa-hi el llobarro amb all, julivert i un raig de vi blanc, i 15 minuts més a 190 °C.",
+    "tag": "Marinat · 20 min",
+    "title": "Ceviche de llobarro",
+    "body": "Talla el llobarro prèviament congelat a daus i barreja'l amb suc de llima, ceba vermella i coriandre. Deixa marinar deu minuts a la nevera abans de servir.",
     "btn": "Encarregar llobarro →",
-    "prod": "Llobarro per al forn"
+    "prod": "Llobarro"
    },
    "es": {
-    "tag": "Horno · 45 min",
-    "title": "Lubina al horno con patatas",
-    "body": "Hornea patata y cebolla en láminas 25 minutos. Pon encima la lubina con ajo, perejil y un chorrito de vino blanco, y 15 minutos más a 190 °C.",
+    "tag": "Marinado · 20 min",
+    "title": "Ceviche de lubina",
+    "body": "Corta la lubina previamente congelada en dados y mézclala con zumo de lima, cebolla roja y cilantro. Deja marinar diez minutos en la nevera antes de servir.",
     "btn": "Encargar lubina →",
-    "prod": "Lubina para horno"
+    "prod": "Lubina"
    },
    "en": {
-    "tag": "Oven · 45 min",
-    "title": "Baked sea bass with potatoes",
-    "body": "Bake sliced potato and onion for 25 minutes. Lay the sea bass on top with garlic, parsley and white wine, and 15 more minutes at 190 °C.",
+    "tag": "Marinated · 20 min",
+    "title": "Sea bass ceviche",
+    "body": "Dice the previously frozen sea bass and mix it with lime juice, red onion, and cilantro. Marinate in the fridge for ten minutes before serving.",
     "btn": "Order sea bass →",
-    "prod": "Sea bass for the oven"
+    "prod": "Sea bass"
+   }
+  },
+  {
+   "prep": "rodanxes",
+   "ca": {
+    "tag": "Guisat · 30 min",
+    "title": "Suquet de cua de rap",
+    "body": "Enrosseix uns daus de patata i afegeix una picada d'ametlles i all. Incorpora la cua de rap a rodanxes, cobreix amb aigua i cou a foc mitjà durant quinze minuts.",
+    "btn": "Encarregar rap →",
+    "prod": "Rap"
+   },
+   "es": {
+    "tag": "Guiso · 30 min",
+    "title": "Suquet de cola de rape",
+    "body": "Dora unos dados de patata y añade una picada de almendras y ajo. Incorpora la cola de rape en rodajas, cubre con agua y cuece a fuego medio durante quince minutos.",
+    "btn": "Encargar rape →",
+    "prod": "Rape"
+   },
+   "en": {
+    "tag": "Stew · 30 min",
+    "title": "Monkfish tail suquet stew",
+    "body": "Brown diced potatoes and add a paste of almonds and garlic. Add the sliced monkfish tail, cover with water, and simmer for fifteen minutes.",
+    "btn": "Order monkfish →",
+    "prod": "Monkfish"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Fregit · 15 min",
-    "title": "Peix petit fregit",
-    "body": "Enfarina'l, sacseja l'excés i fregeix-lo en oli ben calent en poques quantitats. Sal al final i un raig de llimona.",
-    "btn": "Encarregar-lo net →",
-    "prod": "Peix petit per fregir"
+    "tag": "Vapor · 15 min",
+    "title": "Llenguado al vapor amb gingebre",
+    "body": "Posa el llenguado net en una vaporera amb làmines de gingebre i ceba tendra. Cuina durant vuit minuts i rega amb una mica de salsa de soja ben calenta.",
+    "btn": "Encarregar llenguado →",
+    "prod": "Llenguado"
    },
    "es": {
-    "tag": "Frito · 15 min",
-    "title": "Pescadito frito",
-    "body": "Enharínalo, sacude el exceso y fríelo en aceite bien caliente en tandas pequeñas. Sal al final y un chorrito de limón.",
-    "btn": "Encargarlo limpio →",
-    "prod": "Pescadito para freír"
+    "tag": "Vapor · 15 min",
+    "title": "Lenguado al vapor con jengibre",
+    "body": "Pon el lenguado limpio en una vaporera con láminas de jengibre y cebolleta. Cocina durante ocho minutos y riega con un poco de salsa de soja muy caliente.",
+    "btn": "Encargar lenguado →",
+    "prod": "Lenguado"
    },
    "en": {
-    "tag": "Fried · 15 min",
-    "title": "Fried small fish",
-    "body": "Dust in flour, shake off the excess and fry in very hot oil in small batches. Salt at the end and a squeeze of lemon.",
-    "btn": "Order it cleaned →",
-    "prod": "Small fish for frying"
+    "tag": "Steam · 15 min",
+    "title": "Steamed sole with ginger",
+    "body": "Place the cleaned sole in a steamer with sliced ginger and spring onion. Cook for eight minutes and drizzle with a little hot soy sauce.",
+    "btn": "Order sole →",
+    "prod": "Sole"
    }
   },
   {
-   "prep": "",
+   "prep": "sencer",
    "ca": {
-    "tag": "Entrant · 10 min",
-    "title": "Llagostins bullits",
-    "body": "Aigua amb molta sal; quan bulli, tira-hi els llagostins i compta 1 o 2 minuts des que torni a bullir. Passa'ls a aigua amb gel.",
-    "btn": "Encarregar llagostins →",
-    "prod": "Llagostins"
+    "tag": "Guisat · 40 min",
+    "title": "Rèmol guisat amb cloïsses",
+    "body": "Enrosseix el rèmol sencer en una cassola i reserva'l. Fes un sofregit d'all i tomàquet, obre-hi les cloïsses i torna a introduir el peix cinc minuts més.",
+    "btn": "Encarregar rèmol →",
+    "prod": "Rèmol"
    },
    "es": {
-    "tag": "Entrante · 10 min",
-    "title": "Langostinos cocidos",
-    "body": "Agua con mucha sal; cuando hierva, echa los langostinos y cuenta 1 o 2 minutos desde que vuelva a hervir. Pásalos a agua con hielo.",
-    "btn": "Encargar langostinos →",
-    "prod": "Langostinos"
+    "tag": "Guiso · 40 min",
+    "title": "Rodaballo guisado con almejas",
+    "body": "Dora el rodaballo entero en una cazuela y resérvalo. Haz un sofrito de ajo y tomate, abre en él las almejas y vuelve a introducir el pescado cinco minutos más.",
+    "btn": "Encargar rodaballo →",
+    "prod": "Rodaballo"
    },
    "en": {
-    "tag": "Starter · 10 min",
-    "title": "Boiled prawns",
-    "body": "Very salty water; when it boils add the prawns and count 1 or 2 minutes once it returns to the boil. Move them to iced water.",
-    "btn": "Order prawns →",
-    "prod": "Prawns"
+    "tag": "Stew · 40 min",
+    "title": "Brill stewed with clams",
+    "body": "Brown the whole brill in a casserole dish and set aside. Make a garlic and tomato sauce, open clams in it, and return the fish for five more minutes.",
+    "btn": "Order brill →",
+    "prod": "Brill"
    }
   }
  ]
