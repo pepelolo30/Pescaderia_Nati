@@ -2,18 +2,19 @@
 # Aquest arxiu el genera el publicador del servidor a partir de Fotos_Pescaderia/AAAAMMDD/pissarra.txt
 # Una línia per producte:   Nom | preu | nota   (el preu i la nota són opcionals)
 
-data: 2026-12-12
-Lluç | 24,90 €/kg |
-Gamba petita | 59,00 €/kg |
-Gamba gran | 120,00 €/kg |
-Sípia petita | 29,90 €/kg |
-Turbot | 32,90 €/kg |
-Orada | 18,90 €/kg |
-Sardina | 9,90 €/kg |
-Escamarlans grans | 89,00 €/kg |
+data: 2026-12-15
+Tonyina gran | 39,90 €/kg |
 Salmó | 26,90 €/kg |
-Seitons | 9,90 €/kg |
-Calamars grans | 33,90 €/kg |
-Cueta de rap | 36,90 €/kg |
-Cua de rap | 44,90 €/kg |
+Gall +700 | 29,90 €/kg |
 Palangre gran | 26,90 €/kg |
+Llobarro gran | 24,90 €/kg |
+Orada | 18,90 €/kg |
+Turbot | 32,90 €/kg |
+Llobarro real 4.5 | 28,90 €/kg |
+Llobarro real 6 | 28,90 €/kg |
+Llobarro real 2.3 2/3 (1) | 29,90 €/kg |
+Llobarro real 2.3 2/3 (2) | 29,90 €/kg |
+Cua de rap | 44,90 €/kg |
+Llenguado | 42,90 €/kg |
+Cueta de rap | 36,90 €/kg |
+Rèmols | 24,90 €/kg |

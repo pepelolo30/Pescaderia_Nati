@@ -1,60 +1,64 @@
 {
  "textos": {
-  "Lluç": {
-   "es": "Merluza",
-   "en": "Hake"
-  },
-  "Gamba petita": {
-   "es": "Gamba pequeña",
-   "en": "Small prawn"
-  },
-  "Gamba gran": {
-   "es": "Gamba grande",
-   "en": "Large prawn"
-  },
-  "Sípia petita": {
-   "es": "Sepia pequeña",
-   "en": "Small cuttlefish"
-  },
-  "Turbot": {
-   "es": "Rodaballo",
-   "en": "Turbot"
-  },
-  "Orada": {
-   "es": "Dorada",
-   "en": "Sea bream"
-  },
-  "Sardina": {
-   "es": "Sardina",
-   "en": "Sardine"
-  },
-  "Escamarlans grans": {
-   "es": "Cigalas grandes",
-   "en": "Large langoustines"
+  "Tonyina gran": {
+   "es": "Atún grande",
+   "en": "Large tuna"
   },
   "Salmó": {
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Seitons": {
-   "es": "Boquerones",
-   "en": "Anchovies"
+  "Gall +700": {
+   "es": "Gallo +700",
+   "en": "Megrim +700"
   },
-  "Calamars grans": {
-   "es": "Calamares grandes",
-   "en": "Large squid"
+  "Palangre gran": {
+   "es": "Palangre grande",
+   "en": "Large palangre"
   },
-  "Cueta de rap": {
-   "es": "Colita de rape",
-   "en": "Monkfish tail"
+  "Llobarro gran": {
+   "es": "Lubina grande",
+   "en": "Large sea bass"
+  },
+  "Orada": {
+   "es": "Dorada",
+   "en": "Sea bream"
+  },
+  "Turbot": {
+   "es": "Rodaballo",
+   "en": "Turbot"
+  },
+  "Llobarro real 4.5": {
+   "es": "Lubina real 4.5",
+   "en": "Sea bass (real) 4.5"
+  },
+  "Llobarro real 6": {
+   "es": "Lubina real 6",
+   "en": "Sea bass (real) 6"
+  },
+  "Llobarro real 2.3 2/3 (1)": {
+   "es": "Lubina real 2.3 2/3 (1)",
+   "en": "Sea bass (real) 2.3 2/3 (1)"
+  },
+  "Llobarro real 2.3 2/3 (2)": {
+   "es": "Lubina real 2.3 2/3 (2)",
+   "en": "Sea bass (real) 2.3 2/3 (2)"
   },
   "Cua de rap": {
    "es": "Cola de rape",
    "en": "Monkfish tail"
   },
-  "Palangre gran": {
-   "es": "Palangre grande",
-   "en": "Large palangre"
+  "Llenguado": {
+   "es": "Lenguado",
+   "en": "Sole"
+  },
+  "Cueta de rap": {
+   "es": "Colita de rape",
+   "en": "Monkfish tail"
+  },
+  "Rèmols": {
+   "es": "Rómboles",
+   "en": "Brills"
   }
  }
 }
