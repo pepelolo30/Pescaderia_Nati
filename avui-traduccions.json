@@ -28,21 +28,9 @@
    "es": "Rodaballo",
    "en": "Turbot"
   },
-  "Llobarro real 4.5": {
-   "es": "Lubina real 4.5",
-   "en": "Sea bass (real) 4.5"
-  },
-  "Llobarro real 6": {
-   "es": "Lubina real 6",
-   "en": "Sea bass (real) 6"
-  },
-  "Llobarro real 2.3 2/3 (1)": {
-   "es": "Lubina real 2.3 2/3 (1)",
-   "en": "Sea bass (real) 2.3 2/3 (1)"
-  },
-  "Llobarro real 2.3 2/3 (2)": {
-   "es": "Lubina real 2.3 2/3 (2)",
-   "en": "Sea bass (real) 2.3 2/3 (2)"
+  "Llobarro real": {
+   "es": "Lubina real",
+   "en": "Sea bass (real)"
   },
   "Cua de rap": {
    "es": "Cola de rape",
