@@ -2,16 +2,11 @@
 # Aquest arxiu el genera el publicador del servidor a partir de Fotos_Pescaderia/AAAAMMDD/pissarra.txt
 # Una línia per producte:   Nom | preu | nota   (el preu i la nota són opcionals)
 
-data: 2026-12-15
-Tonyina gran | 39,90 €/kg |
+data: 2026-12-16
 Salmó | 26,90 €/kg |
-Gall +700 | 29,90 €/kg |
-Palangre gran | 26,90 €/kg |
-Llobarro gran | 24,90 €/kg |
-Orada | 18,90 €/kg |
-Turbot | 32,90 €/kg |
-Llobarro real | 29,90 €/kg |
-Cua de rap | 44,90 €/kg |
-Llenguado | 49,90 €/kg |
-Cueta de rap | 38,90 €/kg |
-Rèmols | 32,90 €/kg |
+Lluç (1) | 24,90 €/kg |
+Gamba gran | 120,00 €/kg |
+Lluç (2) | 24,90 €/kg |
+Lluç gran (1) | 39,90 €/kg |
+Lluç gran (2) | 39,90 €/kg |
+Seitons | 9,90 €/kg |

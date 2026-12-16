@@ -1,52 +1,32 @@
 {
  "textos": {
-  "Tonyina gran": {
-   "es": "Atún grande",
-   "en": "Large tuna"
-  },
   "Salmó": {
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Gall +700": {
-   "es": "Gallo +700",
-   "en": "Megrim +700"
+  "Lluç (1)": {
+   "es": "Merluza (1)",
+   "en": "Hake (1)"
   },
-  "Palangre gran": {
-   "es": "Palangre grande",
-   "en": "Large palangre"
+  "Gamba gran": {
+   "es": "Gamba grande",
+   "en": "Large prawn"
   },
-  "Llobarro gran": {
-   "es": "Lubina grande",
-   "en": "Large sea bass"
+  "Lluç (2)": {
+   "es": "Merluza (2)",
+   "en": "Hake (2)"
   },
-  "Orada": {
-   "es": "Dorada",
-   "en": "Sea bream"
+  "Lluç gran (1)": {
+   "es": "Merluza grande (1)",
+   "en": "Large hake (1)"
   },
-  "Turbot": {
-   "es": "Rodaballo",
-   "en": "Turbot"
+  "Lluç gran (2)": {
+   "es": "Merluza grande (2)",
+   "en": "Large hake (2)"
   },
-  "Llobarro real": {
-   "es": "Lubina real",
-   "en": "Sea bass (real)"
-  },
-  "Cua de rap": {
-   "es": "Cola de rape",
-   "en": "Monkfish tail"
-  },
-  "Llenguado": {
-   "es": "Lenguado",
-   "en": "Sole"
-  },
-  "Cueta de rap": {
-   "es": "Colita de rape",
-   "en": "Monkfish tail"
-  },
-  "Rèmols": {
-   "es": "Rómboles",
-   "en": "Brills"
+  "Seitons": {
+   "es": "Boquerones",
+   "en": "Anchovies"
   }
  }
 }
