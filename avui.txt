@@ -4,9 +4,7 @@
 
 data: 2026-12-16
 Salmó | 26,90 €/kg |
-Lluç (1) | 24,90 €/kg |
+Lluç | 26,90 €/kg |
 Gamba gran | 120,00 €/kg |
-Lluç (2) | 24,90 €/kg |
-Lluç gran (1) | 39,90 €/kg |
-Lluç gran (2) | 39,90 €/kg |
-Seitons | 9,90 €/kg |
+Lluç gran | 39,90 €/kg |
+Seitons | 10,90 €/kg |

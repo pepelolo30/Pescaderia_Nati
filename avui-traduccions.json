@@ -4,25 +4,17 @@
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Lluç (1)": {
-   "es": "Merluza (1)",
-   "en": "Hake (1)"
+  "Lluç": {
+   "es": "Merluza",
+   "en": "Hake"
   },
   "Gamba gran": {
    "es": "Gamba grande",
    "en": "Large prawn"
   },
-  "Lluç (2)": {
-   "es": "Merluza (2)",
-   "en": "Hake (2)"
-  },
-  "Lluç gran (1)": {
-   "es": "Merluza grande (1)",
-   "en": "Large hake (1)"
-  },
-  "Lluç gran (2)": {
-   "es": "Merluza grande (2)",
-   "en": "Large hake (2)"
+  "Lluç gran": {
+   "es": "Merluza grande",
+   "en": "Large hake"
   },
   "Seitons": {
    "es": "Boquerones",
