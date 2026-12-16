@@ -5,23 +5,23 @@
   {
    "prep": "rodanxes",
    "ca": {
-    "tag": "Forn · 25 min",
-    "title": "Salmó al forn amb patates i romaní",
-    "body": "Posa les rodanxes de salmó sobre una base de patates tallades primes. Enforna-ho a 180ºC durant vint minuts amb un rajolí d'oli.",
+    "tag": "Guisat · 25 min",
+    "title": "Salmó a la meunière amb llimona",
+    "body": "Passa les rodanxes de salmó per farina i enrosseix-les amb mantega a la paella. Afegeix el suc de llimona i el julivert picat al final per formar la salsa.",
     "btn": "Encarregar salmó →",
     "prod": "Salmó"
    },
    "es": {
-    "tag": "Horno · 25 min",
-    "title": "Salmón al horno con patatas y romero",
-    "body": "Coloca las rodajas de salmón sobre una base de patatas cortadas finas. Llévalo al horno a 180ºC durante veinte minutos con un chorro de aceite.",
+    "tag": "Guisado · 25 min",
+    "title": "Salmón a la meunière con limón",
+    "body": "Pasa las rodajas de salmón por harina y dóralas con mantequilla en la sartén. Añade el zumo de limón y el perejil picado al final para formar la salsa.",
     "btn": "Encargar salmón →",
     "prod": "Salmón"
    },
    "en": {
-    "tag": "Oven · 25 min",
-    "title": "Baked salmon with potatoes and rosemary",
-    "body": "Place the salmon slices over a layer of thinly sliced potatoes. Bake at 180ºC for twenty minutes with a drizzle of olive oil.",
+    "tag": "Stew · 25 min",
+    "title": "Salmon meunière with lemon",
+    "body": "Coat the salmon slices in flour and brown them with butter in a pan. Add lemon juice and chopped parsley at the end to create the sauce.",
     "btn": "Order salmon →",
     "prod": "Salmon"
    }
@@ -29,23 +29,23 @@
   {
    "prep": "cru",
    "ca": {
-    "tag": "Cru · 15 min",
-    "title": "Sashimi de salmó amb salsa de soja",
-    "body": "Congela el salmó prèviament i talla'l a làmines fines en semi-descongelat. Serveix-lo acompanyat de salsa de soja i una mica de sèsam.",
+    "tag": "Marinat · 15 min",
+    "title": "Tàrtar de salmó amb alvocat",
+    "body": "Congela el salmó prèviament. Pica el peix a daus petits i barreja'l amb alvocat, salsa de soja i un raig d'oli d'oliva abans de servir.",
     "btn": "Encarregar salmó →",
     "prod": "Salmó"
    },
    "es": {
-    "tag": "Crudo · 15 min",
-    "title": "Sashimi de salmón con salsa de soja",
-    "body": "Congela el salmón previamente y córtalo en láminas finas cuando esté semidescongelado. Sírvelo acompañado de salsa de soja y un poco de sésamo.",
+    "tag": "Marinado · 15 min",
+    "title": "Tartar de salmón con aguacate",
+    "body": "Congela el salmón previamente. Pica el pescado en dados pequeños y mézclalo con aguacate, salsa de soja y un chorro de aceite de oliva antes de servir.",
     "btn": "Encargar salmón →",
     "prod": "Salmón"
    },
    "en": {
-    "tag": "Raw · 15 min",
-    "title": "Salmon sashimi with soy sauce",
-    "body": "Freeze the salmon beforehand and slice it thinly while semi-thawed. Serve accompanied by soy sauce and a few sesame seeds.",
+    "tag": "Marinated · 15 min",
+    "title": "Salmon tartare with avocado",
+    "body": "Freeze the salmon beforehand. Dice the fish finely and mix it with avocado, soy sauce, and a drizzle of olive oil right before serving.",
     "btn": "Order salmon →",
     "prod": "Salmon"
    }
@@ -53,47 +53,23 @@
   {
    "prep": "filets",
    "ca": {
-    "tag": "Planxa · 10 min",
-    "title": "Lluç a la planxa amb all i julivert",
-    "body": "Marca els filets de lluç per la part de la pell a foc viu. Pica all i julivert i afegeix-ho al final amb un fil d'oli d'oliva.",
+    "tag": "Fregit · 15 min",
+    "title": "Lluç arrebossat a la romana",
+    "body": "Salpebra els filets de lluç, passa'ls per farina i després per ou batut. Fregeix-los en oli ben calent fins que estiguin daurats i eixuga el greix sobrant.",
     "btn": "Encarregar lluç →",
     "prod": "Lluç"
    },
    "es": {
-    "tag": "Plancha · 10 min",
-    "title": "Merluza a la plancha con ajo y perejil",
-    "body": "Marca los filetes de merluza por la parte de la piel a fuego vivo. Pica ajo y perejil y añádelo al final con un hilo de aceite de oliva.",
+    "tag": "Frito · 15 min",
+    "title": "Merluza rebozada a la romana",
+    "body": "Sazona los filetes de merluza, pásalos por harina y luego por huevo batido. Fríelos en aceite bien caliente hasta que estén dorados y escurre el exceso.",
     "btn": "Encargar merluza →",
     "prod": "Merluza"
    },
    "en": {
-    "tag": "Grill · 10 min",
-    "title": "Grilled hake with garlic and parsley",
-    "body": "Sear the hake fillets skin-side down over high heat. Mince garlic and parsley, adding it at the end with a drizzle of olive oil.",
-    "btn": "Order hake →",
-    "prod": "Hake"
-   }
-  },
-  {
-   "prep": "rodanxes",
-   "ca": {
-    "tag": "Guisat · 30 min",
-    "title": "Lluç guisat amb pèsols i cloïsses",
-    "body": "Fes un sofregit de ceba i afegeix el lluç amb pèsols i un rajolí de vi blanc. Deixa coure tot junt a foc lent durant deu minuts.",
-    "btn": "Encarregar lluç →",
-    "prod": "Lluç"
-   },
-   "es": {
-    "tag": "Guiso · 30 min",
-    "title": "Merluza guisada con guisantes y almejas",
-    "body": "Haz un sofrito de cebolla y añade la merluza con guisantes y un chorro de vino blanco. Deja cocer todo junto a fuego lento diez minutos.",
-    "btn": "Encargar merluza →",
-    "prod": "Merluza"
-   },
-   "en": {
-    "tag": "Stew · 30 min",
-    "title": "Hake stew with peas and clams",
-    "body": "Sauté onions and add the hake with peas and a splash of white wine. Simmer everything together over low heat for ten minutes.",
+    "tag": "Fried · 15 min",
+    "title": "Battered hake Roman style",
+    "body": "Season the hake fillets, coat them in flour, and dip in beaten egg. Fry in hot oil until golden brown and drain the excess oil.",
     "btn": "Order hake →",
     "prod": "Hake"
    }
@@ -101,71 +77,47 @@
   {
    "prep": "sencer",
    "ca": {
-    "tag": "Guisat · 35 min",
-    "title": "Gamba gran en suquet amb patates",
-    "body": "Fregeix les gambes i reserva-les mentre fas un sofregit amb patates i fumet. Afegeix les gambes al final durant dos minuts.",
-    "btn": "Encarregar gamba gran →",
-    "prod": "Gamba"
-   },
-   "es": {
-    "tag": "Guiso · 35 min",
-    "title": "Gamba grande en suquet con patatas",
-    "body": "Sofríe las gambas y resérvalas mientras haces un sofrito con patatas y caldo. Añade las gambas al final durante dos minutos.",
-    "btn": "Encargar gamba grande →",
-    "prod": "Gamba"
-   },
-   "en": {
-    "tag": "Stew · 35 min",
-    "title": "Large prawns in potato stew",
-    "body": "Sauté the prawns and set aside while making a sauce with potatoes and stock. Add the prawns back in for the last two minutes.",
-    "btn": "Order large prawns →",
-    "prod": "Prawn"
-   }
-  },
-  {
-   "prep": "rodanxes",
-   "ca": {
-    "tag": "Vapor · 15 min",
-    "title": "Lluç gran al vapor amb verdures",
-    "body": "Col·loca les rodanxes sobre una vaporera amb pastanaga i carbassó a tires. Cuina durant dotze minuts i amaneix amb oli verge.",
-    "btn": "Encarregar lluç gran →",
+    "tag": "Sopa · 35 min",
+    "title": "Crema suau de lluç i verdures",
+    "body": "Cuina el lluç amb mitja ceba, porro i patata en aigua durant vint minuts. Tritura-ho tot fins a obtenir una textura fina i ajusta de sal.",
+    "btn": "Encarregar lluç →",
     "prod": "Lluç"
    },
    "es": {
-    "tag": "Vapor · 15 min",
-    "title": "Merluza grande al vapor con verduras",
-    "body": "Coloca las rodajas sobre una vaporera con zanahoria y calabacín en tiras. Cocina durante doce minutos y aliña con aceite virgen.",
-    "btn": "Encargar merluza grande →",
+    "tag": "Sopa · 35 min",
+    "title": "Crema suave de merluza y verduras",
+    "body": "Cocina la merluza con media cebolla, puerro y patata en agua durante veinte minutos. Tritura todo hasta obtener una textura fina y ajusta de sal.",
+    "btn": "Encargar merluza →",
     "prod": "Merluza"
    },
    "en": {
-    "tag": "Steam · 15 min",
-    "title": "Steamed large hake with vegetables",
-    "body": "Place the slices in a steamer over julienned carrots and zucchini. Cook for twelve minutes and season with virgin olive oil.",
-    "btn": "Order large hake →",
+    "tag": "Soup · 35 min",
+    "title": "Smooth hake and vegetable soup",
+    "body": "Cook the hake with half an onion, leek, and potato in water for twenty minutes. Blend everything until smooth and season to taste.",
+    "btn": "Order hake →",
     "prod": "Hake"
    }
   },
   {
    "prep": "forn",
    "ca": {
-    "tag": "Forn · 30 min",
-    "title": "Lluç gran al forn amb tomàquet i ceba",
-    "body": "Disposa el lluç obert sobre un llit de ceba i tomàquet a rodanxes. Enforna a 190ºC durant vint minuts amb un bon rajolí de vi blanc.",
+    "tag": "Forn · 20 min",
+    "title": "Lluç gran a la donostiarra",
+    "body": "Enforna el lluç a cent vuitanta graus durant dotze minuts. Fes un sofregit d'alls laminats i bitxo, afegeix un raig de vinagre i aboca-ho a sobre.",
     "btn": "Encarregar lluç gran →",
     "prod": "Lluç"
    },
    "es": {
-    "tag": "Horno · 30 min",
-    "title": "Merluza grande al horno con tomate y cebolla",
-    "body": "Dispón la merluza abierta sobre una cama de cebolla y tomate en rodajas. Hornea a 190ºC durante veinte minutos con un chorro de vino blanco.",
+    "tag": "Horno · 20 min",
+    "title": "Merluza grande a la donostiarra",
+    "body": "Hornea la merluza a ciento ochenta grados durante doce minutos. Haz un sofrito de ajos laminados y guindilla, añade un chorro de vinagre y viértelo encima.",
     "btn": "Encargar merluza grande →",
     "prod": "Merluza"
    },
    "en": {
-    "tag": "Oven · 30 min",
-    "title": "Baked large hake with tomato and onion",
-    "body": "Arrange the open hake over sliced onions and tomatoes. Bake at 190ºC for twenty minutes with a good splash of white wine.",
+    "tag": "Oven · 20 min",
+    "title": "Large Basque style hake",
+    "body": "Bake the hake at one hundred eighty degrees for twelve minutes. Fry sliced garlic and chili, add a splash of vinegar, and pour it over the fish.",
     "btn": "Order large hake →",
     "prod": "Hake"
    }
@@ -173,25 +125,73 @@
   {
    "prep": "net",
    "ca": {
-    "tag": "Fregit · 10 min",
-    "title": "Seitons fregits ben cruixents",
-    "body": "Passa els seitons nets per farina i enretira l'excés amb un sedàs. Fregeix-los en oli ben calent durant dos minuts fins que es daurin.",
-    "btn": "Encarregar seitons →",
-    "prod": "Seitons"
+    "tag": "Guisat · 40 min",
+    "title": "Arròs caldós amb gamba gran",
+    "body": "Enrosseix els caps de les gambes per fer un brou concentrat. Cuina l'arròs amb un sofregit de tomàquet i afegeix les cues de gamba a l'últim minut.",
+    "btn": "Encarregar gamba gran →",
+    "prod": "Gamba"
    },
    "es": {
-    "tag": "Frito · 10 min",
-    "title": "Boquerones fritos bien crujientes",
-    "body": "Pasa los boquerones limpios por harina y retira el exceso con un tamiz. Fríelos en abundante aceite muy caliente dos minutos hasta dorar.",
-    "btn": "Encargar boquerones →",
-    "prod": "Boquerones"
+    "tag": "Guisado · 40 min",
+    "title": "Arroz caldoso con gamba grande",
+    "body": "Dora las cabezas de las gambas para hacer un caldo concentrado. Cocina el arroz con un sofrito de tomate y añade las colas de gamba en el último minuto.",
+    "btn": "Encargar gamba grande →",
+    "prod": "Gamba"
    },
    "en": {
-    "tag": "Fry · 10 min",
-    "title": "Crispy fried anchovies",
-    "body": "Coat the cleaned anchovies in flour and shake off any excess. Fry them in very hot oil for two minutes until golden brown.",
+    "tag": "Stew · 40 min",
+    "title": "Soupy rice with large prawns",
+    "body": "Brown the prawn heads to make a rich stock. Cook the rice with a tomato base and add the prawn tails during the final minute.",
+    "btn": "Order large prawns →",
+    "prod": "Prawn"
+   }
+  },
+  {
+   "prep": "planxa",
+   "ca": {
+    "tag": "Paella · 10 min",
+    "title": "Gamba gran amb salseta d'all",
+    "body": "Salta les gambes a la paella amb oli d'oliva a foc viu dos minuts per banda. Afegeix all ben picat i un raig de vi blanc abans de retirar.",
+    "btn": "Encarregar gamba gran →",
+    "prod": "Gamba"
+   },
+   "es": {
+    "tag": "Plancha · 10 min",
+    "title": "Gamba grande al ajillo veloz",
+    "body": "Saltea las gambas en la sartén con aceite de oliva a fuego vivo dos minutos por lado. Añade ajo bien picado y un chorro de vino blanco antes de retirar.",
+    "btn": "Encargar gamba grande →",
+    "prod": "Gamba"
+   },
+   "en": {
+    "tag": "Grill · 10 min",
+    "title": "Sautéed large garlic prawns",
+    "body": "Sauté the prawns in olive oil over high heat for two minutes per side. Add finely minced garlic and a splash of white wine before serving.",
+    "btn": "Order large prawns →",
+    "prod": "Prawn"
+   }
+  },
+  {
+   "prep": "cru",
+   "ca": {
+    "tag": "Marinat · 25 min",
+    "title": "Seitons en vinagre i oli",
+    "body": "Neteja els seitons i congela'ls prèviament. Marina els filets en vinagre de vi blanc durant dues hores i serveix-los amanits amb oli d'oliva i all picat.",
+    "btn": "Encarregar seitons →",
+    "prod": "Seitó"
+   },
+   "es": {
+    "tag": "Marinado · 25 min",
+    "title": "Boquerones en vinagre y aceite",
+    "body": "Limpia los boquerones y congélalos previamente. Marina los lomos en vinagre de vino blanco durante dos horas y sírvelos aliñados con aceite de oliva y ajo.",
+    "btn": "Encargar boquerones →",
+    "prod": "Boquerón"
+   },
+   "en": {
+    "tag": "Marinated · 25 min",
+    "title": "Marinated anchovies in vinegar",
+    "body": "Clean the anchovies and freeze them first. Marinate the fillets in white wine vinegar for two hours, then serve dressed with olive oil and garlic.",
     "btn": "Order anchovies →",
-    "prod": "Anchovies"
+    "prod": "Anchovy"
    }
   }
  ]
