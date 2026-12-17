@@ -4,21 +4,49 @@
    "es": "Salmón",
    "en": "Salmon"
   },
-  "Lluç": {
-   "es": "Merluza",
-   "en": "Hake"
+  "Llenguado": {
+   "es": "Lenguado",
+   "en": "Sole"
   },
-  "Gamba gran": {
-   "es": "Gamba grande",
-   "en": "Large prawn"
+  "Orada": {
+   "es": "Dorada",
+   "en": "Sea bream"
   },
-  "Lluç gran": {
-   "es": "Merluza grande",
-   "en": "Large hake"
+  "Atun gran": {
+   "es": "Atún grande",
+   "en": "Large tuna"
+  },
+  "Gamba petita": {
+   "es": "Gamba pequeña",
+   "en": "Small prawn"
+  },
+  "Calamars grans": {
+   "es": "Calamares grandes",
+   "en": "Large squid"
+  },
+  "Sípia gran": {
+   "es": "Sepia grande",
+   "en": "Large cuttlefish"
   },
   "Seitons": {
    "es": "Boquerones",
    "en": "Anchovies"
+  },
+  "Palangre gran": {
+   "es": "Palangre grande",
+   "en": "Large palangre"
+  },
+  "Cua de rap": {
+   "es": "Cola de rape",
+   "en": "Monkfish tail"
+  },
+  "Cueta de rap": {
+   "es": "Colita de rape",
+   "en": "Monkfish tail"
+  },
+  "Sardina": {
+   "es": "Sardina",
+   "en": "Sardine"
   }
  }
 }
