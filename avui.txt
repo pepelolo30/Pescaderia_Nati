@@ -6,12 +6,12 @@ data: 2026-12-17
 Salmó | 26,90 €/kg |
 Llenguado | 49,90 €/kg |
 Orada | 18,90 €/kg |
-Atun gran | - |
-Gamba petita | 49,90 €/kg |
+Atun gran | 39,90 €/kg |
+Gamba petita | 39,90 €/kg |
 Calamars grans | 36,90 €/kg |
 Sípia gran | 29,90 €/kg |
-Seitons | 10,90 €/kg |
-Palangre gran | 26,90 €/kg |
+Seitons | 9,90 €/kg |
+Palangre gran | 29,90 €/kg |
 Cua de rap | 44,90 €/kg |
-Cueta de rap | 38,90 €/kg |
-Sardina | 9,90 €/kg |
+Cueta de rap | 36,90 €/kg |
+Sardina | 8,90 €/kg |
