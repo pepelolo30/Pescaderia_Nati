@@ -789,6 +789,14 @@
   .more[open] > summary::after{ content:"–"; }
   .more > summary:hover{ background:rgba(142,96,53,0.08); }
   .more-body{ margin-top:26px; }
+  .faq{ max-width:72ch; border-top:1px solid var(--line); }
+  .faq-q{ border-bottom:1px solid var(--line); }
+  .faq-q > summary{ list-style:none; cursor:pointer; display:flex; justify-content:space-between; gap:16px; padding:16px 2px; font-weight:700; font-size:16px; color:var(--ink); }
+  .faq-q > summary::-webkit-details-marker{ display:none; }
+  .faq-q > summary::after{ content:"+"; color:var(--gold); font-size:20px; line-height:1; }
+  .faq-q[open] > summary::after{ content:"–"; }
+  .faq-q > p{ margin:0 2px 18px; color:var(--ink-soft); line-height:1.6; max-width:66ch; }
+  .faq-q a{ color:var(--gold-deep); }
   .nadal .more > summary{ color:var(--gold-light); border-color:var(--line-on-dark); }
   .nadal .more > summary:hover{ background:rgba(217,185,143,0.1); }
   .nadal .more-body .section-head h2{ font-size:clamp(22px,2.4vw,28px); }
@@ -1306,6 +1314,28 @@
     </div>
   </section>
 
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-t="faqEyebrow">FAQ</p>
+        <h2 data-t="faqH2">What you ask us most</h2>
+      </div>
+      <div class="faq">
+      <details class="faq-q"><summary data-t="faqQ1">How do I place an order?</summary><p data-t="faqA1">On WhatsApp at <a href="https://wa.me/34699088213">+34 699 08 82 13</a> or with the <a href="#encarrec">order form on the website</a>. Tell us what fish or seafood you want and how to prepare it; we confirm what's available and agree whether you pick it up or we deliver it, and at what time.</p></details>
+      <details class="faq-q"><summary data-t="faqQ2">Do you deliver? How much does it cost?</summary><p data-t="faqA2">Yes, on the days the shop is open, in Castelldefels and nearby (Gavà, Viladecans, Sitges…). Depending on the order we can go further: just ask. Delivery is free on orders over €50; below that it costs €10. You pay on delivery.</p></details>
+      <details class="faq-q"><summary data-t="faqQ3">Can you clean it for me?</summary><p data-t="faqA3">Yes, just as you'd ask at the counter: cleaned, filleted, sliced or whole.</p></details>
+      <details class="faq-q"><summary data-t="faqQ4">Can you vacuum-pack it?</summary><p data-t="faqA4">Yes, at no extra cost. Tick “Vacuum-packed” in your order or ask in the shop.</p></details>
+      <details class="faq-q"><summary data-t="faqQ5">What do you have today and at what price?</summary><p data-t="faqA5">Every morning we post <a href="#avui">the day's board</a> on the website, with what came in from the fish market, prices and photos of the counter.</p></details>
+      <details class="faq-q"><summary data-t="faqQ6">Can I order for the same day?</summary><p data-t="faqA6">Yes, while stock lasts. You can pick it up until closing time; same-day delivery depends on availability.</p></details>
+      <details class="faq-q" data-faq="nadal"><summary data-t="faqQ7">How do Christmas orders work?</summary><p data-t="faqA7">Reserve in advance on WhatsApp or with the order form, marking it as a Christmas order. Pick it up with no queue on the Christmas collection days, or we deliver it. The dates are in the <a href="#nadal">Christmas</a> section.</p></details>
+      <details class="faq-q"><summary data-t="faqQ8">How can I pay?</summary><p data-t="faqA8">In the shop, cash or card. Home deliveries are paid on delivery.</p></details>
+      <details class="faq-q"><summary data-t="faqQ9">Where are you?</summary><p data-t="faqA9">Carrer de la Llibertat, 10, in the centre of Castelldefels. Shop phone: <a href="tel:+34936652322">+34 936 652 322</a>. Opening hours and map are <a href="#visitans">just below</a>.</p></details>
+      <details class="faq-q"><summary data-t="faqQ10">Are you on Too Good To Go?</summary><p data-t="faqA10">Yes. For what the bag includes and the pick-up time, ask us by phone or WhatsApp.</p></details>
+      <details class="faq-q"><summary data-t="faqQ11">Are you La Dorada?</summary><p data-t="faqA11">Yes. Since 12 December 2026, La Dorada has been called Mulhacén Fishmonger: the same shop and the same team as always.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="visitans">
     <div class="wrap contact-grid">
       <div>
@@ -1616,7 +1646,8 @@
       r1Tag:"Cru · 10 min", r1Title:"Tàrtar de ventresca de tonyina", r1Body:"Talla-la a daus, amaneix amb soja, oli, cibulet i una mica de llima. Demana-la apta per menjar crua.", r1Btn:"Encarregar-la per a tàrtar →", r1Prod:"Ventresca de tonyina",
       r2Tag:"Forn · 30 min", r2Title:"Orada o llobarro a la sal", r2Body:"Cobreix la peça sencera amb sal grossa i forn ben calent. Te la deixem buidada però amb les escates, que la protegeixen.", r2Btn:"Encarregar-la per al forn →", r2Prod:"Orada o llobarro",
       r3Tag:"Fregit · 15 min", r3Title:"Peix petit fregit", r3Body:"Seitons, sonsos o calamarsons: farina, oli ben calent i un raig de llimona. Te'ls deixem nets.", r3Btn:"Encarregar-lo net →", r3Prod:"Peix petit per fregir",
-      r4Tag:"Base · 40 min", r4Title:"Fumet casolà", r4Body:"Amb caps i espines de peix de roca fas la base de l'arròs o la sopa. Demana'ns-les amb l'encàrrec.", r4Btn:"Afegir peix per a fumet →", r4Prod:"Peix de roca per a fumet"
+      r4Tag:"Base · 40 min", r4Title:"Fumet casolà", r4Body:"Amb caps i espines de peix de roca fas la base de l'arròs o la sopa. Demana'ns-les amb l'encàrrec.", r4Btn:"Afegir peix per a fumet →", r4Prod:"Peix de roca per a fumet",
+      faqEyebrow:"Preguntes freqüents", faqH2:"El que més ens pregunteu", faqQ1:"Com faig un encàrrec?", faqA1:"Per WhatsApp al <a href=\"https://wa.me/34699088213\">699 08 82 13</a> o amb el <a href=\"#encarrec\">formulari del web</a>. Digues-nos quin peix o marisc vols i com te'l preparem; et confirmem què hi ha i quedem si el reculls a la botiga o te'l portem a casa, i a quina hora.", faqQ2:"Porteu a domicili? Quant costa?", faqA2:"Sí, els dies que la botiga és oberta, a Castelldefels i rodalia (Gavà, Viladecans, Sitges…). Segons la comanda podem arribar més lluny: només cal parlar-ne. És gratuït a partir de 50 € de compra; per sota, el lliurament costa 10 €. Es paga en lliurar-lo.", faqQ3:"M'ho doneu net?", faqA3:"Sí, tal com ho demanaries al taulell: net, a filets, a rodanxes o sencer.", faqQ4:"Ho podeu envasar al buit?", faqA4:"Sí, i no té cap cost. Marca «Envasat al buit» a l'encàrrec o demana-ho a la botiga.", faqQ5:"Què teniu avui i a quin preu?", faqA5:"Cada matí publiquem al web <a href=\"#avui\">la pissarra del dia</a>, amb el que ha arribat de la llotja, els preus i fotos del taulell.", faqQ6:"Puc encarregar per al mateix dia?", faqA6:"Sí, mentre quedi gènere. El pots recollir fins a l'hora de tancar; el lliurament a domicili el mateix dia depèn de la disponibilitat.", faqQ7:"Com funcionen els encàrrecs de Nadal?", faqA7:"Reserva amb temps per WhatsApp o amb el formulari, marcant que és un encàrrec de Nadal. El reculls sense cues els dies de recollida de Nadal o te'l portem a casa. Tens les dates a l'apartat <a href=\"#nadal\">Nadal</a>.", faqQ8:"Com puc pagar?", faqA8:"A la botiga, en efectiu o amb targeta. Les comandes a domicili es paguen en lliurar-les.", faqQ9:"On sou?", faqA9:"Al carrer de la Llibertat, 10, al centre de Castelldefels. Telèfon de la botiga: <a href=\"tel:+34936652322\">936 652 322</a>. L'horari i el mapa són <a href=\"#visitans\">aquí sota</a>.", faqQ10:"Sou a Too Good To Go?", faqA10:"Sí. Què inclou el lot i a quina hora es recull, pregunta-ho per telèfon o per WhatsApp.", faqQ11:"Sou La Dorada?", faqA11:"Sí. Des del 12 de desembre de 2026, La Dorada es diu Peixateria Mulhacén: la mateixa botiga i el mateix equip de sempre."
     },
     es: {
       pageTitle:"Pescadería Mulhacén · Pescado y marisco en Castelldefels", pageDesc:"Pescado y marisco de lonja en Castelldefels desde 1954. Encarga por WhatsApp y sin colas: recogida en la tienda o a domicilio, gratis desde 50 €.",
@@ -1695,7 +1726,8 @@
       r1Tag:"Crudo · 10 min", r1Title:"Tartar de ventresca de atún", r1Body:"Córtala en dados y alíñala con soja, aceite, cebollino y un poco de lima. Pídela apta para comer cruda.", r1Btn:"Encargarla para tartar →", r1Prod:"Ventresca de atún",
       r2Tag:"Horno · 30 min", r2Title:"Dorada o lubina a la sal", r2Body:"Cubre la pieza entera con sal gruesa y horno bien caliente. Te la dejamos vaciada pero con las escamas, que la protegen.", r2Btn:"Encargarla para horno →", r2Prod:"Dorada o lubina",
       r3Tag:"Frito · 15 min", r3Title:"Pescadito frito", r3Body:"Boquerones, sonsos o chipirones: harina, aceite bien caliente y un chorrito de limón. Te los dejamos limpios.", r3Btn:"Encargarlo limpio →", r3Prod:"Pescadito para freír",
-      r4Tag:"Base · 40 min", r4Title:"Fumet casero", r4Body:"Con cabezas y espinas de pescado de roca haces la base del arroz o la sopa. Pídenoslas con el encargo.", r4Btn:"Añadir pescado para fumet →", r4Prod:"Pescado de roca para fumet"
+      r4Tag:"Base · 40 min", r4Title:"Fumet casero", r4Body:"Con cabezas y espinas de pescado de roca haces la base del arroz o la sopa. Pídenoslas con el encargo.", r4Btn:"Añadir pescado para fumet →", r4Prod:"Pescado de roca para fumet",
+      faqEyebrow:"Preguntas frecuentes", faqH2:"Lo que más nos preguntáis", faqQ1:"¿Cómo hago un encargo?", faqA1:"Por WhatsApp al <a href=\"https://wa.me/34699088213\">699 08 82 13</a> o con el <a href=\"#encarrec\">formulario de la web</a>. Dinos qué pescado o marisco quieres y cómo te lo preparamos; te confirmamos lo que hay y quedamos en si lo recoges en la tienda o te lo llevamos a casa, y a qué hora.", faqQ2:"¿Lleváis a domicilio? ¿Cuánto cuesta?", faqA2:"Sí, los días que la tienda está abierta, en Castelldefels y alrededores (Gavà, Viladecans, Sitges…). Según el pedido podemos llegar más lejos: solo hay que hablarlo. Es gratis a partir de 50 € de compra; por debajo, la entrega cuesta 10 €. Se paga al entregarlo.", faqQ3:"¿Me lo dais limpio?", faqA3:"Sí, como lo pedirías en el mostrador: limpio, en filetes, en rodajas o entero.", faqQ4:"¿Lo podéis envasar al vacío?", faqA4:"Sí, y no tiene coste. Marca «Envasado al vacío» en el encargo o pídelo en la tienda.", faqQ5:"¿Qué tenéis hoy y a qué precio?", faqA5:"Cada mañana publicamos en la web <a href=\"#avui\">la pizarra del día</a>, con lo que ha llegado de la lonja, los precios y fotos del mostrador.", faqQ6:"¿Puedo encargar para el mismo día?", faqA6:"Sí, mientras quede género. Lo puedes recoger hasta la hora de cierre; la entrega a domicilio el mismo día depende de la disponibilidad.", faqQ7:"¿Cómo funcionan los encargos de Navidad?", faqA7:"Reserva con tiempo por WhatsApp o con el formulario, marcando que es un encargo de Navidad. Lo recoges sin colas en los días de recogida de Navidad o te lo llevamos a casa. Tienes las fechas en el apartado <a href=\"#nadal\">Navidad</a>.", faqQ8:"¿Cómo puedo pagar?", faqA8:"En la tienda, en efectivo o con tarjeta. Los pedidos a domicilio se pagan al entregarlos.", faqQ9:"¿Dónde estáis?", faqA9:"En la calle de la Llibertat, 10, en el centro de Castelldefels. Teléfono de la tienda: <a href=\"tel:+34936652322\">936 652 322</a>. El horario y el mapa están <a href=\"#visitans\">aquí debajo</a>.", faqQ10:"¿Estáis en Too Good To Go?", faqA10:"Sí. Qué incluye el lote y a qué hora se recoge, pregúntanoslo por teléfono o por WhatsApp.", faqQ11:"¿Sois La Dorada?", faqA11:"Sí. Desde el 12 de diciembre de 2026, La Dorada se llama Pescadería Mulhacén: la misma tienda y el mismo equipo de siempre."
     },
     en: {
       pageTitle:"Mulhacén Fishmonger · Fresh fish and seafood in Castelldefels", pageDesc:"Fresh fish and seafood in Castelldefels since 1954. Order on WhatsApp and skip the queue: collect in store or free home delivery over €50.",
@@ -1806,7 +1838,8 @@
       r1Tag:"Raw · 10 min", r1Title:"Tuna belly tartare", r1Body:"Dice it and dress with soy, olive oil, chives and a little lime. Ask for it suitable to eat raw.", r1Btn:"Order it for tartare →", r1Prod:"Tuna belly",
       r2Tag:"Oven · 30 min", r2Title:"Salt-baked bream or sea bass", r2Body:"Cover the whole fish in coarse salt and bake in a hot oven. We'll gut it but keep the scales on to protect it.", r2Btn:"Order it for the oven →", r2Prod:"Bream or sea bass",
       r3Tag:"Fried · 15 min", r3Title:"Fried small fish", r3Body:"Anchovies, sand eels or baby squid: flour, very hot oil and a squeeze of lemon. We'll clean them for you.", r3Btn:"Order it cleaned →", r3Prod:"Small fish for frying",
-      r4Tag:"Base · 40 min", r4Title:"Homemade fish stock", r4Body:"Rockfish heads and bones make the base for paella or soup. Ask for them with your order.", r4Btn:"Add fish for stock →", r4Prod:"Rockfish for stock"
+      r4Tag:"Base · 40 min", r4Title:"Homemade fish stock", r4Body:"Rockfish heads and bones make the base for paella or soup. Ask for them with your order.", r4Btn:"Add fish for stock →", r4Prod:"Rockfish for stock",
+      faqEyebrow:"FAQ", faqH2:"What you ask us most", faqQ1:"How do I place an order?", faqA1:"On WhatsApp at <a href=\"https://wa.me/34699088213\">+34 699 08 82 13</a> or with the <a href=\"#encarrec\">order form on the website</a>. Tell us what fish or seafood you want and how to prepare it; we confirm what's available and agree whether you pick it up or we deliver it, and at what time.", faqQ2:"Do you deliver? How much does it cost?", faqA2:"Yes, on the days the shop is open, in Castelldefels and nearby (Gavà, Viladecans, Sitges…). Depending on the order we can go further: just ask. Delivery is free on orders over €50; below that it costs €10. You pay on delivery.", faqQ3:"Can you clean it for me?", faqA3:"Yes, just as you'd ask at the counter: cleaned, filleted, sliced or whole.", faqQ4:"Can you vacuum-pack it?", faqA4:"Yes, at no extra cost. Tick “Vacuum-packed” in your order or ask in the shop.", faqQ5:"What do you have today and at what price?", faqA5:"Every morning we post <a href=\"#avui\">the day's board</a> on the website, with what came in from the fish market, prices and photos of the counter.", faqQ6:"Can I order for the same day?", faqA6:"Yes, while stock lasts. You can pick it up until closing time; same-day delivery depends on availability.", faqQ7:"How do Christmas orders work?", faqA7:"Reserve in advance on WhatsApp or with the order form, marking it as a Christmas order. Pick it up with no queue on the Christmas collection days, or we deliver it. The dates are in the <a href=\"#nadal\">Christmas</a> section.", faqQ8:"How can I pay?", faqA8:"In the shop, cash or card. Home deliveries are paid on delivery.", faqQ9:"Where are you?", faqA9:"Carrer de la Llibertat, 10, in the centre of Castelldefels. Shop phone: <a href=\"tel:+34936652322\">+34 936 652 322</a>. Opening hours and map are <a href=\"#visitans\">just below</a>.", faqQ10:"Are you on Too Good To Go?", faqA10:"Yes. For what the bag includes and the pick-up time, ask us by phone or WhatsApp.", faqQ11:"Are you La Dorada?", faqA11:"Yes. Since 12 December 2026, La Dorada has been called Mulhacén Fishmonger: the same shop and the same team as always."
     }
   };
   T.en = {};
@@ -2222,6 +2255,7 @@
   var nadalVisible = nadalSeason();
   document.getElementById('nadal').hidden = !nadalVisible;
   document.getElementById('receptes-nadal').hidden = !nadalVisible;
+  document.querySelectorAll('[data-faq="nadal"]').forEach(function(el){ el.hidden = !nadalVisible; });
   document.getElementById('navNadal').hidden = !nadalVisible;
   document.getElementById('nadalFlagWrap').hidden = !nadalOpen();
   var lotActive = !!LOTERIA.numero && !!LOTERIA.fins && isoDate(new Date()) <= LOTERIA.fins;
