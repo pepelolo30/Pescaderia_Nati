@@ -299,6 +299,7 @@ def marc(lang, p, pagines, t, cos):
     <p class="crumbs"><a href="{inici}">{e(p["breadcrumb"])}</a> › {e(p["h1"])}</p>{cos}
 </main>
 <footer><div class="wrap">{e(t["footBrand"])} · <a href="{inici}" style="color:inherit">{e(p["home"])}</a></div></footer>
+<script>document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a){{try{{window.goatcounter.count({{path:'whatsapp',title:location.pathname,event:true}})}}catch(x){{}}}}}});</script>
 </body>
 </html>
 """
