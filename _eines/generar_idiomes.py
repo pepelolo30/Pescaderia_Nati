@@ -160,6 +160,8 @@ def capcalera(font, t, lang):
         (r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{desc}">'),
         (r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">'),
         (r'<base href="/">', f'<base href="/"><script>window.LANG_PAGINA="{lang}"</script>'),
+        (r'(?<="@id":"https://mulhacen.cat/#store","name":"Peixateria Mulhacén","description":)"[^"]*"',
+         json.dumps(t["ldDesc"], ensure_ascii=False)),
     ]
     for patro, nou in subs:
         font, n = re.subn(patro, lambda m: nou, font, count=1)
