@@ -56,9 +56,9 @@ article img{display:block;width:100%;height:auto}
 @keyframes likePop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.like-btn[aria-pressed="true"] svg{animation:none}}
 .like-g{font-size:14px;color:var(--ink-soft)}
-.ig{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px}
+.ig{display:inline-flex;align-items:center;gap:8px;margin-top:10px;margin-bottom:-2px;padding:2px 0;font-size:14px}
 .ig svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
-@media (max-width:600px){.top-in{padding-top:8px;padding-bottom:8px}.top img{height:44px}main{padding-top:16px}h1{font-size:28px;margin-bottom:12px}article img{aspect-ratio:16/10;object-fit:cover;object-position:50% 20%}article .cos{padding:14px 18px 18px}h2{font-size:23px;margin:2px 0 8px}article p{font-size:15px;line-height:1.5}.like{margin-top:12px}.ig{margin-top:8px}}"""
+@media (max-width:600px){.top-in{padding-top:8px;padding-bottom:8px}.top img{height:44px}main{padding-top:16px}h1{font-size:28px;margin-bottom:12px}article img{aspect-ratio:16/10;object-fit:cover;object-position:50% 20%}article .cos{padding:14px 18px 18px}h2{font-size:23px;margin:2px 0 8px}article p{font-size:15px;line-height:1.5}.like{margin-top:12px}.ig{margin-top:6px}}"""
 JS = r"""(function(){
 var KEY=function(id){return 'like:'+id};
 document.querySelectorAll('.like-btn').forEach(function(b){
@@ -117,7 +117,7 @@ def article(n, lang):
     f, t = n["foto"], n[lang]
     alt = html.escape(t["alt"], quote=True)
     return (
-        f'<article>\n<a href="{f["1600"]}"><img src="{f["800"]}" srcset="{f["800"]} 800w, {f["1600"]} 1600w" '
+        f'<article>\n<a href="{f["1600"]}"><img src="{f["800"]}" srcset="{f["800"]} 800w, {f["1200"] + " 1200w, " if f.get("1200") else ""}{f["1600"]} 1600w" '
         f'sizes="(max-width:760px) 100vw, 760px" width="{f["ample"]}" height="{f["alt"]}" alt="{alt}"></a>\n'
         f'<div class="cos"><time datetime="{n["data"]}">{data_text(n["data"], lang)}</time>'
         f'<h2>{html.escape(t["titol"])}</h2>\n<p>{t["text"]}</p>{like(n, lang)}</div>\n</article>'

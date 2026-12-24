@@ -312,10 +312,11 @@
   .foot-ig{
     display:inline-flex; align-items:center; gap:8px; font-size:13.5px; font-weight:600;
     color:var(--gold-light); text-decoration:none;
+    padding:4px 0; margin:-4px 0;
   }
   .foot-ig:hover{ color:var(--paper); }
   .foot-links{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 22px; }
-  .foot-legal{ background:none; border:0; padding:0; font:inherit; color:inherit; text-decoration:underline; text-underline-offset:2px; cursor:pointer; }
+  .foot-legal{ background:none; border:0; padding:5px 0; margin:-5px 0; font:inherit; color:inherit; text-decoration:underline; text-underline-offset:2px; cursor:pointer; }
   .foot-legal:hover{ color:var(--paper); }
   .legal-dlg{
     border:0; padding:0; width:min(720px, calc(100% - 24px)); max-height:calc(100% - 24px); border-radius:14px;
@@ -351,7 +352,7 @@
   .section-head p.lead{ margin-top:12px; font-size:15.5px; line-height:1.65; color:var(--ink-soft); }
 
   .rating-line{
-    display:inline-flex; align-items:center; gap:8px; margin-top:14px; margin-left:18px;
+    display:inline-flex; align-items:center; gap:8px; margin-top:10px; margin-bottom:-4px; padding:4px 0; margin-left:18px;
     font-size:13.5px; font-weight:600; color:var(--ink-soft); text-decoration:none;
   }
   .rating-line .stars{ color:var(--gold); letter-spacing:1px; }
@@ -554,6 +555,7 @@
   .nadal{
     color:var(--paper); border-top:none;
     background:linear-gradient(rgba(59,40,25,0.86), rgba(44,29,20,0.93)), url("img/llagostins-800.webp") center / cover no-repeat;
+    background-image:linear-gradient(rgba(59,40,25,0.86), rgba(44,29,20,0.93)), image-set(url("img/llagostins-800.avif") type("image/avif"), url("img/llagostins-800.webp") type("image/webp"));
   }
   .nadal .section-head h2{ color:var(--paper); }
   .nadal .section-head p.lead{ color:rgba(250,246,236,0.78); }
