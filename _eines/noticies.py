@@ -152,7 +152,7 @@ def pagina(noticies, lang):
         f'<meta property="og:image:width" content="1600"><meta property="og:image:height" content="1204">'
         f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{foto}">'
         f'<style>\n{CSS}\n</style><script data-goatcounter="https://mulhacen.goatcounter.com/count" async src="js/count.js"></script></head><body>\n'
-        f'<header class="top"><div class="top-in"><a href="{INICI[lang]}"><img src="img/mulhacen-logo.webp" width="900" height="595" alt="Peixateria Mulhacén"></a>'
+        f'<header class="top"><div class="top-in"><a href="{INICI[lang]}"><img src="img/mulhacen-logo-360.webp" width="900" height="595" alt="Peixateria Mulhacén"></a>'
         f'<nav class="idiomes" aria-label="{tx["idioma"]}">{selector}</nav></div></header>\n'
         f'<main>\n<h1>{tx["h1"]}</h1>\n' + "\n".join(article(n, lang) for n in noticies) +
         f'\n<a class="tornar" href="{INICI[lang]}">{tx["tornar"]}</a>\n</main>\n<script>{JS}</script>\n</body></html>\n'

@@ -291,7 +291,7 @@ def marc(lang, p, pagines, t, cos):
 </head>
 <body>
 <header><div class="wrap">
-  <a href="{inici}"><img src="/img/mulhacen-logo.webp" width="900" height="595" alt="Mulhacén · Peixaters des del 1954"></a>
+  <a href="{inici}"><img src="/img/mulhacen-logo-360.webp" width="900" height="595" alt="Mulhacén · Peixaters des del 1954"></a>
   <nav class="langs">{langs}</nav>
 </div></header>
 <main>
