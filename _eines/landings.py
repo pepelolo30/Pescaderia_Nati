@@ -26,7 +26,7 @@ NADAL = {
     "ca": {
         "url": "/marisc-nadal-castelldefels/",
         "title": "Marisc per Nadal a Castelldefels · Peixateria Mulhacén",
-        "desc": "Marisc de Nadal a Castelldefels: reserva el marisc i el peix per Nadal i Cap d'Any i recull-lo sense cues el 24 i el 31 de desembre, o te'l portem a casa. Llagostins, gambes, escamarlans i més.",
+        "desc": "Reserva el marisc i el peix de Nadal a Castelldefels i recull-lo sense cues el 24 i el 31 de desembre. Llagostins, gambes, escamarlans i més, des del 1954.",
         "h1": "Marisc per Nadal a Castelldefels",
         "intro": "A la Peixateria Mulhacén triem cada matí el millor de la llotja des del 1954. Per Nadal i Cap d'Any, reserva amb temps el marisc de Nadal i el peix de les festes a Castelldefels: t'ho preparem tal com ho vols i el reculls sense fer cua, o te'l portem a casa a Castelldefels.",
         "wa": "Hola, voldria fer un encàrrec de Nadal.",
@@ -372,8 +372,8 @@ def pagina_domicili(lang, T, cfg, pagines):
 DOMICILI = {
     "ca": {
         "url": "/peix-marisc-domicili-castelldefels/",
-        "title": "Peix a domicili a Castelldefels · Peix i marisc fresc · Peixateria Mulhacén",
-        "desc": "Peix a domicili a Castelldefels: peix fresc i marisc de llotja, net i a punt per cuinar. Encarrega per WhatsApp: lliurament gratuït a partir de 50 €. Des del 1954.",
+        "title": "Peix i marisc a domicili a Castelldefels · Mulhacén",
+        "desc": "Peix i marisc de llotja a domicili a Castelldefels, net i a punt per cuinar. Encarrega per WhatsApp: lliurament gratuït a partir de 50 €. Des del 1954.",
         "eyebrow": "Peix a domicili a Castelldefels",
         "h1": "Peix i marisc a domicili a Castelldefels",
         "intro": "Peix fresc a domicili a Castelldefels: triem cada matí el millor de la llotja i t'ho portem a casa, preparat tal com ho demanaries al taulell. Encarrega-ho per WhatsApp i acordem amb tu l'hora del lliurament. Gratuït a partir de 50 € de compra.",
@@ -402,7 +402,7 @@ DOMICILI = {
     },
     "es": {
         "url": "/es/pescado-marisco-domicilio-castelldefels/",
-        "title": "Pescado y marisco a domicilio en Castelldefels · Pescadería Mulhacén",
+        "title": "Pescado y marisco a domicilio en Castelldefels · Mulhacén",
         "desc": "Pescado y marisco de lonja a domicilio en Castelldefels, limpio y listo para cocinar. Encarga por WhatsApp: entrega gratis a partir de 50 €. Desde 1954.",
         "eyebrow": "A domicilio en Castelldefels",
         "h1": "Pescado y marisco a domicilio en Castelldefels",
@@ -432,7 +432,7 @@ DOMICILI = {
     },
     "en": {
         "url": "/en/fish-seafood-delivery-castelldefels/",
-        "title": "Fish and seafood delivery in Castelldefels · Mulhacén Fishmonger",
+        "title": "Fish and seafood delivery in Castelldefels · Mulhacén",
         "desc": "Fresh fish and seafood delivered to your home in Castelldefels, cleaned and ready to cook. Order on WhatsApp: free delivery over €50. Since 1954.",
         "eyebrow": "Home delivery in Castelldefels",
         "h1": "Fish and seafood delivery in Castelldefels",

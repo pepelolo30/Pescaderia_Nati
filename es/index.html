@@ -135,10 +135,10 @@
   .lang-btn{
     display:flex; align-items:center; gap:6px;
     border:none; background:transparent; padding:5px 10px 5px 6px; border-radius:16px;
-    cursor:pointer; opacity:0.8; transition:opacity .15s ease, background .15s ease;
+    cursor:pointer; text-decoration:none; color:inherit; opacity:0.8; transition:opacity .15s ease, background .15s ease;
   }
   .lang-btn:hover{ opacity:1; }
-  .lang-btn[aria-pressed="true"]{ opacity:1; background:var(--cream-2); }
+  .lang-btn[aria-current="page"]{ opacity:1; background:var(--cream-2); }
   .lang-btn .flag{
     width:20px; height:14px; display:block; border-radius:2px; flex:none;
     box-shadow:0 0 0 1px rgba(43,26,16,0.25);
@@ -146,7 +146,7 @@
   .lang-btn .code{
     font-size:11px; font-weight:800; letter-spacing:0.04em; color:var(--ink-soft);
   }
-  .lang-btn[aria-pressed="true"] .code{ color:var(--ink); }
+  .lang-btn[aria-current="page"] .code{ color:var(--ink); }
 
   /* ---------- Promo banner ---------- */
   .promo-banner{ background:var(--marine); color:var(--paper); border-bottom:1px solid rgba(217,185,143,0.35); }
@@ -866,18 +866,18 @@
         <a class="btn btn-gold btn-sm" href="#encarrec" data-t="navOrderBtn">Hacer un encargo</a>
       </nav>
       <div class="lang-switch" role="group" aria-label="Canviar idioma">
-        <button type="button" class="lang-btn" id="langCa" data-lang="ca" aria-pressed="false" title="Veure en català">
+        <a class="lang-btn" id="langCa" data-lang="ca" href="/" hreflang="ca" lang="ca" aria-current="false" title="Veure en català">
           <svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#FCDD09"/><rect y="1.56" width="20" height="1.56" fill="#DA121A"/><rect y="4.67" width="20" height="1.56" fill="#DA121A"/><rect y="7.78" width="20" height="1.56" fill="#DA121A"/><rect y="10.89" width="20" height="1.56" fill="#DA121A"/></svg>
           <span class="code">CAT</span>
-        </button>
-        <button type="button" class="lang-btn" id="langEs" data-lang="es" aria-pressed="true" title="Ver en castellano">
+        </a>
+        <a class="lang-btn" id="langEs" data-lang="es" href="/es/" hreflang="es" lang="es" aria-current="page" title="Ver en castellano">
           <svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#AA151B"/><rect y="3.5" width="20" height="7" fill="#F1BF00"/></svg>
           <span class="code">ES</span>
-        </button>
-        <button type="button" class="lang-btn" id="langEn" data-lang="en" aria-pressed="false" title="View in English">
+        </a>
+        <a class="lang-btn" id="langEn" data-lang="en" href="/en/" hreflang="en" lang="en" aria-current="false" title="View in English">
           <svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#012169"/><path d="M0 0 20 14M20 0 0 14" stroke="#fff" stroke-width="2.8"/><path d="M0 0 20 14M20 0 0 14" stroke="#C8102E" stroke-width="1.2"/><path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4.2"/><path d="M10 0v14M0 7h20" stroke="#C8102E" stroke-width="2.4"/></svg>
           <span class="code">EN</span>
-        </button>
+        </a>
       </div>
     </div>
   </div>
@@ -2847,9 +2847,9 @@
     var caBtn = document.getElementById('langCa');
     var esBtn = document.getElementById('langEs');
     var enBtn = document.getElementById('langEn');
-    if(caBtn) caBtn.setAttribute('aria-pressed', lang==='ca' ? 'true':'false');
-    if(esBtn) esBtn.setAttribute('aria-pressed', lang==='es' ? 'true':'false');
-    if(enBtn) enBtn.setAttribute('aria-pressed', lang==='en' ? 'true':'false');
+    if(caBtn) caBtn.setAttribute('aria-current', lang==='ca' ? 'page':'false');
+    if(esBtn) esBtn.setAttribute('aria-current', lang==='es' ? 'page':'false');
+    if(enBtn) enBtn.setAttribute('aria-current', lang==='en' ? 'page':'false');
 
     afterLang(lang, t);
 
@@ -2876,9 +2876,9 @@
   var caBtn = document.getElementById('langCa');
   var esBtn = document.getElementById('langEs');
   var enBtn = document.getElementById('langEn');
-  if(caBtn) caBtn.addEventListener('click', function(){ applyLang('ca'); urlLang('ca'); track('idioma/ca'); });
-  if(esBtn) esBtn.addEventListener('click', function(){ applyLang('es'); urlLang('es'); track('idioma/es'); });
-  if(enBtn) enBtn.addEventListener('click', function(){ applyLang('en'); urlLang('en'); track('idioma/en'); });
+  if(caBtn) caBtn.addEventListener('click', function(ev){ if(ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); applyLang('ca'); urlLang('ca'); track('idioma/ca'); });
+  if(esBtn) esBtn.addEventListener('click', function(ev){ if(ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); applyLang('es'); urlLang('es'); track('idioma/es'); });
+  if(enBtn) enBtn.addEventListener('click', function(ev){ if(ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; ev.preventDefault(); applyLang('en'); urlLang('en'); track('idioma/en'); });
   document.addEventListener('click', function(ev){
     if(ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
     var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;

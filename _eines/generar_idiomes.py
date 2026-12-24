@@ -118,7 +118,7 @@ def tradueix(font, t, lang):
         atributs(per_id["radioBtn"], [("aria-label", t["radioBtnLabel"]), ("title", t["radioBtnLabel"])])
     for ident, l in (("langCa", "ca"), ("langEs", "es"), ("langEn", "en")):
         if ident in per_id:
-            atributs(per_id[ident], [("aria-pressed", "true" if l == lang else "false")])
+            atributs(per_id[ident], [("aria-current", "page" if l == lang else "false")])
 
     for el in p.elements:
         a = el["attrs"]
