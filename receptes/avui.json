@@ -1,197 +1,197 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-25",
  "font": "receptari",
  "receptes": [
   {
-   "prep": "",
+   "prep": "net",
    "ca": {
-    "tag": "Cassola · 15 min",
-    "title": "Cloïsses a la marinera",
-    "body": "Deixa-les en aigua amb sal una hora perquè treguin la sorra. Daura all, una mica de farina i vi blanc, i cou-hi les cloïsses tapades.",
-    "btn": "Encarregar cloïsses →",
-    "prod": "Cloïsses"
+    "tag": "Fregit · 20 min",
+    "title": "Calamars a la romana",
+    "body": "Talla'ls a anelles, passa'ls per farina i ou batut i fregeix-los en oli ben calent fins que siguin daurats. Servits amb llimona.",
+    "btn": "Encarregar calamars →",
+    "prod": "Calamars nets"
    },
    "es": {
-    "tag": "Cazuela · 15 min",
-    "title": "Almejas a la marinera",
-    "body": "Déjalas una hora en agua con sal para que suelten la arena. Dora ajo, un poco de harina y vino blanco, y cuece las almejas tapadas.",
-    "btn": "Encargar almejas →",
-    "prod": "Almejas"
+    "tag": "Frito · 20 min",
+    "title": "Calamares a la romana",
+    "body": "Córtalos en anillas, pásalos por harina y huevo batido y fríelos en aceite bien caliente hasta dorarlos. Con limón.",
+    "btn": "Encargar calamares →",
+    "prod": "Calamares limpios"
+   },
+   "en": {
+    "tag": "Fried · 20 min",
+    "title": "Fried calamari rings",
+    "body": "Cut into rings, dip in flour and beaten egg and fry in very hot oil until golden. Serve with lemon.",
+    "btn": "Order squid →",
+    "prod": "Cleaned squid"
+   }
+  },
+  {
+   "prep": "net",
+   "ca": {
+    "tag": "Paella · 15 min",
+    "title": "Llenguado a la mantega",
+    "body": "Enfarina'l lleugerament i daura'l en mantega 3 minuts per costat. Afegeix suc de llimona i julivert a la mantega i rega-hi el peix.",
+    "btn": "Encarregar llenguado →",
+    "prod": "Llenguado net"
+   },
+   "es": {
+    "tag": "Sartén · 15 min",
+    "title": "Lenguado a la mantequilla",
+    "body": "Enharínalo ligeramente y dóralo en mantequilla 3 minutos por lado. Añade zumo de limón y perejil a la mantequilla y riega el pescado.",
+    "btn": "Encargar lenguado →",
+    "prod": "Lenguado limpio"
    },
    "en": {
     "tag": "Pan · 15 min",
-    "title": "Clams marinière",
-    "body": "Soak them in salted water for an hour to purge sand. Brown garlic, add a little flour and white wine, and cook the clams covered.",
-    "btn": "Order clams →",
-    "prod": "Clams"
+    "title": "Sole meunière",
+    "body": "Dust lightly in flour and brown in butter for 3 minutes per side. Add lemon juice and parsley to the butter and spoon it over the fish.",
+    "btn": "Order sole →",
+    "prod": "Cleaned sole"
    }
   },
   {
    "prep": "",
    "ca": {
-    "tag": "Bullit · 50 min",
-    "title": "Pop a la gallega",
-    "body": "Escalda'l tres cops en aigua bullint i cou-lo 40 minuts. Talla'l a rodanxes sobre patata bullida amb oli, sal grossa i pebre vermell.",
-    "btn": "Encarregar pop →",
-    "prod": "Pop"
+    "tag": "Tapa · 5 min",
+    "title": "Navalles a la planxa",
+    "body": "Renta-les bé i a la planxa molt calenta fins que s'obrin, 1 o 2 minuts. Un raig d'oli amb all i julivert picats.",
+    "btn": "Encarregar navalles →",
+    "prod": "Navalles"
    },
    "es": {
-    "tag": "Cocido · 50 min",
-    "title": "Pulpo a la gallega",
-    "body": "Asústalo tres veces en agua hirviendo y cuécelo 40 minutos. Córtalo en rodajas sobre patata cocida con aceite, sal gruesa y pimentón.",
-    "btn": "Encargar pulpo →",
-    "prod": "Pulpo"
+    "tag": "Tapa · 5 min",
+    "title": "Navajas a la plancha",
+    "body": "Lávalas bien y a la plancha muy caliente hasta que se abran, 1 o 2 minutos. Un chorrito de aceite con ajo y perejil picados.",
+    "btn": "Encargar navajas →",
+    "prod": "Navajas"
    },
    "en": {
-    "tag": "Boiled · 50 min",
-    "title": "Galician-style octopus",
-    "body": "Dip it three times in boiling water, then cook 40 minutes. Slice over boiled potato with olive oil, coarse salt and paprika.",
-    "btn": "Order octopus →",
-    "prod": "Octopus"
+    "tag": "Tapa · 5 min",
+    "title": "Grilled razor clams",
+    "body": "Rinse them well and grill on a very hot griddle until they open, 1 or 2 minutes. Drizzle with oil, chopped garlic and parsley.",
+    "btn": "Order razor clams →",
+    "prod": "Razor clams"
    }
   },
   {
-   "prep": "rodanxes",
+   "prep": "",
+   "ca": {
+    "tag": "Cassola · 10 min",
+    "title": "Gambes a l'all",
+    "body": "Pela-les i posa-les en oli calent amb làmines d'all i un bitxo. Quan canviïn de color, julivert i a taula, amb pa per sucar.",
+    "btn": "Encarregar gambes →",
+    "prod": "Gambes per pelar"
+   },
+   "es": {
+    "tag": "Cazuela · 10 min",
+    "title": "Gambas al ajillo",
+    "body": "Pélalas y ponlas en aceite caliente con láminas de ajo y una guindilla. Cuando cambien de color, perejil y a la mesa, con pan para mojar.",
+    "btn": "Encargar gambas →",
+    "prod": "Gambas para pelar"
+   },
+   "en": {
+    "tag": "Pan · 10 min",
+    "title": "Garlic prawns",
+    "body": "Peel them and add to hot oil with sliced garlic and a chilli. When they change colour, add parsley and serve with bread.",
+    "btn": "Order prawns →",
+    "prod": "Prawns to peel"
+   }
+  },
+  {
+   "prep": "sal",
+   "ca": {
+    "tag": "Forn · 30 min",
+    "title": "Orada o llobarro a la sal",
+    "body": "Cobreix la peça sencera amb sal grossa humida i forn ben calent uns 20 minuts. Te la deixem buidada però amb les escates.",
+    "btn": "Encarregar per a la sal →",
+    "prod": "Orada o llobarro"
+   },
+   "es": {
+    "tag": "Horno · 30 min",
+    "title": "Dorada o lubina a la sal",
+    "body": "Cubre la pieza entera con sal gruesa húmeda y horno bien caliente unos 20 minutos. Te la dejamos vaciada pero con las escamas.",
+    "btn": "Encargar para la sal →",
+    "prod": "Dorada o lubina"
+   },
+   "en": {
+    "tag": "Oven · 30 min",
+    "title": "Salt-baked bream or sea bass",
+    "body": "Cover the whole fish in damp coarse salt and bake in a very hot oven for about 20 minutes. We gut it but keep the scales on.",
+    "btn": "Order for salt-baking →",
+    "prod": "Bream or sea bass"
+   }
+  },
+  {
+   "prep": "planxa",
    "ca": {
     "tag": "Planxa · 8 min",
-    "title": "Tonyina a la planxa",
-    "body": "Talls gruixuts, planxa molt calenta i només 1 minut per costat perquè quedi rosada per dins. Sal en escates i un raig d'oli.",
-    "btn": "Encarregar tonyina →",
-    "prod": "Tonyina a rodanxes"
+    "title": "Escamarlans a la planxa",
+    "body": "Obre'ls per la meitat, posa-hi un fil d'oli i sal, i a la planxa ben calenta 2 minuts per la carn i 1 per la closca.",
+    "btn": "Encarregar escamarlans →",
+    "prod": "Escamarlans"
    },
    "es": {
     "tag": "Plancha · 8 min",
-    "title": "Atún a la plancha",
-    "body": "Rodajas gruesas, plancha muy caliente y solo 1 minuto por lado para que quede rosado por dentro. Sal en escamas y un chorrito de aceite.",
-    "btn": "Encargar atún →",
-    "prod": "Atún en rodajas"
+    "title": "Cigalas a la plancha",
+    "body": "Ábrelas por la mitad, un hilo de aceite y sal, y a la plancha bien caliente 2 minutos por la carne y 1 por el caparazón.",
+    "btn": "Encargar cigalas →",
+    "prod": "Cigalas"
    },
    "en": {
     "tag": "Grill · 8 min",
-    "title": "Seared tuna steak",
-    "body": "Thick steaks, very hot griddle and just 1 minute per side so it stays pink inside. Flaky salt and a drizzle of oil.",
-    "btn": "Order tuna →",
-    "prod": "Tuna steaks"
-   }
-  },
-  {
-   "prep": "sopa",
-   "ca": {
-    "tag": "Base · 40 min",
-    "title": "Fumet casolà",
-    "body": "Sofregeix ceba i tomàquet, afegeix caps i espines de peix de roca, cobreix d'aigua i bull 25 minuts. Cola'l i ja tens base per a arròs o sopa.",
-    "btn": "Encarregar peix de roca →",
-    "prod": "Peix de roca per a fumet"
-   },
-   "es": {
-    "tag": "Base · 40 min",
-    "title": "Fumet casero",
-    "body": "Sofríe cebolla y tomate, añade cabezas y espinas de pescado de roca, cubre de agua y cuece 25 minutos. Cuélalo y tienes base para arroz o sopa.",
-    "btn": "Encargar pescado de roca →",
-    "prod": "Pescado de roca para fumet"
-   },
-   "en": {
-    "tag": "Base · 40 min",
-    "title": "Homemade fish stock",
-    "body": "Fry onion and tomato, add rockfish heads and bones, cover with water and simmer 25 minutes. Strain it for rice or soup.",
-    "btn": "Order rockfish →",
-    "prod": "Rockfish for stock"
+    "title": "Grilled langoustines",
+    "body": "Split them in half, add a drizzle of oil and salt, and grill on a very hot griddle 2 minutes flesh side and 1 on the shell.",
+    "btn": "Order langoustines →",
+    "prod": "Langoustines"
    }
   },
   {
    "prep": "net",
    "ca": {
-    "tag": "Fregit · 15 min",
-    "title": "Peix petit fregit",
-    "body": "Enfarina'l, sacseja l'excés i fregeix-lo en oli ben calent en poques quantitats. Sal al final i un raig de llimona.",
-    "btn": "Encarregar-lo net →",
-    "prod": "Peix petit per fregir"
+    "tag": "Cassola · 15 min",
+    "title": "Musclos a la marinera",
+    "body": "Sofregeix ceba i all, afegeix tomàquet i un raig de vi blanc. Hi tires els musclos, tapes i en 5 minuts estan oberts.",
+    "btn": "Encarregar musclos →",
+    "prod": "Musclos nets"
    },
    "es": {
-    "tag": "Frito · 15 min",
-    "title": "Pescadito frito",
-    "body": "Enharínalo, sacude el exceso y fríelo en aceite bien caliente en tandas pequeñas. Sal al final y un chorrito de limón.",
-    "btn": "Encargarlo limpio →",
-    "prod": "Pescadito para freír"
+    "tag": "Cazuela · 15 min",
+    "title": "Mejillones a la marinera",
+    "body": "Sofríe cebolla y ajo, añade tomate y un chorrito de vino blanco. Echa los mejillones, tapa y en 5 minutos están abiertos.",
+    "btn": "Encargar mejillones →",
+    "prod": "Mejillones limpios"
    },
    "en": {
-    "tag": "Fried · 15 min",
-    "title": "Fried small fish",
-    "body": "Dust in flour, shake off the excess and fry in very hot oil in small batches. Salt at the end and a squeeze of lemon.",
-    "btn": "Order it cleaned →",
-    "prod": "Small fish for frying"
-   }
-  },
-  {
-   "prep": "net",
-   "ca": {
-    "tag": "Fregit · 15 min",
-    "title": "Molls fregits",
-    "body": "Enfarina'ls sencers i nets, i fregeix-los en oli ben calent 3 minuts per costat. Amb una amanida de tomàquet són un àpat.",
-    "btn": "Encarregar molls →",
-    "prod": "Molls nets"
-   },
-   "es": {
-    "tag": "Frito · 15 min",
-    "title": "Salmonetes fritos",
-    "body": "Enharínalos enteros y limpios, y fríelos en aceite bien caliente 3 minutos por lado. Con una ensalada de tomate son una comida.",
-    "btn": "Encargar salmonetes →",
-    "prod": "Salmonetes limpios"
-   },
-   "en": {
-    "tag": "Fried · 15 min",
-    "title": "Fried red mullet",
-    "body": "Flour them whole and cleaned, and fry in very hot oil for 3 minutes per side. With a tomato salad they make a meal.",
-    "btn": "Order red mullet →",
-    "prod": "Cleaned red mullet"
-   }
-  },
-  {
-   "prep": "net",
-   "ca": {
-    "tag": "Planxa · 15 min",
-    "title": "Sípia a la planxa amb allioli",
-    "body": "Talla-la a tires, marca-la a la planxa ben calenta 3 o 4 minuts i amaneix-la amb all i julivert. Una mica d'allioli al costat.",
-    "btn": "Encarregar sípia →",
-    "prod": "Sípia neta"
-   },
-   "es": {
-    "tag": "Plancha · 15 min",
-    "title": "Sepia a la plancha con alioli",
-    "body": "Córtala en tiras, márcala en la plancha bien caliente 3 o 4 minutos y alíñala con ajo y perejil. Un poco de alioli al lado.",
-    "btn": "Encargar sepia →",
-    "prod": "Sepia limpia"
-   },
-   "en": {
-    "tag": "Grill · 15 min",
-    "title": "Grilled cuttlefish with aioli",
-    "body": "Cut into strips, sear on a very hot griddle for 3 or 4 minutes and dress with garlic and parsley. Serve with aioli.",
-    "btn": "Order cuttlefish →",
-    "prod": "Cleaned cuttlefish"
+    "tag": "Pot · 15 min",
+    "title": "Mussels marinière",
+    "body": "Fry onion and garlic, add tomato and a splash of white wine. Add the mussels, cover, and in 5 minutes they open.",
+    "btn": "Order mussels →",
+    "prod": "Cleaned mussels"
    }
   },
   {
    "prep": "filets",
    "ca": {
-    "tag": "Forn · 20 min",
-    "title": "Salmó en papillot",
-    "body": "Posa el filet sobre paper de forn amb verdures a tires, oli i una branca d'anet. Tanca el paquet i forn a 200 °C 12 minuts.",
-    "btn": "Encarregar salmó →",
-    "prod": "Salmó a filets"
+    "tag": "Forn · 25 min",
+    "title": "Verat al forn amb tomàquet",
+    "body": "Posa els filets en una safata amb tomàquet a rodanxes, ceba, orenga i oli. Forn a 200 °C uns 12 minuts. Peix blau, saborós i econòmic.",
+    "btn": "Encarregar verat →",
+    "prod": "Verat a filets"
    },
    "es": {
-    "tag": "Horno · 20 min",
-    "title": "Salmón en papillote",
-    "body": "Pon el filete sobre papel de horno con verduras en tiras, aceite y una rama de eneldo. Cierra el paquete y horno a 200 °C 12 minutos.",
-    "btn": "Encargar salmón →",
-    "prod": "Salmón en filetes"
+    "tag": "Horno · 25 min",
+    "title": "Caballa al horno con tomate",
+    "body": "Pon los filetes en una bandeja con tomate en rodajas, cebolla, orégano y aceite. Horno a 200 °C unos 12 minutos. Pescado azul, sabroso y económico.",
+    "btn": "Encargar caballa →",
+    "prod": "Caballa en filetes"
    },
    "en": {
-    "tag": "Oven · 20 min",
-    "title": "Salmon en papillote",
-    "body": "Place the fillet on baking paper with vegetable strips, olive oil and dill. Seal the parcel and bake at 200 °C for 12 minutes.",
-    "btn": "Order salmon →",
-    "prod": "Salmon fillets"
+    "tag": "Oven · 25 min",
+    "title": "Baked mackerel with tomato",
+    "body": "Place the fillets in a tray with sliced tomato, onion, oregano and olive oil. Bake at 200 °C for about 12 minutes. Tasty and affordable oily fish.",
+    "btn": "Order mackerel →",
+    "prod": "Mackerel fillets"
    }
   }
  ]
