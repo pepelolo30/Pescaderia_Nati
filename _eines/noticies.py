@@ -27,7 +27,8 @@ MESOS = {
     "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
            "November", "December"],
 }
-CSS = """:root{--cream:#F2E8D8;--paper:#FBF6EC;--ink:#2B1A10;--ink-soft:#5E4936;--gold-deep:#6E4824;--line:rgba(43,26,16,0.15)}
+CSS = """article audio{display:block;width:100%;margin:14px 0 4px}
+:root{--cream:#F2E8D8;--paper:#FBF6EC;--ink:#2B1A10;--ink-soft:#5E4936;--gold-deep:#6E4824;--line:rgba(43,26,16,0.15)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 "Libre Franklin",sans-serif;-webkit-font-smoothing:antialiased}
 .top{background:rgba(242,232,216,0.92);border-bottom:1px solid var(--line)}
@@ -116,11 +117,12 @@ def like(n, lang):
 def article(n, lang):
     f, t = n["foto"], n[lang]
     alt = html.escape(t["alt"], quote=True)
+    audio = f'\n<audio controls preload="none" src="/{html.escape(n["audio"], quote=True)}"></audio>' if n.get("audio") else ""
     return (
         f'<article>\n<a href="{f["1600"]}"><img src="{f["800"]}" srcset="{f["800"]} 800w, {f["1200"] + " 1200w, " if f.get("1200") else ""}{f["1600"]} 1600w" '
         f'sizes="(max-width:760px) 100vw, 760px" width="{f["ample"]}" height="{f["alt"]}" alt="{alt}"></a>\n'
         f'<div class="cos"><time datetime="{n["data"]}">{data_text(n["data"], lang)}</time>'
-        f'<h2>{html.escape(t["titol"])}</h2>\n<p>{t["text"]}</p>{like(n, lang)}</div>\n</article>'
+        f'<h2>{html.escape(t["titol"])}</h2>\n<p>{t["text"]}</p>{audio}{like(n, lang)}</div>\n</article>'
     )
 
 
