@@ -157,7 +157,7 @@ def pagina(noticies, lang):
         f'<header class="top"><div class="top-in"><a href="{INICI[lang]}"><img src="img/mulhacen-logo-360.webp" width="900" height="595" alt="Peixateria Mulhacén"></a>'
         f'<nav class="idiomes" aria-label="{tx["idioma"]}">{selector}</nav></div></header>\n'
         f'<main>\n<h1>{tx["h1"]}</h1>\n' + "\n".join(article(n, lang) for n in noticies) +
-        f'\n<a class="tornar" href="{INICI[lang]}">{tx["tornar"]}</a>\n</main>\n<script>{JS}</script>\n</body></html>\n'
+        f'\n<a class="tornar" href="{INICI[lang]}">{tx["tornar"]}</a>\n</main>\n<script>{JS}</script><script src="/js/nadal.js" defer></script>\n</body></html>\n'
     )
 
 
