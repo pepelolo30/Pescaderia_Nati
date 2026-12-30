@@ -52,5 +52,31 @@
    "text": "We have a new ad! Nati tells you all about it: every day she buys the fish at the Vilanova fishermen's guild, and we select the best produce from Galicia, the Cantabrian Sea and southern Spain. Fresh fish at the best price, at Carrer Llibertat 10, Castelldefels. We also supply restaurants. Listen to it here (in Catalan):",
    "alt": "Counter at Peixateria Mulhacén with fresh fish and seafood"
   }
+ },
+ {
+  "id": "20261230-panera",
+  "data": "2026-12-30",
+  "foto": {
+   "800": "img/noticies/20261230-panera-800.webp",
+   "1200": "img/noticies/20261230-panera-1200.webp",
+   "1600": "img/noticies/20261230-panera-1600.webp",
+   "ample": 800,
+   "alt": 600
+  },
+  "ca": {
+   "titol": "La panera de Nadal ja té guanyadors!",
+   "text": "Us presentem la Mercè i el seu fill, els afortunats guanyadors de la panera que sortejàvem a la Peixateria Mulhacén. Tot i que, ben mirat, els veritables afortunats som nosaltres, per tenir-vos de clients. Moltes felicitats, família, i a gaudir-la! ❤️",
+   "alt": "La Mercè i el seu fill, somrients, amb la panera de Nadal a la Peixateria Mulhacén"
+  },
+  "es": {
+   "titol": "¡La cesta de Navidad ya tiene ganadores!",
+   "text": "Os presentamos a Mercè y a su hijo, los afortunados ganadores de la cesta que sorteábamos en la Pescadería Mulhacén. Aunque, bien mirado, los verdaderos afortunados somos nosotros, por teneros como clientes. ¡Muchas felicidades, familia, y a disfrutarla! ❤️",
+   "alt": "Mercè y su hijo, sonrientes, con la cesta de Navidad en la Pescadería Mulhacén"
+  },
+  "en": {
+   "titol": "Our Christmas hamper has its winners!",
+   "text": "Meet Mercè and her son, the lucky winners of the hamper we were raffling at Peixateria Mulhacén. Although, truth be told, we are the lucky ones, for having you as customers. Congratulations to you both, and enjoy it! ❤️",
+   "alt": "Mercè and her son, smiling, with the Christmas hamper at Peixateria Mulhacén"
+  }
  }
 ]
