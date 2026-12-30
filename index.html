@@ -2338,7 +2338,6 @@
     var dlg = document.getElementById('anyDlg'), avui = isoDate(new Date());
     var forca = /[?&]anynou/.test(location.search);
     if(!dlg || !dlg.showModal || !forca && (avui < '2027-01-01' || avui > '2027-01-03')) return;
-    try{ if(!forca && sessionStorage.getItem('mulhacen-anynou')) return; sessionStorage.setItem('mulhacen-anynou', '1'); }catch(e){}
     var neu = document.getElementById('anyNeu');
     if(!reduceMotion) for(var k = 0; k < 26; k++){
       var c = document.createElement('span');
