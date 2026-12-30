@@ -893,6 +893,7 @@
   <nav class="sections" id="sectionNav" data-t-aria="navSections" aria-label="Page sections" title="Page sections">
     <div class="sections-inner">
       <a href="/en/news/" id="noticiesBtn" data-ultima="2026-12-25" data-t="navNoticies">News</a>
+      <a href="/en/blog/" id="blogBtn">Blog</a>
       <a href="#avui" data-sec="avui" data-t="navAvui">Today's catch</a>
       <a href="#cuina" data-sec="cuina" data-t="navCuina">Cooking ideas</a>
       <a href="#nadal" data-sec="nadal receptes-nadal" id="navNadal" data-t="navNadal">Christmas</a>
@@ -1593,7 +1594,7 @@
   var X = {
     ca: {
       pageTitle:"Peixateria Mulhacén · Peix i marisc a Castelldefels", pageDesc:"Peix i marisc de llotja a Castelldefels des del 1954. Encarrega per WhatsApp i no facis cua: recollida a la botiga o a domicili, gratis des de 50 €.", ldDesc:"Peixateria a Castelldefels des del 1954. Peix i marisc de llotja, encàrrecs per WhatsApp, recollida a la botiga o lliurament a domicili.",
-      navAvui:"Avui tenim", navNoticies:"Notícies", noticiesUrl:"/noticies/", navTaulell:"El taulell", navEncarrec:"Encàrrec", navCuina:"Idees per cuinar", swipeHint:"Llisca per veure'n més →", rnToggle:"Idees de receptes per a Nadal", storyMore:"Llegir més sobre nosaltres", navQuiSom:"Qui som", navSections:"Seccions de la web", navNadal:"Nadal", navOpinions:"Opinions", navOrderBtn:"Fer un encàrrec",
+      navAvui:"Avui tenim", navNoticies:"Notícies", noticiesUrl:"/noticies/", blogUrl:"/blog/", navTaulell:"El taulell", navEncarrec:"Encàrrec", navCuina:"Idees per cuinar", swipeHint:"Llisca per veure'n més →", rnToggle:"Idees de receptes per a Nadal", storyMore:"Llegir més sobre nosaltres", navQuiSom:"Qui som", navSections:"Seccions de la web", navNadal:"Nadal", navOpinions:"Opinions", navOrderBtn:"Fer un encàrrec",
       heroOrderBtn:"Encarrega-ho i no facis cua", heroRating:"4,9 · 39 ressenyes a Google",
       avuiEyebrow:"La pissarra del dia", avuiH2:"Avui tenim",
       avuiLead:"El que ha arribat de la llotja. Toca «El vull» i ho afegim al teu encàrrec.",
@@ -1674,7 +1675,7 @@
     },
     es: {
       pageTitle:"Pescadería Mulhacén · Pescado y marisco en Castelldefels", pageDesc:"Pescado y marisco de lonja en Castelldefels desde 1954. Encarga por WhatsApp y sin colas: recogida en la tienda o a domicilio, gratis desde 50 €.", ldDesc:"Pescadería en Castelldefels desde 1954. Pescado y marisco de lonja, encargos por WhatsApp, recogida en la tienda o entrega a domicilio.",
-      navAvui:"Hoy tenemos", navNoticies:"Noticias", noticiesUrl:"/es/noticias/", navTaulell:"El mostrador", navEncarrec:"Encargo", navCuina:"Ideas para cocinar", swipeHint:"Desliza para ver más →", rnToggle:"Ideas de recetas para Navidad", storyMore:"Leer más sobre nosotros", navQuiSom:"Quiénes somos", navSections:"Secciones de la web", navNadal:"Navidad", navOpinions:"Opiniones", navOrderBtn:"Hacer un encargo",
+      navAvui:"Hoy tenemos", navNoticies:"Noticias", noticiesUrl:"/es/noticias/", blogUrl:"/es/blog/", navTaulell:"El mostrador", navEncarrec:"Encargo", navCuina:"Ideas para cocinar", swipeHint:"Desliza para ver más →", rnToggle:"Ideas de recetas para Navidad", storyMore:"Leer más sobre nosotros", navQuiSom:"Quiénes somos", navSections:"Secciones de la web", navNadal:"Navidad", navOpinions:"Opiniones", navOrderBtn:"Hacer un encargo",
       heroOrderBtn:"Encárgalo y no hagas cola", heroRating:"4,9 · 39 reseñas en Google",
       avuiEyebrow:"La pizarra del día", avuiH2:"Hoy tenemos",
       avuiLead:"Lo que ha llegado de la lonja. Toca «Lo quiero» y lo añadimos a tu encargo.",
@@ -1787,7 +1788,7 @@
       promoWaLink:"https://wa.me/34699088213?text=" + encodeURIComponent("Hi, I'd like a ticket (décimo) of number {num} for the Christmas Lottery."),
       footBrand:"Mulhacén Fishmonger · Castelldefels · Since 1954",
       waLink:"https://wa.me/34699088213?text=" + encodeURIComponent("Hi, I'd like to place an order at Mulhacén fishmonger."),
-      navAvui:"Today's catch", navNoticies:"News", noticiesUrl:"/en/news/", navTaulell:"Our counter", navEncarrec:"Order", navCuina:"Cooking ideas", swipeHint:"Swipe to see more →", rnToggle:"Christmas recipe ideas", storyMore:"Read more about us", navQuiSom:"About us", navSections:"Page sections", navNadal:"Christmas", navOpinions:"Reviews", navOrderBtn:"Place an order",
+      navAvui:"Today's catch", navNoticies:"News", noticiesUrl:"/en/news/", blogUrl:"/en/blog/", navTaulell:"Our counter", navEncarrec:"Order", navCuina:"Cooking ideas", swipeHint:"Swipe to see more →", rnToggle:"Christmas recipe ideas", storyMore:"Read more about us", navQuiSom:"About us", navSections:"Page sections", navNadal:"Christmas", navOpinions:"Reviews", navOrderBtn:"Place an order",
       heroOrderBtn:"Order ahead, skip the queue", heroRating:"4.9 · 39 Google reviews",
       avuiEyebrow:"Today's board", avuiH2:"Today we have",
       avuiLead:"Fresh in from the fish market. Tap “I want it” and we'll add it to your order.",
@@ -2827,6 +2828,8 @@
     if(nadalMore && t.nadalMoreUrl) nadalMore.href = t.nadalMoreUrl;
     var noticiesBtn = document.getElementById('noticiesBtn');
     if(noticiesBtn && t.noticiesUrl) noticiesBtn.href = t.noticiesUrl;
+    var blogBtn = document.getElementById('blogBtn');
+    if(blogBtn && t.blogUrl) blogBtn.href = t.blogUrl;
     var domiciliMore = document.getElementById('domiciliMore');
     if(domiciliMore && t.domiciliMoreUrl) domiciliMore.href = t.domiciliMoreUrl;
 

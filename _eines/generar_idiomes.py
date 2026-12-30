@@ -8,6 +8,7 @@ import sys
 from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import blog  # noqa: E402
 import landings  # noqa: E402
 import noticies  # noqa: E402
 
@@ -114,6 +115,8 @@ def tradueix(font, t, lang):
         atributs(per_id["domiciliMore"], [("href", t["domiciliMoreUrl"])])
     if "noticiesBtn" in per_id:
         atributs(per_id["noticiesBtn"], [("href", t["noticiesUrl"])])
+    if "blogBtn" in per_id:
+        atributs(per_id["blogBtn"], [("href", t["blogUrl"])])
     if "radioBtn" in per_id:
         atributs(per_id["radioBtn"], [("aria-label", t["radioBtnLabel"]), ("title", t["radioBtnLabel"])])
     for ident, l in (("langCa", "ca"), ("langEs", "es"), ("langEn", "en")):
@@ -212,11 +215,12 @@ def main():
     for ruta, html_pagina in pagines.items():
         if escriu(ruta, html_pagina):
             canviats.append(ruta)
+    pagines_blog, grups_blog = blog.genera(T)
     pagines_noticies, grups_noticies = noticies.genera(ARREL)
-    for ruta, html_pagina in pagines_noticies.items():
+    for ruta, html_pagina in {**pagines_blog, **pagines_noticies}.items():
         if escriu(ruta, html_pagina):
             canviats.append(ruta)
-    grups = [[("ca", "/"), ("es", "/es/"), ("en", "/en/")]] + grups_landings + grups_noticies
+    grups = [[("ca", "/"), ("es", "/es/"), ("en", "/en/")]] + grups_landings + grups_noticies + grups_blog
     if escriu("sitemap.xml", sitemap(grups)):
         canviats.append("sitemap.xml")
     print("Generat: " + (", ".join(canviats) if canviats else "sense canvis"))

@@ -84,4 +84,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/noticies/"/>
   </url>
+  <url>
+    <loc>https://mulhacen.cat/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/blog/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/blog/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/blog/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/blog/com-netejar-un-pop/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/blog/com-netejar-un-pop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/blog/como-limpiar-un-pulpo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/blog/how-to-clean-an-octopus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/blog/com-netejar-un-pop/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/es/blog/como-limpiar-un-pulpo/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/blog/com-netejar-un-pop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/blog/como-limpiar-un-pulpo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/blog/how-to-clean-an-octopus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/blog/com-netejar-un-pop/"/>
+  </url>
+  <url>
+    <loc>https://mulhacen.cat/en/blog/how-to-clean-an-octopus/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mulhacen.cat/blog/com-netejar-un-pop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mulhacen.cat/es/blog/como-limpiar-un-pulpo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mulhacen.cat/en/blog/how-to-clean-an-octopus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mulhacen.cat/blog/com-netejar-un-pop/"/>
+  </url>
 </urlset>
