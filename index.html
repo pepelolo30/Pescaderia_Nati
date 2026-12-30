@@ -705,6 +705,12 @@
   }
   .ri-dlg[open]{ animation:riPop .6s cubic-bezier(.2,1.4,.4,1) both; }
   .ri-dlg::backdrop{ background:rgba(30,18,10,0.72); }
+  .any-dlg{ background:radial-gradient(circle at 50% 0,#1f5c46,#0d2b22 75%); border:3px solid var(--gold-light); text-align:center; }
+  .any-dlg .ri-body h2, .any-dlg .ri-body p{ color:#FAF6EC; }
+  .any-dlg .ri-x{ z-index:4; color:#FAF6EC; }
+  .any-motius{ font-size:40px; }
+  .any-dlg .ri-body .any-num{ font-family:"Playfair Display", Georgia, serif; font-size:64px; font-weight:700; line-height:1; color:var(--gold-light); margin:0 auto 14px; }
+  .any-dlg .ri-confeti span{ width:auto; height:auto; background:none; color:#fff; }
   .ri-bunting{ position:absolute; top:0; left:0; right:0; height:34px; display:flex; justify-content:space-between; padding:0 8px; pointer-events:none; z-index:2; }
   .ri-bunting::before{ content:""; position:absolute; left:0; right:0; top:3px; height:2px; background:var(--gold); opacity:.6; }
   .ri-bunting i{ width:0; height:0; border-left:13px solid transparent; border-right:13px solid transparent; border-top:26px solid #E04A3F; margin-top:4px; transform-origin:50% 0; animation:riSwing 2.8s ease-in-out infinite; }
@@ -1470,6 +1476,19 @@
   </div>
 </dialog>
 
+<dialog class="ri-dlg any-dlg" id="anyDlg" aria-labelledby="anyTitle">
+  <div class="ri-confeti" id="anyNeu" aria-hidden="true"></div>
+  <button type="button" class="ri-x" id="anyClose" data-t-aria="riClose" aria-label="Tancar">×</button>
+  <div class="ri-body">
+    <div class="any-motius" aria-hidden="true">🎄 🥂 🎆</div>
+    <h2 id="anyTitle" data-t="anyTitle">Feliç Any Nou!</h2>
+    <p class="any-num" aria-hidden="true">2027</p>
+    <p data-t="anyText">La Peixateria Mulhacén desitja a tots els nostres clients un feliç any nou, ple de salut i de bons moments al voltant de la taula.</p>
+    <p data-t="anyThanks">Gràcies per la vostra confiança!</p>
+    <div class="ri-actions"><button type="button" class="ri-ok" id="anyOk" data-t="anyOk">Bon any!</button></div>
+  </div>
+</dialog>
+
 <dialog class="ri-dlg" id="riDlg" aria-labelledby="riTitle">
   <div class="ri-confeti" id="riConfeti" aria-hidden="true"></div>
   <span class="ri-bunting" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
@@ -1652,6 +1671,7 @@
       r2Tag:"Forn · 30 min", r2Title:"Orada o llobarro a la sal", r2Body:"Cobreix la peça sencera amb sal grossa i forn ben calent. Te la deixem buidada però amb les escates, que la protegeixen.", r2Btn:"Encarregar-la per al forn →", r2Prod:"Orada o llobarro",
       r3Tag:"Fregit · 15 min", r3Title:"Peix petit fregit", r3Body:"Seitons, sonsos o calamarsons: farina, oli ben calent i un raig de llimona. Te'ls deixem nets.", r3Btn:"Encarregar-lo net →", r3Prod:"Peix petit per fregir",
       r4Tag:"Base · 40 min", r4Title:"Fumet casolà", r4Body:"Amb caps i espines de peix de roca fas la base de l'arròs o la sopa. Demana'ns-les amb l'encàrrec.", r4Btn:"Afegir peix per a fumet →", r4Prod:"Peix de roca per a fumet",
+      anyTitle:"Feliç Any Nou!", anyText:"La Peixateria Mulhacén desitja a tots els nostres clients un feliç any nou, ple de salut i de bons moments al voltant de la taula.", anyThanks:"Gràcies per la vostra confiança!", anyOk:"Bon any!",
       faqEyebrow:"Preguntes freqüents", faqH2:"El que més ens pregunteu", faqQ1:"Com faig un encàrrec?", faqA1:"Per WhatsApp al <a href=\"https://wa.me/34699088213\">699 08 82 13</a> o amb el <a href=\"#encarrec\">formulari del web</a>. Digues-nos quin peix o marisc vols i com te'l preparem; et confirmem què hi ha i quedem si el reculls a la botiga o te'l portem a casa, i a quina hora.", faqQ2:"Porteu a domicili? Quant costa?", faqA2:"Sí, els dies que la botiga és oberta, a Castelldefels i rodalia (Gavà, Viladecans, Sitges…). Segons la comanda podem arribar més lluny: només cal parlar-ne. És gratuït a partir de 50 € de compra; per sota, el lliurament costa 10 €. Es paga en lliurar-lo.", faqQ3:"M'ho doneu net?", faqA3:"Sí, tal com ho demanaries al taulell: net, a filets, a rodanxes o sencer.", faqQ4:"Ho podeu envasar al buit?", faqA4:"Sí, i no té cap cost. Marca «Envasat al buit» a l'encàrrec o demana-ho a la botiga.", faqQ5:"Què teniu avui i a quin preu?", faqA5:"Cada matí publiquem al web <a href=\"#avui\">la pissarra del dia</a>, amb el que ha arribat de la llotja, els preus i fotos del taulell.", faqQ6:"Puc encarregar per al mateix dia?", faqA6:"Sí, mentre quedi gènere. El pots recollir fins a l'hora de tancar; el lliurament a domicili el mateix dia depèn de la disponibilitat.", faqQ7:"Com funcionen els encàrrecs de Nadal?", faqA7:"Reserva amb temps per WhatsApp o amb el formulari, marcant que és un encàrrec de Nadal. El reculls sense cues els dies de recollida de Nadal o te'l portem a casa. Tens les dates a l'apartat <a href=\"#nadal\">Nadal</a>.", faqQ8:"Com puc pagar?", faqA8:"A la botiga, en efectiu o amb targeta. Les comandes a domicili es paguen en lliurar-les.", faqQ9:"On sou?", faqA9:"Al carrer de la Llibertat, 10, al centre de Castelldefels. Telèfon de la botiga: <a href=\"tel:+34936652322\">936 652 322</a>. L'horari i el mapa són <a href=\"#visitans\">aquí sota</a>.", faqQ10:"Sou a Too Good To Go?", faqA10:"Sí. Què inclou el lot i a quina hora es recull, pregunta-ho per telèfon o per WhatsApp.", faqQ11:"Sou La Dorada?", faqA11:"Sí. Des del 12 de desembre de 2026, La Dorada es diu Peixateria Mulhacén: la mateixa botiga i el mateix equip de sempre."
     },
     es: {
@@ -1732,6 +1752,7 @@
       r2Tag:"Horno · 30 min", r2Title:"Dorada o lubina a la sal", r2Body:"Cubre la pieza entera con sal gruesa y horno bien caliente. Te la dejamos vaciada pero con las escamas, que la protegen.", r2Btn:"Encargarla para horno →", r2Prod:"Dorada o lubina",
       r3Tag:"Frito · 15 min", r3Title:"Pescadito frito", r3Body:"Boquerones, sonsos o chipirones: harina, aceite bien caliente y un chorrito de limón. Te los dejamos limpios.", r3Btn:"Encargarlo limpio →", r3Prod:"Pescadito para freír",
       r4Tag:"Base · 40 min", r4Title:"Fumet casero", r4Body:"Con cabezas y espinas de pescado de roca haces la base del arroz o la sopa. Pídenoslas con el encargo.", r4Btn:"Añadir pescado para fumet →", r4Prod:"Pescado de roca para fumet",
+      anyTitle:"¡Feliz Año Nuevo!", anyText:"La Peixateria Mulhacén desea a todos nuestros clientes un feliz año nuevo, lleno de salud y de buenos momentos alrededor de la mesa.", anyThanks:"¡Gracias por vuestra confianza!", anyOk:"¡Feliz año!",
       faqEyebrow:"Preguntas frecuentes", faqH2:"Lo que más nos preguntáis", faqQ1:"¿Cómo hago un encargo?", faqA1:"Por WhatsApp al <a href=\"https://wa.me/34699088213\">699 08 82 13</a> o con el <a href=\"#encarrec\">formulario de la web</a>. Dinos qué pescado o marisco quieres y cómo te lo preparamos; te confirmamos lo que hay y quedamos en si lo recoges en la tienda o te lo llevamos a casa, y a qué hora.", faqQ2:"¿Lleváis a domicilio? ¿Cuánto cuesta?", faqA2:"Sí, los días que la tienda está abierta, en Castelldefels y alrededores (Gavà, Viladecans, Sitges…). Según el pedido podemos llegar más lejos: solo hay que hablarlo. Es gratis a partir de 50 € de compra; por debajo, la entrega cuesta 10 €. Se paga al entregarlo.", faqQ3:"¿Me lo dais limpio?", faqA3:"Sí, como lo pedirías en el mostrador: limpio, en filetes, en rodajas o entero.", faqQ4:"¿Lo podéis envasar al vacío?", faqA4:"Sí, y no tiene coste. Marca «Envasado al vacío» en el encargo o pídelo en la tienda.", faqQ5:"¿Qué tenéis hoy y a qué precio?", faqA5:"Cada mañana publicamos en la web <a href=\"#avui\">la pizarra del día</a>, con lo que ha llegado de la lonja, los precios y fotos del mostrador.", faqQ6:"¿Puedo encargar para el mismo día?", faqA6:"Sí, mientras quede género. Lo puedes recoger hasta la hora de cierre; la entrega a domicilio el mismo día depende de la disponibilidad.", faqQ7:"¿Cómo funcionan los encargos de Navidad?", faqA7:"Reserva con tiempo por WhatsApp o con el formulario, marcando que es un encargo de Navidad. Lo recoges sin colas en los días de recogida de Navidad o te lo llevamos a casa. Tienes las fechas en el apartado <a href=\"#nadal\">Navidad</a>.", faqQ8:"¿Cómo puedo pagar?", faqA8:"En la tienda, en efectivo o con tarjeta. Los pedidos a domicilio se pagan al entregarlos.", faqQ9:"¿Dónde estáis?", faqA9:"En la calle de la Llibertat, 10, en el centro de Castelldefels. Teléfono de la tienda: <a href=\"tel:+34936652322\">936 652 322</a>. El horario y el mapa están <a href=\"#visitans\">aquí debajo</a>.", faqQ10:"¿Estáis en Too Good To Go?", faqA10:"Sí. Qué incluye el lote y a qué hora se recoge, pregúntanoslo por teléfono o por WhatsApp.", faqQ11:"¿Sois La Dorada?", faqA11:"Sí. Desde el 12 de diciembre de 2026, La Dorada se llama Pescadería Mulhacén: la misma tienda y el mismo equipo de siempre."
     },
     en: {
@@ -1844,6 +1865,7 @@
       r2Tag:"Oven · 30 min", r2Title:"Salt-baked bream or sea bass", r2Body:"Cover the whole fish in coarse salt and bake in a hot oven. We'll gut it but keep the scales on to protect it.", r2Btn:"Order it for the oven →", r2Prod:"Bream or sea bass",
       r3Tag:"Fried · 15 min", r3Title:"Fried small fish", r3Body:"Anchovies, sand eels or baby squid: flour, very hot oil and a squeeze of lemon. We'll clean them for you.", r3Btn:"Order it cleaned →", r3Prod:"Small fish for frying",
       r4Tag:"Base · 40 min", r4Title:"Homemade fish stock", r4Body:"Rockfish heads and bones make the base for paella or soup. Ask for them with your order.", r4Btn:"Add fish for stock →", r4Prod:"Rockfish for stock",
+      anyTitle:"Happy New Year!", anyText:"Peixateria Mulhacén wishes all our customers a happy new year, full of health and good moments around the table.", anyThanks:"Thank you for your trust!", anyOk:"Cheers!",
       faqEyebrow:"FAQ", faqH2:"What you ask us most", faqQ1:"How do I place an order?", faqA1:"On WhatsApp at <a href=\"https://wa.me/34699088213\">+34 699 08 82 13</a> or with the <a href=\"#encarrec\">order form on the website</a>. Tell us what fish or seafood you want and how to prepare it; we confirm what's available and agree whether you pick it up or we deliver it, and at what time.", faqQ2:"Do you deliver? How much does it cost?", faqA2:"Yes, on the days the shop is open, in Castelldefels and nearby (Gavà, Viladecans, Sitges…). Depending on the order we can go further: just ask. Delivery is free on orders over €50; below that it costs €10. You pay on delivery.", faqQ3:"Can you clean it for me?", faqA3:"Yes, just as you'd ask at the counter: cleaned, filleted, sliced or whole.", faqQ4:"Can you vacuum-pack it?", faqA4:"Yes, at no extra cost. Tick “Vacuum-packed” in your order or ask in the shop.", faqQ5:"What do you have today and at what price?", faqA5:"Every morning we post <a href=\"#avui\">the day's board</a> on the website, with what came in from the fish market, prices and photos of the counter.", faqQ6:"Can I order for the same day?", faqA6:"Yes, while stock lasts. You can pick it up until closing time; same-day delivery depends on availability.", faqQ7:"How do Christmas orders work?", faqA7:"Reserve in advance on WhatsApp or with the order form, marking it as a Christmas order. Pick it up with no queue on the Christmas collection days, or we deliver it. The dates are in the <a href=\"#nadal\">Christmas</a> section.", faqQ8:"How can I pay?", faqA8:"In the shop, cash or card. Home deliveries are paid on delivery.", faqQ9:"Where are you?", faqA9:"Carrer de la Llibertat, 10, in the centre of Castelldefels. Shop phone: <a href=\"tel:+34936652322\">+34 936 652 322</a>. Opening hours and map are <a href=\"#visitans\">just below</a>.", faqQ10:"Are you on Too Good To Go?", faqA10:"Yes. For what the bag includes and the pick-up time, ask us by phone or WhatsApp.", faqQ11:"Are you La Dorada?", faqA11:"Yes. Since 12 December 2026, La Dorada has been called Mulhacén Fishmonger: the same shop and the same team as always."
     }
   };
@@ -2310,6 +2332,30 @@
     dlg.addEventListener('click', function(e){ if(e.target === dlg) tanca(); });
     dlg.showModal();
     track('reinauguracio');
+  })();
+
+  (function(){
+    var dlg = document.getElementById('anyDlg'), avui = isoDate(new Date());
+    var forca = /[?&]anynou/.test(location.search);
+    if(!dlg || !dlg.showModal || !forca && (avui < '2027-01-01' || avui > '2027-01-03')) return;
+    try{ if(!forca && sessionStorage.getItem('mulhacen-anynou')) return; sessionStorage.setItem('mulhacen-anynou', '1'); }catch(e){}
+    var neu = document.getElementById('anyNeu');
+    if(!reduceMotion) for(var k = 0; k < 26; k++){
+      var c = document.createElement('span');
+      c.textContent = k % 3 ? '❄' : '✦';
+      c.style.left = (Math.random() * 100) + '%';
+      c.style.fontSize = (10 + Math.random() * 12) + 'px';
+      c.style.animationDuration = (5 + Math.random() * 6) + 's';
+      c.style.animationDelay = (-Math.random() * 8) + 's';
+      c.style.setProperty('--dx', (Math.random() * 80 - 40) + 'px');
+      neu.appendChild(c);
+    }
+    function tanca(){ if(dlg.open) dlg.close(); }
+    document.getElementById('anyClose').addEventListener('click', tanca);
+    document.getElementById('anyOk').addEventListener('click', tanca);
+    dlg.addEventListener('click', function(e){ if(e.target === dlg) tanca(); });
+    dlg.showModal();
+    track('anynou');
   })();
 
   (function(){
